@@ -11,7 +11,7 @@
   cops: [Style/ClassMethodsDefinitions]
 
 - pr: 16508
-  status: open
+  status: merged
   note: "SuperWithArgsParentheses parenthesized a super call whose do/end block is inside a command argument (#161, targeted replay on 23584ab19 with Ruby 3.3; the original passes on the fix)"
   signatures: ["syntax:syntax error, unexpected `do' for block, expecting `end' or dummy end"]
   cops: [Style/SuperWithArgsParentheses]
@@ -133,7 +133,7 @@
   cops: [Style/RedundantBegin]
 
 - pr: 16474
-  status: open
+  status: merged
   note: "EmptyElse removed a heredoc body belonging to the preceding branch together with the empty else clause (targeted #114 replay on 5c1bba59d; verified on the PR branch)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/EmptyElse]
@@ -145,7 +145,7 @@
   cops: [Style/HashConversion]
 
 - pr: 16467
-  status: open
+  status: merged
   note: "EmptyLiteral discarded a heredoc body between call arguments when replacing the first argument with a hash literal (targeted #109 replay on da594cfa6; verified on the PR branch)"
   signatures: ["syntax:can't find string \"NOTE\" anywhere before EOF"]
   cops: [Style/EmptyLiteral]
@@ -157,7 +157,7 @@
   cops: [Style/EmptyMethod]
 
 - pr: 16465
-  status: open
+  status: merged
   note: "FileRead discarded the heredoc filename body when replacing a File.open block (targeted #106 replay on da594cfa6; verified on the PR branch)"
   signatures: ["syntax:can't find string \"PATH\" anywhere before EOF"]
   cops: [Style/FileRead]
@@ -1809,19 +1809,19 @@
   cops: [Style/MapToSet]
 
 - pr: 16517
-  status: open
+  status: merged
   note: "InverseMethods raised an error for postfix negation (#167; single-cop replay on Parser and Prism)"
   signatures: ["Style/InverseMethods: Parser::ClobberingError: Parser::Source::TreeRewriter detected clobbering"]
   cops: [Style/InverseMethods]
 
 - pr: 16521
-  status: open
+  status: merged
   note: "SymbolProc removed a heredoc body and terminator with the block it replaced (snippet run #166)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/SymbolProc]
 
 - pr: 16527
-  status: open
+  status: merged
   note: "EndlessMethod moved a block opener into a heredoc on the definition's signature line; BlockDelimiters then left an unmatched closing brace (snippet #166)"
   signatures:
     - "syntax:syntax error, unexpected '}', expecting 'end' or dummy end"
@@ -1829,7 +1829,7 @@
   cops: [Style/BlockDelimiters, Style/EndlessMethod]
 
 - pr: 16539
-  status: open
+  status: merged
   note: "Alias and RedundantInterpolation left .to_s on an alias statement (snippets #173/#183; all six cases passed on 5098f30d with Parser and Prism)"
   signatures: ["syntax:syntax error, unexpected '.', expecting end-of-input"]
   cops: [Style/Alias, Style/RedundantInterpolation]
