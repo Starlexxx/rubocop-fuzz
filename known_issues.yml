@@ -1833,3 +1833,9 @@
   note: "Alias and RedundantInterpolation left .to_s on an alias statement (snippets #173/#183; all six cases passed on 5098f30d with Parser and Prism)"
   signatures: ["syntax:syntax error, unexpected '.', expecting end-of-input"]
   cops: [Style/Alias, Style/RedundantInterpolation]
+
+- pr: 16544
+  status: open
+  note: "RedundantFreeze left empty parentheses on a frozen string literal when removing .freeze() (targeted #194 replay on Parser and Prism)"
+  signatures: ["syntax:syntax error, unexpected '(', expecting ')'"]
+  cops: [Style/RedundantFreeze]
