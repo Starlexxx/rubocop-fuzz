@@ -1839,3 +1839,9 @@
   note: "RedundantFreeze left empty parentheses on a frozen string literal when removing .freeze() (targeted #194 replay on Parser and Prism)"
   signatures: ["syntax:syntax error, unexpected '(', expecting ')'"]
   cops: [Style/RedundantFreeze]
+
+- pr: 16548
+  status: open
+  note: "ExplicitBlockArgument removed the heredoc body of a call argument with the forwarding block (targeted #186 replay on Parser and Prism)"
+  signatures: ["syntax:can't find string \"SQL\" anywhere before EOF"]
+  cops: [Style/ExplicitBlockArgument]
