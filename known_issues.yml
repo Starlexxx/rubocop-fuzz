@@ -1845,3 +1845,9 @@
   note: "ExplicitBlockArgument removed the heredoc body of a call argument with the forwarding block (targeted #186 replay on Parser and Prism)"
   signatures: ["syntax:can't find string \"SQL\" anywhere before EOF"]
   cops: [Style/ExplicitBlockArgument]
+
+- pr: 16549
+  status: open
+  note: "RedundantFetchBlock removed the heredoc body when moving a fetch default out of its block (targeted #197 replay on Parser and Prism)"
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/RedundantFetchBlock]
