@@ -1851,3 +1851,9 @@
   note: "RedundantFetchBlock removed the heredoc body when moving a fetch default out of its block (targeted #197 replay on Parser and Prism)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/RedundantFetchBlock]
+
+- pr: 16558
+  status: open
+  note: "MethodCallWithArgsParentheses removed the grouping around a splatted assignment used as a call argument (fuzz issue 199)"
+  signatures: ["syntax:syntax error, unexpected *"]
+  cops: [Layout/SpaceInsideParens, Style/MethodCallWithArgsParentheses]
