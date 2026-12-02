@@ -861,7 +861,7 @@
     - RSpec/MetadataStyle
 
 - pr: rubocop-minitest#370
-  status: open
+  status: merged
   note: "GlobalExpectations ClobberingError on `lambda { x.must_equal 1 }.must_raise(E)` (rack spec_lint.rb)"
   signature_regex: "^(unreproduced:)?Minitest/GlobalExpectations"
   cops:
