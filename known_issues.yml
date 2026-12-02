@@ -1857,3 +1857,9 @@
   note: "MethodCallWithArgsParentheses removed the grouping around a splatted assignment used as a call argument (fuzz issue 199)"
   signatures: ["syntax:syntax error, unexpected *"]
   cops: [Layout/SpaceInsideParens, Style/MethodCallWithArgsParentheses]
+
+- pr: 16574
+  status: open
+  note: "RedundantDoubleSplatHashBraces dropped the heredoc body when rebuilding merged keyword arguments (targeted #207 replay on Parser and Prism)"
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/RedundantDoubleSplatHashBraces]
