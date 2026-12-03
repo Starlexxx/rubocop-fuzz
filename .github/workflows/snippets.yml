@@ -2,7 +2,7 @@ name: snippets
 
 on:
   schedule:
-    - cron: '17 */4 * * *'
+    - cron: '43 1 * * 0,2,3,5'
   workflow_dispatch:
 
 jobs:
@@ -46,6 +46,7 @@ jobs:
         with:
           name: snippet-findings-${{ matrix.slice }}
           path: fuzz-out/
+          retention-days: 30
           if-no-files-found: ignore
 
   report:

@@ -2,7 +2,7 @@ name: nightly-plugins
 
 on:
   schedule:
-    - cron: '30 3 * * *'
+    - cron: '37 0 * * 6'
   workflow_dispatch:
 
 jobs:
@@ -90,6 +90,7 @@ jobs:
         with:
           name: plugin-findings-${{ matrix.plugin }}-${{ matrix.slice }}
           path: fuzz-out/
+          retention-days: 30
           if-no-files-found: ignore
 
   report:

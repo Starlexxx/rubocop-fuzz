@@ -51,10 +51,17 @@ rubocop-fuzz triage --findings fuzz-out/findings.jsonl --known known_issues.yml 
 rubocop-fuzz triage --findings fuzz-out/findings.jsonl --known known_issues.yml --exclude-cops '^Performance/'
 ```
 
-The `nightly` workflow fuzzes core; `nightly-plugins` fuzzes core together with
-the plugin checkouts and files its findings under the `nightly-plugins` label;
-`snippets` runs only the spec snippet corpus every four hours and opens an issue
-when it sees something new.
+One fuzz workflow is scheduled per day (UTC):
+
+| Workflow | Days | Time | Scope |
+| --- | --- | --- | --- |
+| `nightly` | Monday, Thursday | 00:17 | Core cops |
+| `nightly-plugins` | Saturday | 00:37 | Core and plugin cops on plugin corpora |
+| `snippets` | Tuesday, Wednesday, Friday, Sunday | 01:43 | Core cops on spec snippets |
+
+New findings artifacts are retained for 30 days. The report jobs publish issues
+under the `nightly-findings`, `nightly-plugins`, and `snippet-findings` labels,
+respectively. The snippets workflow only opens an issue for new findings.
 
 ## Development
 
