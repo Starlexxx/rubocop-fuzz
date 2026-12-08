@@ -1863,3 +1863,12 @@
   note: "RedundantDoubleSplatHashBraces dropped the heredoc body when rebuilding merged keyword arguments (targeted #207 replay on Parser and Prism)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/RedundantDoubleSplatHashBraces]
+
+- pr: 16595
+  status: open
+  note: "RedundantSort removed the heredoc between a trailing dot and first/last; DotPosition exposes this in nightly #241 (run 47777258812); three inputs verified with Parser and Prism"
+  signatures:
+    - "syntax:can't find string \"STR\" anywhere before EOF"
+  cops:
+    - Style/RedundantSort
+    - Layout/DotPosition
