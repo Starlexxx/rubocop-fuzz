@@ -1872,3 +1872,12 @@
   cops:
     - Style/RedundantSort
     - Layout/DotPosition
+
+- pr: 16606
+  status: open
+  note: "ConcatArrayLiterals exposed an extra comma inserted by TrailingCommaInArrayLiteral in a multiline concat argument (fuzz #240, snippets #232, run 47633312467; five inputs verified with Parser and Prism)"
+  signatures:
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops:
+    - Style/ConcatArrayLiterals
+    - Style/TrailingCommaInArrayLiteral
