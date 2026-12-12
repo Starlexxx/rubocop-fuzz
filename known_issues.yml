@@ -1881,3 +1881,34 @@
   cops:
     - Style/ConcatArrayLiterals
     - Style/TrailingCommaInArrayLiteral
+
+- pr: rubocop-rails#1700
+  status: open
+  note: "ActionControllerFlashBeforeRender called right_siblings on nil for a top-level flash assignment (plugin run #256)"
+  signatures:
+    - "Rails/ActionControllerFlashBeforeRender: NoMethodError: :Cop::Rails::ActionControllerFlashBeforeRender#use_redirect_to?': undefined method 'right_siblings' for nil"
+  cops: [Rails/ActionControllerFlashBeforeRender]
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact left a comma on a separate line inside a hash when removing a line-leading .compact (woods controller_extractor.rb, plugin run #256)"
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Performance/MapCompact]
+
+- pr: rubocop-rspec#2259
+  status: open
+  note: "ExcessiveDocstringSpacing removed the opening delimiter of a percent-literal description (empty_interpolation_spec.rb, plugin run #256)"
+  signatures: ['syntax:unknown type of %string']
+  cops: [RSpec/ExcessiveDocstringSpacing, Style/PercentLiteralDelimiters]
+
+- pr: rubocop-rails#1717
+  status: open
+  note: "AssertNot reported a correction that did not change a multiline assert call (rake test_rake_application.rb, plugin run #256)"
+  signatures: ['loop:Rails/AssertNot']
+  cops: [Rails/AssertNot]
+
+- pr: rubocop-minitest#381
+  status: open
+  note: "EmptyLineBeforeAssertionMethods inserts a blank line before an assertion used as an argument and EmptyLinesAroundArguments removes it (plugin run #256)"
+  signature_regex: '^loop:'
+  cops: [Layout/EmptyLinesAroundArguments, Minitest/EmptyLineBeforeAssertionMethods]
