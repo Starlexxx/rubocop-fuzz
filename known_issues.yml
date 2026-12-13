@@ -1882,6 +1882,12 @@
     - Style/ConcatArrayLiterals
     - Style/TrailingCommaInArrayLiteral
 
+- pr: 16639
+  status: open
+  note: "ArrayFirstLast removed a preceding argument's heredoc when rewriting multiline indexing (snippets #255; five inputs verified with Parser and Prism)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  cops: [Style/ArrayFirstLast]
+
 - pr: rubocop-rails#1700
   status: open
   note: "ActionControllerFlashBeforeRender called right_siblings on nil for a top-level flash assignment (plugin run #256)"
