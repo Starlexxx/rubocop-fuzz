@@ -1864,9 +1864,9 @@
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/RedundantDoubleSplatHashBraces]
 
-- pr: 16595
-  status: open
-  note: "RedundantSort removed the heredoc between a trailing dot and first/last; DotPosition exposes this in nightly #241 (run 47777258812); three inputs verified with Parser and Prism"
+- pr: 16610
+  status: merged
+  note: "RedundantSort removed the heredoc between a trailing dot and first/last after DotPosition correction (fuzz #244, nightly #241 and #254). #16610 replaced #16595; the two #254 samples fail on 63979e6 and pass on 46475ff with Parser and Prism."
   signatures:
     - "syntax:can't find string \"STR\" anywhere before EOF"
   cops:
