@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16643
+  status: open
+  note: "Semicolon removed the separator before block-local variables (snippets #260, 368dd2ff315f8132)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting '|'"]
+  cops: [Style/Semicolon]
+
 - pr: 16513
   status: open
   note: "ClassMethodsDefinitions expanded one singleton class argument into multiple statements (#163, packed run 2026112521 and single-cop replay on aa7b555b6; both samples pass on the fix)"
@@ -438,6 +444,12 @@
   signature_regex: "^loop:.*Layout/IndentationStyle"
   cops: [Layout/ArgumentAlignment, Layout/ClosingHeredocIndentation]
 
+- pr: rubocop-rspec#2260
+  status: merged
+  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block"]
+  cops: [RSpec/MetadataStyle, Layout/LineLength]
+
 - pr: 16322
   status: merged
   note: "LineLength rewrote an over-limit endless method with a heredoc body into multiline with `end` before the heredoc body (same EndlessMethodRewriter bug as #16321; found by hand)"
@@ -853,18 +865,10 @@
     - RSpec/Output
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing wrote values between mixed quotes / dropped escapes (openfoodnetwork ability_spec.rb)"
-  signature_regex: "^syntax:.*unexpected (local variable or method|constant)"
-  cops:
-    - RSpec/ExcessiveDocstringSpacing
-
-- pr: rubocop-rspec#2260
-  status: open
-  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
-  signature_regex: "^syntax:.*unexpected .do'"
-  cops:
-    - RSpec/MetadataStyle
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'end' or dummy end"]
+  cops: [RSpec/ExcessiveDocstringSpacing]
 
 - pr: rubocop-minitest#370
   status: merged
@@ -1908,7 +1912,7 @@
   cops: [Performance/MapCompact]
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing removed the opening delimiter of a percent-literal description (empty_interpolation_spec.rb, plugin run #256)"
   signatures: ['syntax:unknown type of %string']
   cops: [RSpec/ExcessiveDocstringSpacing, Style/PercentLiteralDelimiters]
@@ -1920,7 +1924,17 @@
   cops: [Rails/AssertNot]
 
 - pr: rubocop-minitest#381
-  status: open
+  status: merged
   note: "EmptyLineBeforeAssertionMethods inserts a blank line before an assertion used as an argument and EmptyLinesAroundArguments removes it (plugin run #256)"
-  signature_regex: '^loop:'
+  signatures:
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken"
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken+Style/ModuleFunction"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Lint/AssignmentInCondition+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/StringLiterals"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters+Style/EvalWithLocation"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/EvalWithLocation"
   cops: [Layout/EmptyLinesAroundArguments, Minitest/EmptyLineBeforeAssertionMethods]
