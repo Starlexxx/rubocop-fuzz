@@ -4,6 +4,26 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-rails#1720
+  status: open
+  note: "Delegate generated a command-style call inside an array, call or ternary expression (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected ')'"
+    - "syntax:syntax error, unexpected ')', expecting =>"
+    - "syntax:syntax error, unexpected ',', expecting =>"
+    - "syntax:syntax error, unexpected '\\n', expecting =>"
+    - "syntax:syntax error, unexpected symbol literal, expecting 'do' or '{' or '('"
+  cops: [Rails/Delegate]
+
+- pr: rubocop-rails#1721
+  status: open
+  note: "UniqBeforePluck left a block pass after pluck when uniq used &:first (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected '(', expecting ')'"
+    - "syntax:syntax error, unexpected '(', expecting ':'"
+    - "syntax:syntax error, unexpected '(', expecting end-of-input"
+  cops: [Rails/UniqBeforePluck, Style/ArrayFirstLast, Style/SymbolProc]
+
 - pr: 16649
   status: open
   note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
