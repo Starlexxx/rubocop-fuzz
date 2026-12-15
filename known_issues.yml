@@ -647,6 +647,12 @@
   signature_regex: '^Style/SingleLineMethods: Parser::ClobberingError'
   cops: [Style/SingleLineMethods]
 
+- pr: 16608
+  status: open
+  note: "YodaCondition drops the heredoc body between the comparison operator and nil when reversing the operands (fuzz #239, reports #254, #255, #260 and #261)"
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/YodaCondition]
+
 - pr: 16236
   status: merged
   note: "HeredocDelimiterCase: quote inside quoted delimiter `<<~'EDGE\"CASE'` -> closing rewritten to `edge` (snippet corpus)"
