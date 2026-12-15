@@ -24,6 +24,24 @@
     - "syntax:syntax error, unexpected '(', expecting end-of-input"
   cops: [Rails/UniqBeforePluck, Style/ArrayFirstLast, Style/SymbolProc]
 
+- pr: 16652
+  status: open
+  note: "RaiseArgs discarded the enclosing fetch key when expanding RuntimeError.new; the same block also needs rubocop#16651 (snippets #260)"
+  signatures: ['syntax:can''t find string "KEY" anywhere before EOF']
+  cops: [Style/RaiseArgs, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16653
+  status: open
+  note: "FirstMethodArgumentLineBreak moved an argument into a heredoc while MultilineBlockLayout moved the block body; see also rubocop#16651 and rubocop#16652 (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16651
+  status: open
+  note: "MultilineBlockLayout moved the start of a call into the fetch key heredoc, leaving a dangling parenthesis; constructor expansion can also require rubocop#16652 (snippets #260)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
 - pr: 16649
   status: open
   note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
