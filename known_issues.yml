@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16649
+  status: open
+  note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected '='"]
+  cops: [Style/DefWithParentheses, Style/RedundantLineContinuation]
+
+- pr: 16650
+  status: open
+  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254)"
+  signatures:
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"
+    - "loop:Layout/HeredocIndentation+Style/RedundantRegexpCharacterClass"
+    - "syntax:can't find string \"X\" anywhere before EOF"
+    - "syntax:can't find string \"x\" anywhere before EOF"
+    - "syntax:syntax error, unexpected backslash, expecting ']'"
+  cops: [Style/RedundantRegexpCharacterClass]
+
 - pr: 16643
   status: open
   note: "Semicolon removed the separator before block-local variables (snippets #260, 368dd2ff315f8132)"
