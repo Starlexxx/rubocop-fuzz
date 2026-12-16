@@ -192,6 +192,12 @@
   signatures: ["syntax:syntax error, unexpected `end'"]
   cops: [Style/RaiseArgs, Style/TrailingCommaInArguments]
 
+- pr: 16275
+  status: open
+  note: "MultilineMethodCallBraceLayout stranded code after the closing parenthesis on the EOS terminator (snippets #255, #260, #264; nightly #261)"
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout]
+
 - pr: 16471
   status: merged
   note: "(koic #16471, #16460 closed; original packed example verified on 8fd72f2ef) RedundantInterpolationUnfreeze removed String.new while TrailingCommaInArguments inserted a comma after its interpolated string (packed seed 2026111915, spec-snippets.55; verified with both cops and the original config on the PR branch)"
@@ -287,12 +293,6 @@
   note: "Style/For copied the loop variable verbatim: `for (x,) in` -> `|(x,)|` syntax error; `for x, in` -> `|x|` (whole element). Now drops trailing comma inside parens, keeps top-level one (runs 2026110910/2026111420/2026111422; previously tagged as #15775 regression)"
   signature_regex: "^syntax:syntax error, unexpected '\\)'"
   cops: [Style/For]
-
-- pr: 16275
-  status: open
-  note: "MultilineMethodCallBraceLayout moved `)` above the heredoc body while other code followed it (`]`, `}` of interpolation, `, bar)`, `if cond`) -> heredoc left unterminated; #16275 leaves those uncorrected / moves only a same-line chain (local run 2026111422, 4 files, verified on branch)"
-  signature_regex: "^syntax:can't find string \"EOS\" anywhere before EOF"
-  cops: [Layout/MultilineMethodCallBraceLayout]
 
 - pr: 16401
   status: merged
