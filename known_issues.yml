@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16620
+  status: open
+  note: "RedundantSelf turned self.it into an implicit parameter in a block with explicit parameters on Ruby 3.4+ (#251, snippets #264)"
+  signatures: ["syntax:ordinary parameter is defined"]
+  cops: [Style/RedundantSelf]
+
 - pr: 16513
   status: open
   note: "ClassMethodsDefinitions expanded one singleton class argument into multiple statements (#163, packed run 2026112521 and single-cop replay on aa7b555b6; both samples pass on the fix)"
