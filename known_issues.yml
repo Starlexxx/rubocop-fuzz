@@ -575,6 +575,12 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1724
+  status: open
+  note: "EagerEvaluationLogMessage and RedundantInterpolation wrapped a logging block in argument parentheses (plugin #256, snippet 5368ed01b3a37302)"
+  signatures: ["syntax:syntax error, unexpected '}', expecting =>"]
+  cops: [Rails/EagerEvaluationLogMessage, Style/RedundantInterpolation]
+
 - pr: rubocop-rails#1723
   status: open
   note: "LinkToBlank repeatedly added rel outside the target hash when another argument followed it (plugin #256, snippet a04dcc0936ef0ca3)"
