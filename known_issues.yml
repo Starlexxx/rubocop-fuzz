@@ -279,7 +279,12 @@
 - pr: 16404
   status: open
   note: "Tab indentation loop in hashes (snippets #264): rubocop#16404 protects later elements; a leading keyword splat needs rubocop#16661"
-  signatures: ["loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"]
+  signatures:
+    - "loop:Layout/ArgumentAlignment+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
+    - "loop:Layout/ArrayAlignment+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Lint/UselessAssignment"
   cops: [Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
 
 - pr: 16403
