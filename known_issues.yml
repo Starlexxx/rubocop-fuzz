@@ -575,6 +575,17 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1723
+  status: open
+  note: "LinkToBlank repeatedly added rel outside the target hash when another argument followed it (plugin #256, snippet a04dcc0936ef0ca3)"
+  signatures:
+    - "loop:Layout/ArgumentAlignment+Layout/FirstArgumentIndentation+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/TrailingCommaInArguments"
+    - "loop:Layout/LineLength+Rails/LinkToBlank"
+    - "loop:Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank"
+  cops: [Rails/LinkToBlank]
+
 - pr: rubocop-performance#563
   status: open
   note: "Count removed the call that SingleLineBlockChain put on a new line, leaving a modifier or comma stranded (plugin #256, snippets 8c9eb18fbddc79b5 and c8c92cfe0ca338ef)"
