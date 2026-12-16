@@ -575,6 +575,14 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-performance#563
+  status: open
+  note: "Count removed the call that SingleLineBlockChain put on a new line, leaving a modifier or comma stranded (plugin #256, snippets 8c9eb18fbddc79b5 and c8c92cfe0ca338ef)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Performance/Count, Layout/SingleLineBlockChain]
+
 - pr: rubocop-performance#556
   status: merged
   note: "MapCompact: call taking `map do..end.compact` as argument treated as chained method, whole `end.compact` line removed (aws-sdk-s3 multipart_file_uploader.rb, plugin #65)"
