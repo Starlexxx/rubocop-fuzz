@@ -167,6 +167,17 @@
   signatures: ["syntax:syntax error, unexpected end-of-input"]
   cops: [Lint/UselessMethodDefinition]
 
+- pr: 16605
+  status: open
+  note: "SingleLineMethods inserted a newline after a heredoc opener, turning the closing end into heredoc text (#226, snippets #275)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected end-of-input, expecting 'end' or dummy end"
+    - "syntax:syntax error, unexpected end-of-input, expecting '}'"
+    - "syntax:syntax error, unexpected '}'"
+    - "syntax:syntax error, unexpected '}', expecting 'end' or dummy end"
+  cops: [Style/SingleLineMethods]
+
 - pr: 16488
   status: merged
   note: "SwapValues replaced whole lines, dropping the closing parenthesis of a call around the swap (targeted #134 replay on 9f83eea95; verified on the PR branch)"
