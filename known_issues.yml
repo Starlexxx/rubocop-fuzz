@@ -46,6 +46,18 @@
   signatures: ["syntax:can't find string \"KEY\" anywhere before EOF"]
   cops: [Style/DigChain]
 
+- pr: 16609
+  status: open
+  note: "HashLookupMethod and ArrayFirstLast can each drop an intervening STR heredoc when rewriting an index. Both #16609 and #16639 are needed (packed #255, #260, #261, #264)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  cops: [Style/ArrayFirstLast, Style/HashLookupMethod]
+
+- pr: 16639
+  status: open
+  note: "ArrayFirstLast dropped a heredoc body inside multiline indexing (snippets #255, #260, #264; nightly #261)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  cops: [Style/ArrayFirstLast]
+
 - pr: 16496
   status: merged
   note: "SingleArgumentDig discarded a heredoc key when replacing dig with brackets (#144, targeted replay on c99f0c819; cop-only and trailing-comma replays pass on the fix)"
@@ -1887,12 +1899,6 @@
   cops:
     - Style/ConcatArrayLiterals
     - Style/TrailingCommaInArrayLiteral
-
-- pr: 16639
-  status: open
-  note: "ArrayFirstLast removed a preceding argument's heredoc when rewriting multiline indexing (snippets #255; five inputs verified with Parser and Prism)"
-  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
-  cops: [Style/ArrayFirstLast]
 
 - pr: rubocop-rails#1700
   status: open
