@@ -360,6 +360,18 @@
   signature_regex: "^syntax:syntax error, unexpected ','"
   cops: [Lint/RedundantCopEnableDirective, Layout/CommentIndentation]
 
+- pr: 16662
+  status: open
+  note: "ParenthesesAsGroupedExpression removed the space while IfUnlessModifier converted the grouped argument to a bare modifier (snippets #255 and #260)"
+  signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting ')'"]
+  cops: [Lint/ParenthesesAsGroupedExpression, Style/IfUnlessModifier]
+
+- pr: 16658
+  status: open
+  note: "IfUnlessModifier left a bare modifier after < in a superclass expression (snippets #260 and #264)"
+  signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting '\\n' or ';'"]
+  cops: [Style/IfUnlessModifier]
+
 - pr: 16374
   status: merged
   note: "IfUnlessModifierOfIfUnless wrapped the inner modifier with end at the same offset where MCWAP inserts the closing paren for a command-call condition (a if foo 1 if c -> foo(1 end)) (local run 2026110910, 9 files)"
