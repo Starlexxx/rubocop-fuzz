@@ -324,9 +324,9 @@
 
 - pr: 16660
   status: open
-  note: "RedundantInterpolation turned a setter with a do/end block on the right into a reader call (packed snippets #255, nightly #261)"
+  note: "RedundantInterpolation turned a setter with a do/end block on the right into a reader call (snippets #255 and #275, nightly #261)"
   signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
-  cops: [Style/RedundantInterpolation, Layout/MultilineAssignmentLayout]
+  cops: [Style/RedundantInterpolation]
 
 - pr: 16489
   status: merged
