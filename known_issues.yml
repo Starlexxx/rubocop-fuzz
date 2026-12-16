@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16659
+  status: open
+  note: "RedundantParentheses removed grouping around a command with a do/end block, including chained calls (snippets #255 and #264)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
+  cops: [Style/RedundantParentheses]
+
 - pr: 16513
   status: open
   note: "ClassMethodsDefinitions expanded one singleton class argument into multiple statements (#163, packed run 2026112521 and single-cop replay on aa7b555b6; both samples pass on the fix)"
