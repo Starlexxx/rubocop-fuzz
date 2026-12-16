@@ -575,6 +575,12 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1725
+  status: open
+  note: "FindByOrAssignmentMemoization exposed an if modifier when call parentheses were removed (plugin #256, snippet e0a25719664cadef)"
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Rails/FindByOrAssignmentMemoization, Style/MethodCallWithArgsParentheses]
+
 - pr: rubocop-rails#1724
   status: open
   note: "EagerEvaluationLogMessage and RedundantInterpolation wrapped a logging block in argument parentheses (plugin #256, snippet 5368ed01b3a37302)"
