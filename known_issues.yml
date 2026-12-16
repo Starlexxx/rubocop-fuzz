@@ -581,6 +581,43 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1725
+  status: open
+  note: "FindByOrAssignmentMemoization exposed an if modifier when call parentheses were removed (plugin #256, snippet e0a25719664cadef)"
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Rails/FindByOrAssignmentMemoization, Style/MethodCallWithArgsParentheses]
+
+- pr: rubocop-rails#1724
+  status: open
+  note: "EagerEvaluationLogMessage and RedundantInterpolation wrapped a logging block in argument parentheses (plugin #256, snippet 5368ed01b3a37302)"
+  signatures: ["syntax:syntax error, unexpected '}', expecting =>"]
+  cops: [Rails/EagerEvaluationLogMessage, Style/RedundantInterpolation]
+
+- pr: rubocop-rails#1723
+  status: open
+  note: "LinkToBlank repeatedly added rel outside the target hash when another argument followed it (plugin #256, snippet a04dcc0936ef0ca3)"
+  signatures:
+    - "loop:Layout/ArgumentAlignment+Layout/FirstArgumentIndentation+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/TrailingCommaInArguments"
+    - "loop:Layout/LineLength+Rails/LinkToBlank"
+    - "loop:Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank"
+  cops: [Rails/LinkToBlank]
+
+- pr: rubocop-performance#555
+  status: open
+  note: "MapCompact left a dot or a detached modifier after SingleLineBlockChain split the call (plugin #256, snippets 162d5b762730bf6d, ff2d96df5930789a and 3b8e14b0a7dc0920)"
+  signatures: ["syntax:syntax error, unexpected end-of-input"]
+  cops: [Performance/MapCompact, Layout/SingleLineBlockChain]
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count removed the call that SingleLineBlockChain put on a new line, leaving a modifier or comma stranded (plugin #256, snippets 8c9eb18fbddc79b5 and c8c92cfe0ca338ef)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Performance/Count, Layout/SingleLineBlockChain]
+
 - pr: rubocop-performance#556
   status: merged
   note: "MapCompact: call taking `map do..end.compact` as argument treated as chained method, whole `end.compact` line removed (aws-sdk-s3 multipart_file_uploader.rb, plugin #65)"
@@ -727,8 +764,10 @@
 
 - pr: rubocop-rails#1683
   status: open
-  note: "Rails/IndexBy + Layout/SingleLineBlockChain same pass: newline left before `do` of `for ... in x.index_by {...}` (rspec-rails lib/rspec-rails.rb, plugin #65)"
-  signature_regex: "^syntax:syntax error, unexpected .do.$"
+  note: "IndexBy removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or loop body (plugins #256 and #65)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected 'do'"
   cops: [Rails/IndexBy, Layout/SingleLineBlockChain]
 
 - pr: 16196
@@ -1013,6 +1052,14 @@
   note: "HashAlignment table deleting a same-line double splat, syntax-error variant (net-connector progress.rb, #49; verified on branch)"
   signature_regex: "^syntax:syntax error, unexpected .*, expecting .\\)."
   cops: [Layout/HashAlignment]
+
+- pr: rubocop-rails#1683
+  status: open
+  note: "IndexWith removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or comma (plugin #256)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Rails/IndexWith, Layout/SingleLineBlockChain]
 
 - pr: 16138
   status: merged
