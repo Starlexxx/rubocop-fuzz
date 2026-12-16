@@ -1645,6 +1645,12 @@
   signatures:
     - "syntax:unexpected ':', expecting end-of-input"
 
+- pr: 16586
+  status: open
+  note: "HashSyntax left super without parentheses after omitting the final keyword value in an endless method, so the next line was parsed as its value (snippets #260)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/HashSyntax, Style/SuperWithArgsParentheses]
+
 - pr: 15862
   status: merged
   note: HashSyntax shorthand parens + MethodCallWithArgsParentheses same pass -> `set(bar:))` (found by rubocop-nightly, cumo)
