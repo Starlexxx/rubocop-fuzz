@@ -216,6 +216,18 @@
   signature_regex: "^syntax:can't find string \".*\" anywhere before EOF"
   cops: [Style/FileWrite]
 
+- pr: 16660
+  status: open
+  note: "RedundantInterpolation removed the assignment operator from a setter with an endless method definition on the right (snippets #255, nightly #261)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/RedundantInterpolation]
+
+- pr: 16660
+  status: open
+  note: "RedundantInterpolation turned a setter with a do/end block on the right into a reader call (packed snippets #255, nightly #261)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
+  cops: [Style/RedundantInterpolation, Layout/MultilineAssignmentLayout]
+
 - pr: 16489
   status: merged
   note: "RedundantInterpolation discarded the heredoc body between a call and the closing interpolation brace (snippet #131, seed 2026112206; reproduced in isolation on 77d0e31cc and verified on the PR branch)"
