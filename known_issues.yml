@@ -2039,8 +2039,11 @@
 
 - pr: 16544
   status: open
-  note: "RedundantFreeze left empty parentheses on a frozen string literal when removing .freeze() (targeted #194 replay on Parser and Prism)"
-  signatures: ["syntax:syntax error, unexpected '(', expecting ')'"]
+  note: "RedundantFreeze left empty parentheses (#194) or a newline before a comma or modifier when removing a multiline freeze call (nightly #254 and snippets #275)"
+  signatures:
+    - "syntax:syntax error, unexpected '(', expecting ')'"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+    - "syntax:syntax error, unexpected end-of-input"
   cops: [Style/RedundantFreeze]
 
 - pr: 16548
