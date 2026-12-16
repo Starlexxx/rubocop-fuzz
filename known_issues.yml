@@ -252,6 +252,14 @@
   signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
   cops: [Style/RedundantInterpolation]
 
+- pr: 16621
+  status: open
+  note: "OperatorMethodCall removed the continuation dot before != after a heredoc (#234; reports #254, #255, #260, #261, #264). Packed cases that also reverse the comparison need #16608 as well."
+  signatures:
+    - "syntax:syntax error, unexpected !="
+    - "syntax:syntax error, unexpected !=, expecting ')'"
+  cops: [Style/OperatorMethodCall]
+
 - pr: 16421
   status: merged
   note: "OperatorMethodCall turned argument parens into grouping parens and kept a trailing comma (`foo.<<(\\n  {...},\\n)` -> `foo <<(...,)`); TrailingCommaInArguments adds the comma in the same pass -> comma removed + incompat (run 2026111610, 3 files)"
