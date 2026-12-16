@@ -10,6 +10,77 @@
   signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
   cops: [Style/RedundantParentheses]
 
+- pr: rubocop-rails#1720
+  status: open
+  note: "Delegate generated a command-style call inside an array, call or ternary expression (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected ')'"
+    - "syntax:syntax error, unexpected ')', expecting =>"
+    - "syntax:syntax error, unexpected ',', expecting =>"
+    - "syntax:syntax error, unexpected '\\n', expecting =>"
+    - "syntax:syntax error, unexpected symbol literal, expecting 'do' or '{' or '('"
+  cops: [Rails/Delegate]
+
+- pr: rubocop-rails#1721
+  status: open
+  note: "UniqBeforePluck left a block pass after pluck when uniq used &:first (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected '(', expecting ')'"
+    - "syntax:syntax error, unexpected '(', expecting ':'"
+    - "syntax:syntax error, unexpected '(', expecting end-of-input"
+  cops: [Rails/UniqBeforePluck, Style/ArrayFirstLast, Style/SymbolProc]
+
+- pr: 16652
+  status: open
+  note: "RaiseArgs discarded the enclosing fetch key when expanding RuntimeError.new; the same block also needs rubocop#16651 (snippets #260)"
+  signatures: ['syntax:can''t find string "KEY" anywhere before EOF']
+  cops: [Style/RaiseArgs, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16653
+  status: open
+  note: "FirstMethodArgumentLineBreak moved an argument into a heredoc while MultilineBlockLayout moved the block body; see also rubocop#16651 and rubocop#16652 (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16651
+  status: open
+  note: "MultilineBlockLayout moved the start of a call into the fetch key heredoc, leaving a dangling parenthesis; constructor expansion can also require rubocop#16652 (snippets #260)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16649
+  status: open
+  note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected '='"]
+  cops: [Style/DefWithParentheses, Style/RedundantLineContinuation]
+
+- pr: 16650
+  status: open
+  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254)"
+  signatures:
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"
+    - "loop:Layout/HeredocIndentation+Style/RedundantRegexpCharacterClass"
+    - "syntax:can't find string \"X\" anywhere before EOF"
+    - "syntax:can't find string \"x\" anywhere before EOF"
+    - "syntax:syntax error, unexpected backslash, expecting ']'"
+  cops: [Style/RedundantRegexpCharacterClass]
+
+- pr: 16643
+  status: open
+  note: "Semicolon removed the separator before block-local variables (snippets #260, 368dd2ff315f8132)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting '|'"]
+  cops: [Style/Semicolon]
+
+- pr: 16620
+  status: open
+  note: "RedundantSelf turned self.it into an implicit parameter in a block with explicit parameters on Ruby 3.4+ (#251, snippets #264)"
+  signatures: ["syntax:ordinary parameter is defined"]
+  cops: [Style/RedundantSelf]
+
 - pr: 16513
   status: open
   note: "ClassMethodsDefinitions expanded one singleton class argument into multiple statements (#163, packed run 2026112521 and single-cop replay on aa7b555b6; both samples pass on the fix)"
@@ -51,6 +122,18 @@
   note: "DigChain dropped a heredoc key when collapsing chained dig calls (#146, targeted replay on c99f0c819; the same input passes on the fix)"
   signatures: ["syntax:can't find string \"KEY\" anywhere before EOF"]
   cops: [Style/DigChain]
+
+- pr: 16609
+  status: open
+  note: "HashLookupMethod and ArrayFirstLast can each drop an intervening STR heredoc when rewriting an index. Both #16609 and #16639 are needed (packed #255, #260, #261, #264)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  cops: [Style/ArrayFirstLast, Style/HashLookupMethod]
+
+- pr: 16639
+  status: open
+  note: "ArrayFirstLast dropped a heredoc body inside multiline indexing (snippets #255, #260, #264; nightly #261)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  cops: [Style/ArrayFirstLast]
 
 - pr: 16496
   status: merged
@@ -198,6 +281,12 @@
   signatures: ["syntax:syntax error, unexpected `end'"]
   cops: [Style/RaiseArgs, Style/TrailingCommaInArguments]
 
+- pr: 16275
+  status: open
+  note: "MultilineMethodCallBraceLayout stranded code after the closing parenthesis on the EOS terminator (snippets #255, #260, #264; nightly #261)"
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout]
+
 - pr: 16471
   status: merged
   note: "(koic #16471, #16460 closed; original packed example verified on 8fd72f2ef) RedundantInterpolationUnfreeze removed String.new while TrailingCommaInArguments inserted a comma after its interpolated string (packed seed 2026111915, spec-snippets.55; verified with both cops and the original config on the PR branch)"
@@ -216,11 +305,31 @@
   signature_regex: "^syntax:can't find string \".*\" anywhere before EOF"
   cops: [Style/FileWrite]
 
+- pr: 16660
+  status: open
+  note: "RedundantInterpolation removed the assignment operator from a setter with an endless method definition on the right (snippets #255, nightly #261)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/RedundantInterpolation]
+
+- pr: 16660
+  status: open
+  note: "RedundantInterpolation turned a setter with a do/end block on the right into a reader call (packed snippets #255, nightly #261)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
+  cops: [Style/RedundantInterpolation, Layout/MultilineAssignmentLayout]
+
 - pr: 16489
   status: merged
   note: "RedundantInterpolation discarded the heredoc body between a call and the closing interpolation brace (snippet #131, seed 2026112206; reproduced in isolation on 77d0e31cc and verified on the PR branch)"
   signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
   cops: [Style/RedundantInterpolation]
+
+- pr: 16621
+  status: open
+  note: "OperatorMethodCall removed the continuation dot before != after a heredoc (#234; reports #254, #255, #260, #261, #264). Packed cases that also reverse the comparison need #16608 as well."
+  signatures:
+    - "syntax:syntax error, unexpected !="
+    - "syntax:syntax error, unexpected !=, expecting ')'"
+  cops: [Style/OperatorMethodCall]
 
 - pr: 16421
   status: merged
@@ -284,21 +393,20 @@
 
 - pr: 16404
   status: open
-  note: "IndentationStyle (tabs) converted fewer leading spaces than the indentation width to zero tabs, removing the indentation; alignment cops (tab = 1 column) put the space back -> loop with HashAlignment/FirstHashElementIndentation; now offense without correction (local run 2026111510, 12+ files)"
-  signature_regex: "^loop:.*Layout/HashAlignment.*Layout/IndentationStyle"
-  cops: [Layout/IndentationStyle, Layout/HashAlignment, Layout/FirstHashElementIndentation]
+  note: "Tab indentation loop in hashes (snippets #264): rubocop#16404 protects later elements; a leading keyword splat needs rubocop#16661"
+  signatures:
+    - "loop:Layout/ArgumentAlignment+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
+    - "loop:Layout/ArrayAlignment+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
+    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Lint/UselessAssignment"
+  cops: [Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
 
 - pr: 16403
   status: merged
   note: "Style/For copied the loop variable verbatim: `for (x,) in` -> `|(x,)|` syntax error; `for x, in` -> `|x|` (whole element). Now drops trailing comma inside parens, keeps top-level one (runs 2026110910/2026111420/2026111422; previously tagged as #15775 regression)"
   signature_regex: "^syntax:syntax error, unexpected '\\)'"
   cops: [Style/For]
-
-- pr: 16275
-  status: open
-  note: "MultilineMethodCallBraceLayout moved `)` above the heredoc body while other code followed it (`]`, `}` of interpolation, `, bar)`, `if cond`) -> heredoc left unterminated; #16275 leaves those uncorrected / moves only a same-line chain (local run 2026111422, 4 files, verified on branch)"
-  signature_regex: "^syntax:can't find string \"EOS\" anywhere before EOF"
-  cops: [Layout/MultilineMethodCallBraceLayout]
 
 - pr: 16401
   status: merged
@@ -359,6 +467,18 @@
   note: "(koic) RedundantCopEnableDirective with text after the directive, CommentIndentation variant with unexpected comma (local run 2026110910, 11 files, all converge on master 906d65244+)"
   signature_regex: "^syntax:syntax error, unexpected ','"
   cops: [Lint/RedundantCopEnableDirective, Layout/CommentIndentation]
+
+- pr: 16662
+  status: open
+  note: "ParenthesesAsGroupedExpression removed the space while IfUnlessModifier converted the grouped argument to a bare modifier (snippets #255 and #260)"
+  signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting ')'"]
+  cops: [Lint/ParenthesesAsGroupedExpression, Style/IfUnlessModifier]
+
+- pr: 16658
+  status: open
+  note: "IfUnlessModifier left a bare modifier after < in a superclass expression (snippets #260 and #264)"
+  signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting '\\n' or ';'"]
+  cops: [Style/IfUnlessModifier]
 
 - pr: 16374
   status: merged
@@ -443,6 +563,12 @@
   note: "IndentationStyle tabs converted the closing delimiter of a heredoc nested in another heredoc (Prism heredoc_body of the outer heredoc stops at the nested one when nothing follows), ClosingHeredocIndentation re-added spaces -> growing loop (local run 2026110818, 3 files)"
   signature_regex: "^loop:.*Layout/IndentationStyle"
   cops: [Layout/ArgumentAlignment, Layout/ClosingHeredocIndentation]
+
+- pr: rubocop-rspec#2260
+  status: merged
+  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block"]
+  cops: [RSpec/MetadataStyle, Layout/LineLength]
 
 - pr: 16322
   status: merged
@@ -581,6 +707,43 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1725
+  status: open
+  note: "FindByOrAssignmentMemoization exposed an if modifier when call parentheses were removed (plugin #256, snippet e0a25719664cadef)"
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Rails/FindByOrAssignmentMemoization, Style/MethodCallWithArgsParentheses]
+
+- pr: rubocop-rails#1724
+  status: open
+  note: "EagerEvaluationLogMessage and RedundantInterpolation wrapped a logging block in argument parentheses (plugin #256, snippet 5368ed01b3a37302)"
+  signatures: ["syntax:syntax error, unexpected '}', expecting =>"]
+  cops: [Rails/EagerEvaluationLogMessage, Style/RedundantInterpolation]
+
+- pr: rubocop-rails#1723
+  status: open
+  note: "LinkToBlank repeatedly added rel outside the target hash when another argument followed it (plugin #256, snippet a04dcc0936ef0ca3)"
+  signatures:
+    - "loop:Layout/ArgumentAlignment+Layout/FirstArgumentIndentation+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/HashSyntax"
+    - "loop:Layout/HashAlignment+Layout/TrailingWhitespace+Rails/LinkToBlank+Style/TrailingCommaInArguments"
+    - "loop:Layout/LineLength+Rails/LinkToBlank"
+    - "loop:Layout/MultilineMethodArgumentLineBreaks+Layout/TrailingWhitespace+Rails/LinkToBlank"
+  cops: [Rails/LinkToBlank]
+
+- pr: rubocop-performance#555
+  status: open
+  note: "MapCompact left a dot or a detached modifier after SingleLineBlockChain split the call (plugin #256, snippets 162d5b762730bf6d, ff2d96df5930789a and 3b8e14b0a7dc0920)"
+  signatures: ["syntax:syntax error, unexpected end-of-input"]
+  cops: [Performance/MapCompact, Layout/SingleLineBlockChain]
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count removed the call that SingleLineBlockChain put on a new line, leaving a modifier or comma stranded (plugin #256, snippets 8c9eb18fbddc79b5 and c8c92cfe0ca338ef)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Performance/Count, Layout/SingleLineBlockChain]
+
 - pr: rubocop-performance#556
   status: merged
   note: "MapCompact: call taking `map do..end.compact` as argument treated as chained method, whole `end.compact` line removed (aws-sdk-s3 multipart_file_uploader.rb, plugin #65)"
@@ -653,6 +816,12 @@
   signature_regex: '^Style/SingleLineMethods: Parser::ClobberingError'
   cops: [Style/SingleLineMethods]
 
+- pr: 16608
+  status: open
+  note: "YodaCondition drops the heredoc body between the comparison operator and nil when reversing the operands (fuzz #239, reports #254, #255, #260 and #261)"
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/YodaCondition]
+
 - pr: 16236
   status: merged
   note: "HeredocDelimiterCase: quote inside quoted delimiter `<<~'EDGE\"CASE'` -> closing rewritten to `edge` (snippet corpus)"
@@ -721,8 +890,10 @@
 
 - pr: rubocop-rails#1683
   status: open
-  note: "Rails/IndexBy + Layout/SingleLineBlockChain same pass: newline left before `do` of `for ... in x.index_by {...}` (rspec-rails lib/rspec-rails.rb, plugin #65)"
-  signature_regex: "^syntax:syntax error, unexpected .do.$"
+  note: "IndexBy removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or loop body (plugins #256 and #65)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected 'do'"
   cops: [Rails/IndexBy, Layout/SingleLineBlockChain]
 
 - pr: 16196
@@ -859,18 +1030,10 @@
     - RSpec/Output
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing wrote values between mixed quotes / dropped escapes (openfoodnetwork ability_spec.rb)"
-  signature_regex: "^syntax:.*unexpected (local variable or method|constant)"
-  cops:
-    - RSpec/ExcessiveDocstringSpacing
-
-- pr: rubocop-rspec#2260
-  status: open
-  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
-  signature_regex: "^syntax:.*unexpected .do'"
-  cops:
-    - RSpec/MetadataStyle
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'end' or dummy end"]
+  cops: [RSpec/ExcessiveDocstringSpacing]
 
 - pr: rubocop-minitest#370
   status: merged
@@ -1007,6 +1170,14 @@
   note: "HashAlignment table deleting a same-line double splat, syntax-error variant (net-connector progress.rb, #49; verified on branch)"
   signature_regex: "^syntax:syntax error, unexpected .*, expecting .\\)."
   cops: [Layout/HashAlignment]
+
+- pr: rubocop-rails#1683
+  status: open
+  note: "IndexWith removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or comma (plugin #256)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Rails/IndexWith, Layout/SingleLineBlockChain]
 
 - pr: 16138
   status: merged
@@ -1543,6 +1714,12 @@
   signatures:
     - "syntax:unexpected ':', expecting end-of-input"
 
+- pr: 16586
+  status: open
+  note: "HashSyntax left super without parentheses after omitting the final keyword value in an endless method, so the next line was parsed as its value (snippets #260)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/HashSyntax, Style/SuperWithArgsParentheses]
+
 - pr: 15862
   status: merged
   note: HashSyntax shorthand parens + MethodCallWithArgsParentheses same pass -> `set(bar:))` (found by rubocop-nightly, cumo)
@@ -1894,12 +2071,6 @@
     - Style/ConcatArrayLiterals
     - Style/TrailingCommaInArrayLiteral
 
-- pr: 16639
-  status: open
-  note: "ArrayFirstLast removed a preceding argument's heredoc when rewriting multiline indexing (snippets #255; five inputs verified with Parser and Prism)"
-  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
-  cops: [Style/ArrayFirstLast]
-
 - pr: rubocop-rails#1700
   status: open
   note: "ActionControllerFlashBeforeRender called right_siblings on nil for a top-level flash assignment (plugin run #256)"
@@ -1914,7 +2085,7 @@
   cops: [Performance/MapCompact]
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing removed the opening delimiter of a percent-literal description (empty_interpolation_spec.rb, plugin run #256)"
   signatures: ['syntax:unknown type of %string']
   cops: [RSpec/ExcessiveDocstringSpacing, Style/PercentLiteralDelimiters]
@@ -1926,7 +2097,17 @@
   cops: [Rails/AssertNot]
 
 - pr: rubocop-minitest#381
-  status: open
+  status: merged
   note: "EmptyLineBeforeAssertionMethods inserts a blank line before an assertion used as an argument and EmptyLinesAroundArguments removes it (plugin run #256)"
-  signature_regex: '^loop:'
+  signatures:
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken"
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken+Style/ModuleFunction"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Lint/AssignmentInCondition+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/StringLiterals"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters+Style/EvalWithLocation"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/EvalWithLocation"
   cops: [Layout/EmptyLinesAroundArguments, Minitest/EmptyLineBeforeAssertionMethods]
