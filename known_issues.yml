@@ -4,6 +4,71 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-rails#1720
+  status: open
+  note: "Delegate generated a command-style call inside an array, call or ternary expression (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected ')'"
+    - "syntax:syntax error, unexpected ')', expecting =>"
+    - "syntax:syntax error, unexpected ',', expecting =>"
+    - "syntax:syntax error, unexpected '\\n', expecting =>"
+    - "syntax:syntax error, unexpected symbol literal, expecting 'do' or '{' or '('"
+  cops: [Rails/Delegate]
+
+- pr: rubocop-rails#1721
+  status: open
+  note: "UniqBeforePluck left a block pass after pluck when uniq used &:first (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected '(', expecting ')'"
+    - "syntax:syntax error, unexpected '(', expecting ':'"
+    - "syntax:syntax error, unexpected '(', expecting end-of-input"
+  cops: [Rails/UniqBeforePluck, Style/ArrayFirstLast, Style/SymbolProc]
+
+- pr: 16652
+  status: open
+  note: "RaiseArgs discarded the enclosing fetch key when expanding RuntimeError.new; the same block also needs rubocop#16651 (snippets #260)"
+  signatures: ['syntax:can''t find string "KEY" anywhere before EOF']
+  cops: [Style/RaiseArgs, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16653
+  status: open
+  note: "FirstMethodArgumentLineBreak moved an argument into a heredoc while MultilineBlockLayout moved the block body; see also rubocop#16651 and rubocop#16652 (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16651
+  status: open
+  note: "MultilineBlockLayout moved the start of a call into the fetch key heredoc, leaving a dangling parenthesis; constructor expansion can also require rubocop#16652 (snippets #260)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineBlockLayout, Layout/BlockEndNewline]
+
+- pr: 16649
+  status: open
+  note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
+  signatures: ["syntax:syntax error, unexpected '='"]
+  cops: [Style/DefWithParentheses, Style/RedundantLineContinuation]
+
+- pr: 16650
+  status: open
+  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254)"
+  signatures:
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"
+    - "loop:Layout/HeredocIndentation+Style/RedundantRegexpCharacterClass"
+    - "syntax:can't find string \"X\" anywhere before EOF"
+    - "syntax:can't find string \"x\" anywhere before EOF"
+    - "syntax:syntax error, unexpected backslash, expecting ']'"
+  cops: [Style/RedundantRegexpCharacterClass]
+
+- pr: 16643
+  status: open
+  note: "Semicolon removed the separator before block-local variables (snippets #260, 368dd2ff315f8132)"
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting '|'"]
+  cops: [Style/Semicolon]
+
 - pr: 16620
   status: open
   note: "RedundantSelf turned self.it into an implicit parameter in a block with explicit parameters on Ruby 3.4+ (#251, snippets #264)"
@@ -493,6 +558,12 @@
   signature_regex: "^loop:.*Layout/IndentationStyle"
   cops: [Layout/ArgumentAlignment, Layout/ClosingHeredocIndentation]
 
+- pr: rubocop-rspec#2260
+  status: merged
+  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
+  signatures: ["syntax:syntax error, unexpected 'do' for block"]
+  cops: [RSpec/MetadataStyle, Layout/LineLength]
+
 - pr: 16322
   status: merged
   note: "LineLength rewrote an over-limit endless method with a heredoc body into multiline with `end` before the heredoc body (same EndlessMethodRewriter bug as #16321; found by hand)"
@@ -953,18 +1024,10 @@
     - RSpec/Output
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing wrote values between mixed quotes / dropped escapes (openfoodnetwork ability_spec.rb)"
-  signature_regex: "^syntax:.*unexpected (local variable or method|constant)"
-  cops:
-    - RSpec/ExcessiveDocstringSpacing
-
-- pr: rubocop-rspec#2260
-  status: open
-  note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
-  signature_regex: "^syntax:.*unexpected .do'"
-  cops:
-    - RSpec/MetadataStyle
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'end' or dummy end"]
+  cops: [RSpec/ExcessiveDocstringSpacing]
 
 - pr: rubocop-minitest#370
   status: merged
@@ -2016,7 +2079,7 @@
   cops: [Performance/MapCompact]
 
 - pr: rubocop-rspec#2259
-  status: open
+  status: merged
   note: "ExcessiveDocstringSpacing removed the opening delimiter of a percent-literal description (empty_interpolation_spec.rb, plugin run #256)"
   signatures: ['syntax:unknown type of %string']
   cops: [RSpec/ExcessiveDocstringSpacing, Style/PercentLiteralDelimiters]
@@ -2028,7 +2091,17 @@
   cops: [Rails/AssertNot]
 
 - pr: rubocop-minitest#381
-  status: open
+  status: merged
   note: "EmptyLineBeforeAssertionMethods inserts a blank line before an assertion used as an argument and EmptyLinesAroundArguments removes it (plugin run #256)"
-  signature_regex: '^loop:'
+  signatures:
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken"
+    - "loop:Layout/ClassStructure+Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/FormatStringToken+Style/ModuleFunction"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Lint/AssignmentInCondition+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/ClassAndModuleChildren"
+    - "loop:Layout/EmptyLinesAroundArguments+Layout/LineLength+Minitest/EmptyLineBeforeAssertionMethods+Style/StringLiterals"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/BlockDelimiters+Style/EvalWithLocation"
+    - "loop:Layout/EmptyLinesAroundArguments+Minitest/EmptyLineBeforeAssertionMethods+Style/EvalWithLocation"
   cops: [Layout/EmptyLinesAroundArguments, Minitest/EmptyLineBeforeAssertionMethods]
