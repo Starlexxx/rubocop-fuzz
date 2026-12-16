@@ -740,8 +740,10 @@
 
 - pr: rubocop-rails#1683
   status: open
-  note: "Rails/IndexBy + Layout/SingleLineBlockChain same pass: newline left before `do` of `for ... in x.index_by {...}` (rspec-rails lib/rspec-rails.rb, plugin #65)"
-  signature_regex: "^syntax:syntax error, unexpected .do.$"
+  note: "IndexBy removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or loop body (plugins #256 and #65)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected 'do'"
   cops: [Rails/IndexBy, Layout/SingleLineBlockChain]
 
 - pr: 16196
@@ -1026,6 +1028,14 @@
   note: "HashAlignment table deleting a same-line double splat, syntax-error variant (net-connector progress.rb, #49; verified on branch)"
   signature_regex: "^syntax:syntax error, unexpected .*, expecting .\\)."
   cops: [Layout/HashAlignment]
+
+- pr: rubocop-rails#1683
+  status: open
+  note: "IndexWith removed .to_h while SingleLineBlockChain put it on a separate line, splitting off the modifier or comma (plugin #256)"
+  signatures:
+    - "syntax:syntax error, unexpected end-of-input"
+    - "syntax:syntax error, unexpected ',', expecting ')'"
+  cops: [Rails/IndexWith, Layout/SingleLineBlockChain]
 
 - pr: 16138
   status: merged
