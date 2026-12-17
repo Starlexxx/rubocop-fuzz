@@ -54,6 +54,12 @@
   signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
   cops: [Layout/FirstMethodArgumentLineBreak, Layout/MultilineBlockLayout, Layout/BlockEndNewline]
 
+- pr: 16671
+  status: open
+  note: "RescueModifier moved the rescue clause past a closing parenthesis before the heredoc body after parenthesizing a call (nightly #254 and snippets #275)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Style/RescueModifier, Style/MethodCallWithArgsParentheses, Lint/UselessAssignment]
+
 - pr: 16651
   status: open
   note: "MultilineBlockLayout moved the start of a call into the fetch key heredoc, leaving a dangling parenthesis; constructor expansion can also require rubocop#16652 (snippets #260)"
