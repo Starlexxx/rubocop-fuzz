@@ -4,6 +4,35 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16667
+  status: open
+  note: "IdenticalConditionalBranches and Void removed both newlines around a shared branch statement in the same pass (snippets #260 and #275)"
+  signatures:
+    - "syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"
+    - "syntax:syntax error, unexpected local variable or method, expecting 'then' or '\\n' or ';'"
+  cops: [Lint/Void, Style/IdenticalConditionalBranches]
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren removed the separator before the inline end after RedundantLineBreak joined the closing keywords (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"
+  cops: [Style/ClassAndModuleChildren, Layout/RedundantLineBreak, Rails/ApplicationMailer]
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren removed the separator before the inline end after RedundantLineBreak joined the closing keywords (plugin run #256)"
+  signatures:
+    - "syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"
+  cops: [Style/ClassAndModuleChildren, Layout/RedundantLineBreak, Rails/ApplicationController]
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren removed the separator before the inline end after RedundantLineBreak joined the closing keywords (snippets #264, class definition in an argument)"
+  signatures:
+    - "syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"
+  cops: [Style/ClassAndModuleChildren, Layout/RedundantLineBreak, Layout/MultilineMethodArgumentLineBreaks]
+
 - pr: 16668
   status: open
   note: "BlockDelimiters changed which call received a block assigned in a command argument, breaking the trailing addition (nightly #254 and snippets #264; issue #236)"
