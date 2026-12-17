@@ -4,6 +4,18 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16668
+  status: open
+  note: "BlockDelimiters changed which call received a block assigned in a command argument, breaking the trailing addition (nightly #254 and snippets #264; issue #236)"
+  signatures: ["syntax:syntax error, unexpected '+', expecting end-of-input"]
+  cops: [Style/BlockDelimiters, Lint/UselessAssignment]
+
+- pr: 16669
+  status: open
+  note: "AmbiguousRegexpLiteral closed the outer call instead of the nested call when its first argument was a method call on a regexp (snippets #255, #264 and #275)"
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Lint/AmbiguousRegexpLiteral, Style/NestedParenthesizedCalls]
+
 - pr: 16659
   status: open
   note: "RedundantParentheses removed grouping around a command with a do/end block, including chained calls (snippets #255 and #264)"
