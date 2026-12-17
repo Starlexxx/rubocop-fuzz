@@ -4,6 +4,14 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16654
+  status: merged
+  note: "LiteralAsCondition exposed a modifier if without parentheses in a call argument or ternary branch (snippets #260 and #264)"
+  signatures:
+    - "syntax:syntax error, unexpected 'if' modifier, expecting ')'"
+    - "syntax:syntax error, unexpected 'if' modifier, expecting ':'"
+  cops: [Lint/LiteralAsCondition]
+
 - pr: 16667
   status: open
   note: "IdenticalConditionalBranches and Void removed both newlines around a shared branch statement in the same pass (snippets #260 and #275)"
