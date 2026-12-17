@@ -183,14 +183,20 @@
 
 - pr: 16609
   status: open
-  note: "HashLookupMethod and ArrayFirstLast can each drop an intervening STR heredoc when rewriting an index. Both #16609 and #16639 are needed (packed #255, #260, #261, #264)"
-  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  note: "Converting brackets to fetch in HashLookupMethod dropped the body of a heredoc key (nightly #254, #261 and #283; snippets #275)"
+  signatures: ["syntax:can't find string \"KEY\" anywhere before EOF"]
+  cops: [Style/HashLookupMethod]
+
+- pr: 16609
+  status: open
+  note: "HashLookupMethod and ArrayFirstLast can each drop an intervening heredoc when rewriting an index. Both #16609 and #16639 are needed (packed #255, #260, #261, #264; lowercase delimiter in #255 and #260)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF", "syntax:can't find string \"str\" anywhere before EOF"]
   cops: [Style/ArrayFirstLast, Style/HashLookupMethod]
 
 - pr: 16639
   status: open
-  note: "ArrayFirstLast dropped a heredoc body inside multiline indexing (snippets #255, #260, #264; nightly #261)"
-  signatures: ["syntax:can't find string \"STR\" anywhere before EOF"]
+  note: "ArrayFirstLast dropped a heredoc body inside multiline indexing (snippets #255, #260, #264; nightly #261, #283; lowercase delimiter in #275 and #283)"
+  signatures: ["syntax:can't find string \"STR\" anywhere before EOF", "syntax:can't find string \"str\" anywhere before EOF"]
   cops: [Style/ArrayFirstLast]
 
 - pr: 16496
