@@ -2114,6 +2114,12 @@
   signatures: ["syntax:syntax error, unexpected end-of-input, expecting ')'"]
   cops: [Style/MapToSet]
 
+- pr: 16530
+  status: open
+  note: "InverseMethods removed grouping around a command call with a block pass inside an array (snippets #255, #260 and #288; issue #175)"
+  signatures: ["syntax:syntax error, unexpected &, expecting ']'"]
+  cops: [Style/InverseMethods]
+
 - pr: 16517
   status: merged
   note: "InverseMethods raised an error for postfix negation (#167; single-cop replay on Parser and Prism)"
