@@ -4,6 +4,18 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16679
+  status: open
+  note: "RedundantStringCoercion removed the body and terminator between a trailing dot and to_s (snippets #275 and #288)"
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Lint/RedundantStringCoercion, Layout/DotPosition]
+
+- pr: 16680
+  status: open
+  note: "LiteralAsCondition unwrapped a conditional return in a begin block used as a receiver (snippets #255 and #288)"
+  signatures: ["syntax:void value expression"]
+  cops: [Lint/LiteralAsCondition]
+
 - pr: 16654
   status: merged
   note: "LiteralAsCondition exposed a modifier if without parentheses in a call argument or ternary branch (snippets #260 and #264)"
