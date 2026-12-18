@@ -65,6 +65,30 @@
   signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
   cops: [Lint/AmbiguousRegexpLiteral, Style/NestedParenthesizedCalls]
 
+- pr: 16682
+  status: open
+  note: "Removing parentheses and inserting a trailing array comma in one pass left the comma on the heredoc terminator (nightly #283 and snippets #288)"
+  signatures: ["syntax:can't find string \"STRING\" anywhere before EOF"]
+  cops: [Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+
+- pr: 16682
+  status: open
+  note: "Removing parentheses and moving the closing array bracket in one pass left the bracket on the heredoc terminator (snippets #275 and nightly #283)"
+  signatures: ["syntax:can't find string \"STRING\" anywhere before EOF"]
+  cops: [Style/RedundantParentheses, Layout/MultilineArrayBraceLayout]
+
+- pr: 16682
+  status: open
+  note: "Removing parentheses and inserting a trailing array comma in one pass left the comma on the heredoc terminator (nightly #283 and snippets #288)"
+  signatures: ["syntax:can't find string \"string\" anywhere before EOF"]
+  cops: [Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral, Naming/HeredocDelimiterCase]
+
+- pr: 16682
+  status: open
+  note: "Removing parentheses and moving the closing array bracket in one pass left the bracket on the heredoc terminator (snippets #255)"
+  signatures: ["syntax:can't find string \"string\" anywhere before EOF"]
+  cops: [Style/RedundantParentheses, Layout/MultilineArrayBraceLayout, Naming/HeredocDelimiterCase]
+
 - pr: 16659
   status: open
   note: "RedundantParentheses removed grouping around a command with a do/end block, including chained calls (snippets #255 and #264)"
