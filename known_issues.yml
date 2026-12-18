@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16589
+  status: open
+  note: "TrivialAccessors replaced a method definition used inside an array, hash or ternary with an unparenthesized attr_reader or attr_writer call (rubocop-fuzz #213, #254, #260, #275 and #288)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting 'do' or '{' or '('"]
+  cops: [Style/TrivialAccessors]
+
 - pr: 16679
   status: open
   note: "RedundantStringCoercion removed the body and terminator between a trailing dot and to_s (snippets #275 and #288)"
@@ -496,6 +502,12 @@
   signature_regex: '^nonidem:.*Lint/RedundantCopDisableDirective'
   cops: [Lint/RedundantCopDisableDirective]
 
+- pr: 16681
+  status: open
+  note: "NumberConversion replaced &:to_i with a block while RedundantInterpolation wrapped the argument in parentheses (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected '|', expecting '}'"]
+  cops: [Lint/NumberConversion, Style/RedundantInterpolation]
+
 - pr: 16408
   status: merged
   note: "(koic #16408, my #16407 closed; also NestedParenthesizedCalls) NumberConversion replaced `&:to_i` with a brace block and removed the parens while MethodCallWithArgsParentheses added parens in the same pass -> `map({ |i| Integer(i, 10) })`; MCWAP incompat += Lint::NumberConversion (runs 2026111420/2026111510)"
@@ -693,6 +705,12 @@
   note: "LineLength rewrote an over-limit endless method with a heredoc body into multiline with `end` before the heredoc body (same EndlessMethodRewriter bug as #16321; found by hand)"
   signature_regex: "^syntax:"
   cops: [Layout/LineLength]
+
+- pr: 16683
+  status: open
+  note: "Expanding a conditional endless method split a heredoc opened in a preceding statement or default argument (rubocop-fuzz #260, #264, #283 and #288)."
+  signatures: ["syntax:syntax error, unexpected 'end'","syntax:syntax error, unexpected '}', expecting 'end' or dummy end"]
+  cops: [Style/AmbiguousEndlessMethodDefinition, Style/MultilineIfModifier]
 
 - pr: 16321
   status: merged
