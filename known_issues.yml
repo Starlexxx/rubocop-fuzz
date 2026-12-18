@@ -1098,11 +1098,10 @@
     - Rails/DotSeparatedKeys
 
 - pr: rubocop-rspec#2257
-  status: open
-  note: "Output removed `p` without args (a let) -> `[, c]` (openfoodnetwork enterprise_spec.rb)"
-  signature_regex: "^syntax:.*unexpected ','"
-  cops:
-    - RSpec/Output
+  status: merged
+  note: "Output removed a receiverless `p` used as an array element in enterprise_spec.rb (nightly-plugins #225)"
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [RSpec/Output]
 
 - pr: rubocop-rspec#2258
   status: merged
