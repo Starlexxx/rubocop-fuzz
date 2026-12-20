@@ -937,6 +937,12 @@
   signatures: ["syntax:syntax error, unexpected end-of-input"]
   cops: [Performance/MapCompact, Layout/SingleLineBlockChain]
 
+- pr: rubocop-performance#555
+  status: open
+  note: "MapCompact left a dot before end.bar when SingleLineBlockChain split the call during symbol proc conversion (plugin #294, snippet 863f63a12f8a5b32; also fixed on rubocop-performance#549)"
+  signatures: ["syntax:syntax error, unexpected end-of-input, expecting 'end' or dummy end"]
+  cops: [Performance/MapCompact, Layout/SingleLineBlockChain, Layout/DotPosition, Style/SymbolProc]
+
 - pr: rubocop-performance#563
   status: open
   note: "Count removed the call that SingleLineBlockChain put on a new line, leaving a modifier or comma stranded (plugin #256, snippets 8c9eb18fbddc79b5 and c8c92cfe0ca338ef)"
