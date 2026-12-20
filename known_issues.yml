@@ -4,6 +4,18 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16688
+  status: open
+  note: "Void removed a newline while RedundantParentheses unwrapped the preceding heredoc, leaving code on its terminator (rubocop-fuzz #283)."
+  signatures: ["syntax:can't find string \"STRING\" anywhere before EOF"]
+  cops: [Lint/Void, Style/RedundantParentheses, Lint/UselessAssignment]
+
+- pr: 16694
+  status: open
+  note: "Style/For introduced an invalid each do block inside a command argument (rubocop-fuzz #283)."
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting 'end' or dummy end"]
+  cops: [Style/For]
+
 - pr: 16589
   status: open
   note: "TrivialAccessors replaced a method definition used inside an array, hash or ternary with an unparenthesized attr_reader or attr_writer call (rubocop-fuzz #213, #254, #260, #275 and #288)."
