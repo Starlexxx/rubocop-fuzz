@@ -4,6 +4,48 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16689
+  status: open
+  note: "Moving a closing parenthesis and a hash brace in one pass left the brace on a heredoc terminator (rubocop-fuzz #254, #255, #260, #261, #264, #275, #283, #288, #295)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/HeredocArgumentClosingParenthesis, Layout/MultilineHashBraceLayout]
+
+- pr: 16695
+  status: open
+  note: "YodaExpression swapped the receiver with only the first argument of an explicit operator call with two arguments (rubocop-fuzz #288)."
+  signatures: ["syntax:syntax error, unexpected ( arg, expecting ')'", "syntax:syntax error, unexpected ( arg, expecting end-of-input"]
+  cops: [Style/YodaExpression, Lint/AmbiguousOperatorPrecedence]
+
+- pr: 16695
+  status: open
+  note: "YodaExpression swapped the receiver with only the first argument of an explicit operator call with two arguments (rubocop-fuzz #295)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'", "syntax:syntax error, unexpected integer literal, expecting end-of-input"]
+  cops: [Style/YodaExpression]
+
+- pr: 16696
+  status: open
+  note: "RedundantSelfAssignmentBranch moved a trailing modifier onto a heredoc terminator (rubocop-fuzz #275, #283)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/RedundantSelfAssignmentBranch]
+
+- pr: 16697
+  status: open
+  note: "Parenthesizing a command argument during nested ternary expansion put the closing parenthesis before end (rubocop-fuzz #255, #261, #283, #288, #295)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Style/NestedParenthesizedCalls, Style/NestedTernaryOperator]
+
+- pr: 16698
+  status: open
+  note: "EmptyStringInsideInterpolation left an unparenthesized modifier inside a ternary branch (rubocop-fuzz #254, #255, #260, #261, #264, #275, #283, #288)."
+  signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting ':'", "syntax:syntax error, unexpected 'unless' modifier, expecting ':'", "syntax:syntax error, unexpected 'until' modifier, expecting ':'"]
+  cops: [Style/EmptyStringInsideInterpolation]
+
+- pr: 16699
+  status: open
+  note: "Removing a redundant module_function deleted the module declaration on the same line (rubocop-fuzz #275, #288)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Lint/UselessAccessModifier, Style/ModuleFunction]
+
 - pr: 16688
   status: open
   note: "Void removed a newline while RedundantParentheses unwrapped the preceding heredoc, leaving code on its terminator (rubocop-fuzz #283)."
