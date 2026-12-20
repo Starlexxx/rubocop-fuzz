@@ -65,13 +65,13 @@
   cops: [Style/TrivialAccessors]
 
 - pr: 16679
-  status: open
+  status: merged
   note: "RedundantStringCoercion removed the body and terminator between a trailing dot and to_s (snippets #275 and #288)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Lint/RedundantStringCoercion, Layout/DotPosition]
 
-- pr: 16680
-  status: open
+- pr: 16686
+  status: merged
   note: "LiteralAsCondition unwrapped a conditional return in a begin block used as a receiver (snippets #255 and #288)"
   signatures: ["syntax:void value expression"]
   cops: [Lint/LiteralAsCondition]
@@ -114,7 +114,7 @@
   cops: [Style/ClassAndModuleChildren, Layout/RedundantLineBreak, Layout/MultilineMethodArgumentLineBreaks]
 
 - pr: 16668
-  status: open
+  status: merged
   note: "BlockDelimiters changed which call received a block assigned in a command argument, breaking the trailing addition (nightly #254 and snippets #264; issue #236)"
   signatures: ["syntax:syntax error, unexpected '+', expecting end-of-input"]
   cops: [Style/BlockDelimiters, Lint/UselessAssignment]
@@ -200,7 +200,7 @@
   cops: [Layout/MultilineBlockLayout, Layout/BlockEndNewline]
 
 - pr: 16649
-  status: open
+  status: merged
   note: "DefWithParentheses and RedundantLineContinuation removed both the parentheses and the continuation before an endless method's equals sign (nightly #254)"
   signatures: ["syntax:syntax error, unexpected '='"]
   cops: [Style/DefWithParentheses, Style/RedundantLineContinuation]
@@ -483,13 +483,13 @@
   cops: [Style/FileWrite]
 
 - pr: 16660
-  status: open
+  status: merged
   note: "RedundantInterpolation removed the assignment operator from a setter with an endless method definition on the right (snippets #255, nightly #261)"
   signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
   cops: [Style/RedundantInterpolation]
 
 - pr: 16660
-  status: open
+  status: merged
   note: "RedundantInterpolation turned a setter with a do/end block on the right into a reader call (snippets #255 and #275, nightly #261)"
   signatures: ["syntax:syntax error, unexpected 'do' for block, expecting ')'"]
   cops: [Style/RedundantInterpolation]
@@ -653,13 +653,13 @@
   cops: [Lint/RedundantCopEnableDirective, Layout/CommentIndentation]
 
 - pr: 16662
-  status: open
+  status: merged
   note: "ParenthesesAsGroupedExpression removed the space while IfUnlessModifier converted the grouped argument to a bare modifier (snippets #255 and #260)"
   signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting ')'"]
   cops: [Lint/ParenthesesAsGroupedExpression, Style/IfUnlessModifier]
 
 - pr: 16658
-  status: open
+  status: merged
   note: "IfUnlessModifier left a bare modifier after < in a superclass expression (snippets #260 and #264)"
   signatures: ["syntax:syntax error, unexpected 'if' modifier, expecting '\\n' or ';'"]
   cops: [Style/IfUnlessModifier]
@@ -897,6 +897,12 @@
   signatures:
     - 'loop:Layout/EmptyLineAfterGuardClause+Layout/EmptyLinesAroundBlockBody+Layout/LineLength'
 
+- pr: rubocop-rails#1728
+  status: open
+  note: "RedundantPresenceValidationOnBelongsTo removed the closing interpolation delimiter with the validation (rubocop-fuzz #294)."
+  signatures: ["syntax:syntax error, unexpected end-of-input, expecting ')'"]
+  cops: [Rails/RedundantPresenceValidationOnBelongsTo, Style/RedundantInterpolation]
+
 - pr: rubocop-rails#1725
   status: open
   note: "FindByOrAssignmentMemoization exposed an if modifier when call parentheses were removed (plugin #256, snippet e0a25719664cadef)"
@@ -904,7 +910,7 @@
   cops: [Rails/FindByOrAssignmentMemoization, Style/MethodCallWithArgsParentheses]
 
 - pr: rubocop-rails#1724
-  status: open
+  status: merged
   note: "EagerEvaluationLogMessage and RedundantInterpolation wrapped a logging block in argument parentheses (plugin #256, snippet 5368ed01b3a37302)"
   signatures: ["syntax:syntax error, unexpected '}', expecting =>"]
   cops: [Rails/EagerEvaluationLogMessage, Style/RedundantInterpolation]
@@ -1073,7 +1079,7 @@
   cops: [Lint/NumberConversion]
 
 - pr: rubocop-rails#1685
-  status: open
+  status: merged
   note: "Rails/RedundantReceiverInWithOptions NoMethodError lvar_type? for nil: receiverless call in `it`/_1 with_options block (rails activesupport option_merger_test.rb, plugin #71)"
   signature_regex: '^Rails/RedundantReceiverInWithOptions: NoMethodError: .*lvar_type.*for nil'
   cops: [Rails/RedundantReceiverInWithOptions]
@@ -1131,21 +1137,21 @@
   cops: [Lint/InterpolationCheck]
 
 - pr: rubocop-rails#1671
-  status: open
+  status: merged
   note: "WhereEquals: `where \"1 = ?\", 1` -> `where(1: 1)` (rails activerecord test models)"
   signature_regex: "^syntax:.*unexpected ':'"
   cops:
     - Rails/WhereEquals
 
 - pr: rubocop-rails#1672
-  status: open
+  status: merged
   note: "HttpPositionalArguments: `get('/', &block)` -> `params: &block` (sinatra tests)"
   signature_regex: "^syntax:.*unexpected &"
   cops:
     - Rails/HttpPositionalArguments
 
 - pr: rubocop-rails#1673
-  status: open
+  status: merged
   note: "ActiveRecordCallbacksOrder + EmptyLines same pass: two callbacks on one line (solidus product.rb)"
   signature_regex: "^syntax:"
   cops:
@@ -1153,7 +1159,7 @@
     - Layout/EmptyLines
 
 - pr: rubocop-rails#1674
-  status: open
+  status: merged
   note: "FilePath: raw `\"` from a %{} literal copied into join(\"...\") (railties tests, after InterpolationCheck)"
   signature_regex: "^syntax:"
   cops:
@@ -1161,7 +1167,7 @@
     - Lint/InterpolationCheck
 
 - pr: rubocop-rails#1675
-  status: open
+  status: merged
   note: "RedirectBackOrTo + MethodCallWithArgsParentheses same pass -> `redirect_back_or_to(x))`"
   signature_regex: "^syntax:.*unexpected '\\)'"
   cops:
@@ -1169,7 +1175,7 @@
     - Style/MethodCallWithArgsParentheses
 
 - pr: rubocop-rails#1676
-  status: open
+  status: merged
   note: "RedundantForeignKey after `, ` + newline leaves `, ,` (MMALB/LineLength layout; rails, spree, solidus)"
   signature_regex: "^syntax:.*unexpected ','"
   cops:
@@ -1192,14 +1198,14 @@
     - Layout/DotPosition
 
 - pr: rubocop-rails#1679
-  status: open
+  status: merged
   note: "FilePath join args after `, ` + newline -> `join(\"a/b\", , )` (mastodon reaction_validator.rb)"
   signature_regex: "^syntax:.*unexpected ','"
   cops:
     - Rails/FilePath
 
 - pr: rubocop-rails#1680
-  status: open
+  status: merged
   note: "DotSeparatedKeys after `, ` + newline leaves `t(\"a.b.key\", , ...)` (solidus coupon_code_spec.rb, after LineLength)"
   signature_regex: "^syntax:.*unexpected ','"
   cops:
