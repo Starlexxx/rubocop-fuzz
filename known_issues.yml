@@ -338,6 +338,12 @@
 
 - pr: 16491
   status: open
+  note: "Removing a method definition used as a hash value left the closing brace after an empty value (rubocop-fuzz #254, #255, #260, #283, #295)."
+  signatures: ["syntax:syntax error, unexpected '}'"]
+  cops: [Lint/UselessMethodDefinition, Style/HashSyntax]
+
+- pr: 16491
+  status: open
   note: "Deleting a method definition left a trailing comma without a hash value (rubocop-fuzz #261, #264, #275, #288)."
   signatures: ["syntax:syntax error, unexpected ','"]
   cops: [Lint/UselessMethodDefinition, Style/TrailingCommaInHashLiteral]
