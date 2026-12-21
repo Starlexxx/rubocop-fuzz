@@ -493,6 +493,12 @@
 
 - pr: 16275
   status: open
+  note: "MultilineMethodCallBraceLayout moved ) above a heredoc body, leaving the ternary colon on the TEXT terminator (nightly #261 and #308, snippets #295)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Style/MultilineTernaryOperator]
+
+- pr: 16275
+  status: open
   note: "MultilineMethodCallBraceLayout left .to_s on the TEXT terminator after RedundantInterpolation removed the surrounding string (snippets #288 and #295)."
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Layout/MultilineMethodCallBraceLayout, Style/RedundantInterpolation]
