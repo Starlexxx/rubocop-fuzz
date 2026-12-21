@@ -208,13 +208,15 @@
 
 - pr: 16650
   status: open
-  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254)"
+  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254, snippets #295)"
   signatures:
     - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Lint/UselessAssignment+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"
+    - "loop:Layout/HeredocIndentation+Lint/UselessAssignment+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/HeredocIndentation+Style/RedundantRegexpCharacterClass"
     - "syntax:can't find string \"X\" anywhere before EOF"
     - "syntax:can't find string \"x\" anywhere before EOF"
