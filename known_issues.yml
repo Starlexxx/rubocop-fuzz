@@ -481,6 +481,12 @@
 
 - pr: 16275
   status: open
+  note: "MultilineMethodCallBraceLayout left .to_s on the TEXT terminator after RedundantInterpolation removed the surrounding string (snippets #288 and #295)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Style/RedundantInterpolation]
+
+- pr: 16275
+  status: open
   note: "MultilineMethodCallBraceLayout left trailing code on the lowercased eos terminator after HeredocDelimiterCase (nightly #254 and #283; snippets #275)"
   signatures: ["syntax:can't find string \"eos\" anywhere before EOF"]
   cops: [Layout/MultilineMethodCallBraceLayout, Naming/HeredocDelimiterCase]
