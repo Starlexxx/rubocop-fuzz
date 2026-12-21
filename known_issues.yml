@@ -326,6 +326,30 @@
 
 - pr: 16491
   status: open
+  note: "Deleting a method definition left the true arm of a ternary empty (rubocop-fuzz #254, #255, #260, #261, #264, #275, #283, #288, #295)."
+  signatures: ["syntax:syntax error, unexpected ':'"]
+  cops: [Lint/UselessMethodDefinition]
+
+- pr: 16491
+  status: open
+  note: "Deleting a method definition left a trailing comma without an array element (rubocop-fuzz #254, #255, #260, #261, #264, #275, #283, #288, #295)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [Lint/UselessMethodDefinition, Style/TrailingCommaInArrayLiteral]
+
+- pr: 16491
+  status: open
+  note: "Deleting a method definition left a trailing comma without a hash value (rubocop-fuzz #261, #264, #275, #288)."
+  signatures: ["syntax:syntax error, unexpected ','"]
+  cops: [Lint/UselessMethodDefinition, Style/TrailingCommaInHashLiteral]
+
+- pr: 16491
+  status: open
+  note: "Deleting the nested definition left an endless method without a body before a semicolon (rubocop-fuzz #288, #295)."
+  signatures: ["syntax:syntax error, unexpected ';'"]
+  cops: [Lint/UselessMethodDefinition, Style/EndlessMethod]
+
+- pr: 16491
+  status: open
   note: "UselessMethodDefinition removed the assigned method name (#139, packed:2026112206:4 on 77d0e31cc; original and cop-only replays pass on the fix)"
   signatures: ["syntax:syntax error, unexpected end-of-input"]
   cops: [Lint/UselessMethodDefinition]
