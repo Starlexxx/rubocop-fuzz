@@ -16,6 +16,12 @@
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Layout/HeredocArgumentClosingParenthesis, Layout/MultilineHashBraceLayout]
 
+- pr: 16719
+  status: open
+  note: "UselessAssignment exposed a bare hash on the class or module declaration line after RedundantLineBreak joined the lines (rubocop-fuzz #255, #283, #288, #308)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting '}'", "syntax:syntax error, unexpected ':', expecting '}'"]
+  cops: [Lint/UselessAssignment, Layout/RedundantLineBreak]
+
 - pr: 16715
   status: open
   note: "BlockDelimiters changed braces to do/end in a conditional argument to a call without parentheses (snippets #260, #288, #295, #310)."
