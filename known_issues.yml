@@ -12,6 +12,12 @@
 
 - pr: 16716
   status: open
+  note: "Moving a spaced closing parenthesis before the trailing comma of a nested File.write call produced two adjacent commas in the outer argument list (rubocop-fuzz #260)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Style/FileWrite, Style/TrailingCommaInArguments]
+
+- pr: 16716
+  status: open
   note: "HeredocArgumentClosingParenthesis moved the outer parenthesis before a trailing comma followed by a space in a nested call (rubocop-fuzz #255, #260, #288, #295)."
   signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input", "syntax:syntax error, unexpected end-of-input"]
   cops: [Layout/HeredocArgumentClosingParenthesis, Style/TrailingCommaInArguments, Layout/SpaceInsideParens]
