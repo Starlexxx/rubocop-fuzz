@@ -541,6 +541,18 @@
 
 - pr: 16275
   status: open
+  note: "Moving the closing parenthesis above a heredoc left the conditional modifier on the EOT terminator (rubocop-fuzz #260, #261, #264, #283, #310)."
+  signatures: ["syntax:can't find string \"EOT\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Style/MultilineIfModifier]
+
+- pr: 16275
+  status: open
+  note: "Moving the closing bracket above a heredoc left the conditional modifier on the lowercased text terminator (rubocop-fuzz #310)."
+  signatures: ["syntax:can't find string \"text\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Naming/HeredocDelimiterCase, Style/MultilineIfModifier]
+
+- pr: 16275
+  status: open
   note: "MultilineArrayBraceLayout moved ] above a heredoc body, leaving the ternary colon on the TEXT terminator (snippets #275 and #288)."
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Layout/MultilineArrayBraceLayout, Style/MultilineTernaryOperator]
