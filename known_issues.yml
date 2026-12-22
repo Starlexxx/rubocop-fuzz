@@ -10,15 +10,33 @@
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Layout/HeredocArgumentClosingParenthesis, Layout/MultilineHashBraceLayout]
 
-- pr: 16695
+- pr: 16715
   status: open
-  note: "YodaExpression swapped the receiver with only the first argument of an explicit operator call with two arguments (rubocop-fuzz #288)."
+  note: "BlockDelimiters changed braces to do/end in a conditional argument to a call without parentheses (snippets #260, #288, #295, #310)."
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting 'end' or dummy end"]
+  cops: [Style/BlockDelimiters, Layout/BlockEndNewline]
+
+- pr: 16717
+  status: open
+  note: "Moving a dot while FileWrite restored a nested heredoc put the dot on the X terminator (snippets #288 and #310)."
+  signatures: ["syntax:can't find string \"X\" anywhere before EOF"]
+  cops: [Style/FileWrite, Layout/DotPosition]
+
+- pr: 16717
+  status: open
+  note: "FileWrite and a trailing argument comma inserted at the same offset put the comma on the Y terminator (snippets #288, #295, #310; nightly #308)."
+  signatures: ["syntax:can't find string \"Y\" anywhere before EOF"]
+  cops: [Style/FileWrite, Style/TrailingCommaInArguments]
+
+- pr: 16701
+  status: merged
+  note: "YodaExpression moved a binary expression into the receiver of a dotted operator call without parentheses (rubocop-fuzz #288)."
   signatures: ["syntax:syntax error, unexpected ( arg, expecting ')'", "syntax:syntax error, unexpected ( arg, expecting end-of-input"]
   cops: [Style/YodaExpression, Lint/AmbiguousOperatorPrecedence]
 
-- pr: 16695
-  status: open
-  note: "YodaExpression swapped the receiver with only the first argument of an explicit operator call with two arguments (rubocop-fuzz #295)."
+- pr: 16701
+  status: merged
+  note: "YodaExpression moved a binary expression into the receiver of a dotted operator call without parentheses (rubocop-fuzz #295)."
   signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'", "syntax:syntax error, unexpected integer literal, expecting end-of-input"]
   cops: [Style/YodaExpression]
 
