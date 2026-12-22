@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16507
+  status: open
+  note: "EmptyClassDefinition copied the Struct.new superclass without the NAME heredoc body when the class was a call argument (rubocop-fuzz #310)."
+  signatures: ["syntax:can't find string \"NAME\" anywhere before EOF"]
+  cops: [Style/EmptyClassDefinition, Style/StructInheritance]
+
 - pr: 16718
   status: open
   note: "SymbolProc and LambdaCall inserted two argument lists when converting a block on an explicit call (rubocop-fuzz #294)."
