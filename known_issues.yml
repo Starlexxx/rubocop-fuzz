@@ -42,6 +42,12 @@
 
 - pr: 16717
   status: open
+  note: "After RedundantInterpolation added .to_s, FileWrite and DotPosition left the dot on the EOS or TAIL heredoc terminator (snippets #310)."
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF", "syntax:can't find string \"TAIL\" anywhere before EOF"]
+  cops: [Style/FileWrite, Layout/DotPosition, Style/RedundantInterpolation]
+
+- pr: 16717
+  status: open
   note: "Moving a dot while FileWrite restored a nested heredoc put the dot on the X terminator (snippets #288 and #310)."
   signatures: ["syntax:can't find string \"X\" anywhere before EOF"]
   cops: [Style/FileWrite, Layout/DotPosition]
