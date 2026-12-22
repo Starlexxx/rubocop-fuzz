@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16716
+  status: open
+  note: "HeredocArgumentClosingParenthesis moved the outer parenthesis before a trailing comma followed by a space in a nested call (rubocop-fuzz #255, #260, #288, #295)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input", "syntax:syntax error, unexpected end-of-input"]
+  cops: [Layout/HeredocArgumentClosingParenthesis, Style/TrailingCommaInArguments, Layout/SpaceInsideParens]
+
 - pr: 16689
   status: open
   note: "Moving a closing parenthesis and a hash brace in one pass left the brace on a heredoc terminator (rubocop-fuzz #254, #255, #260, #261, #264, #275, #283, #288, #295)."
