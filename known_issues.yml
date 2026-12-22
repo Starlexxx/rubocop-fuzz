@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16718
+  status: open
+  note: "SymbolProc and LambdaCall inserted two argument lists when converting a block on an explicit call (rubocop-fuzz #294)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Style/LambdaCall, Style/SymbolProc]
+
 - pr: 16716
   status: open
   note: "HeredocArgumentClosingParenthesis moved the outer parenthesis before a trailing comma followed by a space in a nested call (rubocop-fuzz #255, #260, #288, #295)."
