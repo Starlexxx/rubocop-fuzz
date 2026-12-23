@@ -2359,8 +2359,10 @@
 
 - pr: 16530
   status: open
-  note: "InverseMethods removed grouping around a command call with a block pass inside an array (snippets #255, #260 and #288; issue #175)"
-  signatures: ["syntax:syntax error, unexpected &, expecting ']'"]
+  note: "InverseMethods removed grouping around a command call with a block pass inside an array or another command (snippets #255, #260, #288 and #319; issue #175)"
+  signatures:
+    - "syntax:syntax error, unexpected &, expecting ']'"
+    - "syntax:syntax error, unexpected &, expecting end-of-input"
   cops: [Style/InverseMethods]
 
 - pr: 16517
