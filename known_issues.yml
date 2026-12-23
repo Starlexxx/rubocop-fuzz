@@ -95,8 +95,8 @@
 
 - pr: 16717
   status: open
-  note: "FileWrite and a trailing argument comma inserted at the same offset put the comma on the Y terminator (snippets #288, #295, #310; nightly #308)."
-  signatures: ["syntax:can't find string \"Y\" anywhere before EOF"]
+  note: "FileWrite and a trailing argument comma inserted at the same offset put the comma on the X, Y or TAIL terminator (snippets #288, #295, #310, #319; nightly #254, #308)."
+  signatures: ["syntax:can't find string \"Y\" anywhere before EOF", "syntax:can't find string \"X\" anywhere before EOF", "syntax:can't find string \"TAIL\" anywhere before EOF"]
   cops: [Style/FileWrite, Style/TrailingCommaInArguments]
 
 - pr: 16701
