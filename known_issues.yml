@@ -4,6 +4,30 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16727
+  status: open
+  note: "EndlessMethod put the body on the heredoc terminator when MultilineMethodSignature collapsed the parameters (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Style/EndlessMethod, Style/MultilineMethodSignature]
+
+- pr: 16728
+  status: open
+  note: "Moving the closing parenthesis put the endless method body inside a parameter comment (rubocop-fuzz #308, #319). Cases also collapsing a heredoc default need rubocop#16727 as well."
+  signatures: ["syntax:syntax error, unexpected end-of-input, expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodDefinitionBraceLayout, Style/EndlessMethod]
+
+- pr: 16728
+  status: open
+  note: "Closing the parameter list before a comment swallowed the endless body inside an interpolated expression (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodDefinitionBraceLayout, Style/EndlessMethod, Style/RedundantInterpolation]
+
+- pr: 16728
+  status: open
+  note: "Closing the parameter list before a comment swallowed the endless body inside a multiline block (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected '}', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineBlockLayout, Layout/MultilineMethodDefinitionBraceLayout, Style/EndlessMethod]
+
 - pr: 16609
   status: open
   note: "HashLookupMethod dropped the heredoc key body when changing brackets to fetch after HeredocDelimiterCase lowercased the delimiter (rubocop-fuzz #255, #260, #264, #319)."
