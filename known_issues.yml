@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16725
+  status: open
+  note: "EmptyConditionalBody inverted the inner if while IfInsideElse removed its end, leaving the outer conditional unterminated (rubocop-fuzz #288, #310, #319)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end", "syntax:syntax error, unexpected ',', expecting 'end' or dummy end", "syntax:syntax error, unexpected ']', expecting 'end' or dummy end", "syntax:syntax error, unexpected '}', expecting 'end' or dummy end", "syntax:syntax error, unexpected end-of-input, expecting 'end' or dummy end"]
+  cops: [Lint/EmptyConditionalBody, Style/IfInsideElse]
+
 - pr: 16507
   status: open
   note: "EmptyClassDefinition copied the Struct.new superclass without the NAME heredoc body when the class was a call argument (rubocop-fuzz #310)."
