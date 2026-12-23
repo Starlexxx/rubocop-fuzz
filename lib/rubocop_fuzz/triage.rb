@@ -7,7 +7,7 @@ module RuboCopFuzz
   # Partitions grouped findings into new / regression / known-open buckets
   # using known_issues.yml and renders the nightly issue body.
   class Triage
-    Entry = Struct.new(:pr, :status, :note, :signatures, :signature_regex, :cops, keyword_init: true)
+    Entry = Struct.new(:pr, :status, :note, :signatures, :signature_regex, :cops, :exact_cops, keyword_init: true)
 
     def initialize(findings, known_path:, cops: nil, exclude_cops: nil)
       @cops = cops
@@ -68,7 +68,7 @@ module RuboCopFuzz
         Entry.new(pr: raw['pr'], status: raw['status'], note: raw['note'],
                   signatures: raw['signatures'] || [],
                   signature_regex: raw['signature_regex'] && Regexp.new(raw['signature_regex']),
-                  cops: raw['cops'] || [])
+                  cops: raw['cops'] || [], exact_cops: raw['exact_cops'])
       end
     end
 
@@ -76,6 +76,7 @@ module RuboCopFuzz
       signature = group[:signature]
       @entries.find do |entry|
         next false unless (entry.cops - group[:cops]).empty?
+        next false if entry.exact_cops && (group[:cops] - entry.cops).any?
 
         entry.signatures.include?(signature) || entry.signature_regex&.match?(signature)
       end
