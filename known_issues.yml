@@ -662,6 +662,13 @@
 
 - pr: 16439
   status: open
+  note: "TrailingCommaInArguments put a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16439
+  status: open
   note: "SafeNavigationChain left a multiline operator argument ungrouped; after MethodCallWithArgsParentheses added parentheses, a trailing comma made the outer call invalid (seed 2026111800, 2 hits on one snippet; verified on PR branch)"
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Lint/SafeNavigationChain, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
