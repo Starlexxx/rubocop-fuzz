@@ -83,6 +83,41 @@ RSpec.describe RuboCopFuzz::Triage do
     end
   end
 
+  context 'when an entry requires the exact set of cops' do
+    let(:exact) { true }
+
+    let(:known_yaml) do
+      <<~YAML
+        - pr: 300
+          status: open
+          signatures: ['syntax:boom']
+          cops: [Style/B, Style/A]
+          #{'exact_cops: true' if exact}
+      YAML
+    end
+
+    let(:findings) do
+      [%w[Style/A Style/B], %w[Style/A Style/B Style/C]].map do |cops|
+        { 'type' => 'broken_autocorrect', 'cops' => cops, 'signature' => 'syntax:boom' }
+      end
+    end
+
+    it 'ignores order but leaves a finding with an extra cop for review' do
+      buckets = triage.buckets
+
+      expect(buckets[:known].map { |g| g[:cops] }).to eq([%w[Style/A Style/B]])
+      expect(buckets[:new].map { |g| g[:cops] }).to eq([%w[Style/A Style/B Style/C]])
+    end
+
+    context 'without the exact_cops option' do
+      let(:exact) { false }
+
+      it 'keeps matching supersets by default' do
+        expect(triage.buckets[:known].size).to eq(2)
+      end
+    end
+  end
+
   it 'treats everything as new without a known file' do
     triage = described_class.new(findings, known_path: nil)
 
