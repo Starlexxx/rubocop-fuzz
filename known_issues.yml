@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16682
+  status: open
+  note: "Array punctuation lands on the TEXT terminator when grouping parentheses around a heredoc operand are removed (rubocop-fuzz #254 and #336)."
+  signatures: ['syntax:can''t find string "TEXT" anywhere before EOF']
+  cops: [Layout/MultilineArrayBraceLayout, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+
 - pr: 16683
   status: open
   note: "Collapsing a heredoc default places its opener on the conditional endless definition line. Expanding the definition then puts its body inside the heredoc (rubocop-fuzz #336)."
