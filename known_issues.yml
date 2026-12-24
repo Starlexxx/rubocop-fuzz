@@ -4,6 +4,24 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16743
+  status: open
+  note: "Converting a class inside a command call bound the Struct.new block to the outer call (heredoc; rubocop-fuzz #310, #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting 'end' or dummy end", "syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/HeredocIndentation, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+
+- pr: 16743
+  status: open
+  note: "Converting a class inside a command call bound the Struct.new block to the outer call (method body; rubocop-fuzz #310, #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Style/EmptyMethod, Style/MethodCallWithArgsParentheses, Style/SingleLineMethods, Style/StructInheritance]
+
+- pr: 16743
+  status: open
+  note: "Converting a class inside a command call bound the Struct.new block to the outer call (keyword_init; rubocop-fuzz #310, #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Style/MethodCallWithArgsParentheses, Style/RedundantStructKeywordInit, Style/StructInheritance, Style/TrailingCommaInArguments]
+
 - pr: 16741
   status: open
   note: "Keep the superclass block bound to Data.define when a class is a command argument (rubocop-fuzz #255)."
