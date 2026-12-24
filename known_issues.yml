@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16741
+  status: open
+  note: "Keep the superclass block bound to Data.define when a class is a command argument (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting '\\n' or ';'"]
+  cops: [Layout/EndAlignment, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Style/BlockDelimiters, Style/DataInheritance, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16741
+  status: open
+  note: "Keep the superclass block bound to Data.define when a class is a command argument (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting '\\n' or ';'"]
+  cops: [Layout/MultilineMethodArgumentLineBreaks, Layout/TrailingEmptyLines, Style/BlockDelimiters, Style/DataInheritance, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
 - pr: 16740
   status: open
   note: "Void split a binary operator after a heredoc opener exposed by UselessAssignment, swallowing the block opener and leaving an unmatched end (rubocop-fuzz #308, #310)."
