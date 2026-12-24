@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16741
+  status: open
+  note: "Keep braces on the Struct.new superclass in a command argument (rubocop-fuzz #310, a6cd4b6f1156f267). Keeping the resulting block on Struct.new also requires rubocop#16743."
+  signatures: ["syntax:syntax error, unexpected 'do' for block, expecting '\\n' or ';'"]
+  cops: [Layout/MultilineMethodArgumentLineBreaks, Layout/TrailingEmptyLines, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/StructInheritance]
+  exact_cops: true
+
 - pr: 16743
   status: open
   note: "Converting a class inside a command call bound the Struct.new block to the outer call (heredoc; rubocop-fuzz #310, #319)."
