@@ -4,6 +4,18 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16740
+  status: open
+  note: "Void split a binary operator after a heredoc opener exposed by UselessAssignment, swallowing the block opener and leaving an unmatched end (rubocop-fuzz #308, #310)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/IndentationWidth, Lint/UselessAssignment, Lint/Void]
+
+- pr: 16740
+  status: open
+  note: "Void split a binary operator after a heredoc opener exposed by UselessAssignment, swallowing the block opener and leaving an unmatched } (rubocop-fuzz #308, #310)."
+  signatures: ["syntax:syntax error, unexpected '}'"]
+  cops: [Layout/IndentationWidth, Lint/UselessAssignment, Lint/Void, Style/BlockDelimiters]
+
 - pr: 16742
   status: open
   note: "Converting a for loop to an each block while dropping the enclosing call parentheses left a comma after end (rubocop-fuzz #283, #310, #319)."
