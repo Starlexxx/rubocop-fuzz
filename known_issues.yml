@@ -1350,7 +1350,7 @@
 - pr: 16215
   status: merged
   note: "Style/SingleLineMethods endless correction dropped parens of singleton receiver: `def (db.db).x(*); 1 end` -> `def db.db.x(*) = 1` (sequel date_arithmetic/auto_validations specs, plugin #71)"
-  signature_regex: "^syntax:syntax error, unexpected '.', expecting"
+  signature_regex: "^syntax:syntax error, unexpected '[.]', expecting"
   cops: [Style/SingleLineMethods]
 
 - pr: 16214
