@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16683
+  status: open
+  note: "Collapsing a heredoc default places its opener on the conditional endless definition line. Expanding the definition then puts its body inside the heredoc (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected end-of-input"]
+  cops: [Style/AmbiguousEndlessMethodDefinition, Style/MultilineIfModifier, Style/MultilineMethodSignature]
+
 - pr: 16608
   status: open
   note: "YodaCondition drops the heredoc body when reversing the comparison with nil. Lowercasing TEXT changes the diagnostic, not the cause (rubocop-fuzz #336)."
