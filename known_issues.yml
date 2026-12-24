@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16742
+  status: open
+  note: "Converting a for loop to an each block while dropping the enclosing call parentheses left a comma after end (rubocop-fuzz #283, #310, #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Style/For, Style/MethodCallWithArgsParentheses]
+
 - pr: 16739
   status: open
   note: "Semicolon treated a separator after a multiline string as a line opener (rubocop-fuzz #295, 4bc2083dbe151908)."
