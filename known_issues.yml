@@ -399,8 +399,9 @@
 
 - pr: 16650
   status: open
-  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254, snippets #295)"
+  note: "RedundantRegexpCharacterClass used pattern offsets after a heredoc or shorthand interpolation as source offsets (#235, nightly #254, snippets #295 and #319)"
   signatures:
+    - "loop:Layout/HeredocIndentation+Layout/TrailingWhitespace+Lint/UselessAssignment+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"
     - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/ClosingHeredocIndentation+Layout/HeredocIndentation+Layout/IndentationStyle+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
     - "loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass"
