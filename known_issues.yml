@@ -4,6 +4,69 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #261, ab0c9eefb4859292)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside an array (rubocop-fuzz #264, 725b55070820b0ee)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ']'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/EndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #264, ab0c9eefb4859292)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/IndentationStyle, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a conditional (rubocop-fuzz #283, 7441fc2b565143f5)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ':'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MultilineTernaryOperator, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #308, a5eb59ee43b407bb)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside an array (rubocop-fuzz #310, 725b55070820b0ee)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ']'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #319, a5eb59ee43b407bb)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/BlockAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #319, ab0c9eefb4859292)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/BlockAlignment, Layout/CommentIndentation, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance leaves command-form arguments on a Struct.new block inside a conditional (rubocop-fuzz #319, 7441fc2b565143f5)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ':'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MultilineTernaryOperator, Style/SingleLineDoEndBlock, Style/StructInheritance]
+  exact_cops: true
+
 - pr: 16750
   status: open
   note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #283)."
