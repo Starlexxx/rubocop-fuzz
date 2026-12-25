@@ -38,6 +38,20 @@
 
 - pr: 16753
   status: open
+  note: "StructInheritance copies unparenthesized constructor arguments before an empty block inside a call or ternary (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/ArgumentAlignment, Layout/BlockAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance copies unparenthesized constructor arguments before an empty block inside a call or ternary (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ':'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MultilineTernaryOperator, Style/SingleLineDoEndBlock, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
   note: "Preserve arguments of a Struct.new block containing include Comparable in a call (rubocop-fuzz #340, 327e053e3808dbb3)."
   signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
   cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
