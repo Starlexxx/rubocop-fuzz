@@ -445,6 +445,13 @@
 
 - pr: 16716
   status: open
+  note: "The outer closing parenthesis alternates between spaced and adjacent positions after the final heredoc argument (rubocop-fuzz #340)."
+  signatures: ["loop:Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens+Layout/TrailingWhitespace"]
+  cops: [Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Layout/TrailingWhitespace]
+  exact_cops: true
+
+- pr: 16716
+  status: open
   note: "Moving a spaced closing parenthesis before the trailing comma of a nested File.write call produced two adjacent commas in the outer argument list (rubocop-fuzz #260)."
   signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
   cops: [Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Style/FileWrite, Style/TrailingCommaInArguments]
