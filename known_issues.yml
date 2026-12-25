@@ -4,6 +4,26 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16752
+  status: open
+  note: "RaiseArgs removed the closing parenthesis after a heredoc, leaving the modifier on its own line (rubocop-fuzz #310, #319, #336, #340)."
+  signatures: ["syntax:syntax error, unexpected end-of-input"]
+  cops: [Style/MultilineIfModifier, Style/RaiseArgs]
+
+- pr: 16439
+  status: open
+  note: "TrailingCommaInArguments added a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16439
+  status: open
+  note: "TrailingCommaInArguments added a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #261)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16753
   status: open
   note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #261, ab0c9eefb4859292)."
