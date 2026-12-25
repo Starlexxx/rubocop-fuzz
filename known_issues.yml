@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces stripped the splat around a parenthesized hash merge in CSV::TSV#initialize (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected **arg, expecting ')'"]
+  cops: [Style/RedundantDoubleSplatHashBraces, Style/HashSyntax]
+
 - pr: 16754
   status: open
   note: "Adding nil to a guarded return while removing its parentheses produces invalid Ruby (rubocop-fuzz #295, #308, #310, #319, #336, #340)."
