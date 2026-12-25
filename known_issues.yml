@@ -4,6 +4,146 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #283)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationConsistency, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/Semicolon, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting 'end' or dummy end"]
+  cops: [Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/IfInsideElse, Style/MethodCallWithArgsParentheses, Style/MultilineIfThen]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #319, #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #319, #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/SafeNavigationChain, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MultilineIfModifier, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/ArgumentAlignment, Layout/BlockEndNewline, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineBlockLayout, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/Lambda, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LeadingCommentSpace, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Naming/BlockForwarding, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call after MethodCallWithArgsParentheses removed its parentheses (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16751
   status: open
   note: "Removing Array.new while moving its closing parenthesis leaves a stray ) after the array literal (rubocop-fuzz #310, #319, #336, #340)."
