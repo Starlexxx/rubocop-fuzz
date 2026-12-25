@@ -975,6 +975,20 @@
 
 - pr: 16275
   status: open
+  note: "Moving the closing bracket above the heredoc leaves a call or interpolation suffix on the TEXT terminator (rubocop-fuzz #340)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/RedundantInterpolation]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "Moving the closing bracket above the heredoc leaves a call or interpolation suffix on the TEXT terminator (rubocop-fuzz #340)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/MultilineArrayBraceLayout, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16275
+  status: open
   note: "Moving the closing array bracket before a heredoc left the outer bracket on the TEXT terminator (rubocop-fuzz #319)."
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment]
