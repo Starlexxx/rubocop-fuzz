@@ -1150,6 +1150,12 @@
   signature_regex: "^syntax:syntax error, unexpected '\\)'"
   cops: [Style/For]
 
+- pr: 16587
+  status: open
+  note: "RedundantParentheses removes two independently redundant pairs together, exposing a semicolon in a nested argument list (rubocop-fuzz #260, #261 and #340)."
+  signatures: ["syntax:syntax error, unexpected ';', expecting ')'"]
+  cops: [Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/RedundantParentheses]
+
 - pr: 16401
   status: merged
   note: "MethodCallWithArgsParentheses reused the parens of a grouped argument with a semicolon `obj.foo (x;)` / `(; x)` (parser drops the empty statement, begin has one child) -> `obj.foo(x;)`; now wrapped `obj.foo((x;))` (local run 2026111420, 5 files / 11 hits)"
