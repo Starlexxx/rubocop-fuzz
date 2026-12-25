@@ -1312,6 +1312,12 @@
   signatures: ["syntax:syntax error, unexpected 'do' for block"]
   cops: [RSpec/MetadataStyle, Layout/LineLength]
 
+- pr: 16586
+  status: open
+  note: "HashSyntax omits the final keyword value in an endless method. Without call parentheses the next constant assignment becomes its value (debug server_cdp.rb, rubocop-fuzz #283 and #308)."
+  signatures: ["syntax:dynamic constant assignment"]
+  cops: [Style/EndlessMethod, Style/HashSyntax]
+
 - pr: 16322
   status: merged
   note: "LineLength rewrote an over-limit endless method with a heredoc body into multiline with `end` before the heredoc body (same EndlessMethodRewriter bug as #16321; found by hand)"
