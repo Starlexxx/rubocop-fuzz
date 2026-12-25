@@ -2587,6 +2587,20 @@
     - "syntax:syntax error, unexpected ')', expecting '}'"
     - "syntax:syntax error, unexpected local variable or method, expecting '}'"
 
+- pr: 16439
+  status: open
+  note: "TrailingCommaInArguments adds a comma after a continued nested command with a trailing comment (rubocop-fuzz #255, #310 and #340)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/CommentIndentation, Layout/FirstArgumentIndentation, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16439
+  status: open
+  note: "TrailingCommaInArguments adds a comma after a continued nested command with a trailing comment (rubocop-fuzz #255, #310 and #340)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/CommentIndentation, Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 15775
   status: merged
   note: EndlessMethod vs BlockForwarding/ArgumentsForwarding both add def parens
