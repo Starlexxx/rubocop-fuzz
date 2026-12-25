@@ -4,6 +4,12 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16754
+  status: open
+  note: "Adding nil to a guarded return while removing its parentheses produces invalid Ruby (rubocop-fuzz #295, #308, #310, #319, #336, #340)."
+  signatures: ["syntax:syntax error, unexpected 'nil', expecting ')'", "syntax:syntax error, unexpected 'nil', expecting 'end' or dummy end", "syntax:syntax error, unexpected 'nil', expecting end-of-input"]
+  cops: [Style/RedundantParentheses, Style/ReturnNil]
+
 - pr: 16752
   status: open
   note: "RaiseArgs removed the closing parenthesis after a heredoc, leaving the modifier on its own line (rubocop-fuzz #310, #319, #336, #340)."
