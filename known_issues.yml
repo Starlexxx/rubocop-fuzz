@@ -879,6 +879,12 @@
   signatures: ["syntax:syntax error, unexpected end-of-input, expecting ')'"]
   cops: [Style/RedundantBegin]
 
+- pr: 16608
+  status: open
+  note: "YodaCondition drops the heredoc while swapping the operands of lookup == nil, even with EmptyElse disabled (rubocop-fuzz #275 and #340)."
+  signatures: ['syntax:can''t find string "TEXT" anywhere before EOF']
+  cops: [Style/EmptyElse, Style/MultilineTernaryOperator, Style/YodaCondition]
+
 - pr: 16474
   status: merged
   note: "EmptyElse removed a heredoc body belonging to the preceding branch together with the empty else clause (targeted #114 replay on 5c1bba59d; verified on the PR branch)"
