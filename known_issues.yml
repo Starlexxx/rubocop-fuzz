@@ -404,6 +404,34 @@
 
 - pr: 16724
   status: open
+  note: "Converting a method with an explicit safe-navigation operator call to endless form breaks a hash value (rubocop-fuzz #264 and #340)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting '}'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "Converting a method with an explicit safe-navigation operator call to endless form breaks a hash value (rubocop-fuzz #264 and #340)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting '}'"]
+  cops: [Layout/DefEndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/TrailingWhitespace, Style/EndlessMethod, Style/HashSyntax, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "Converting a method with an explicit safe-navigation operator call to endless form breaks a hash value (rubocop-fuzz #264 and #340)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting '}'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "Converting a method with an explicit safe-navigation operator call to endless form breaks a hash value (rubocop-fuzz #264 and #340)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting '}'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/TrailingWhitespace, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16724
+  status: open
   note: "SafeNavigationChain changed an infix operator into a command call where EndlessMethod could not use it as an endless body (rubocop-fuzz #288, #319)."
   signatures:
     - "syntax:syntax error, unexpected integer literal, expecting ')'"
