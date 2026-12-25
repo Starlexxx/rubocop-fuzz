@@ -4,6 +4,15 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16751
+  status: open
+  note: "Removing Array.new while moving its closing parenthesis leaves a stray ) after the array literal (rubocop-fuzz #310, #319, #336, #340)."
+  signatures:
+    - "syntax:syntax error, unexpected ')', expecting 'end' or dummy end"
+    - "syntax:syntax error, unexpected ')', expecting '}'"
+    - "syntax:syntax error, unexpected ')', expecting end-of-input"
+  cops: [Layout/MultilineMethodCallBraceLayout, Style/RedundantArrayConstructor]
+
 - pr: 16682
   status: open
   note: "Array punctuation lands on the TEXT terminator when grouping parentheses around a heredoc operand are removed (rubocop-fuzz #254 and #336)."
