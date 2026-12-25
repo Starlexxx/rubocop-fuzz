@@ -1184,6 +1184,12 @@
   signatures: ["syntax:syntax error, unexpected ';', expecting ')'"]
   cops: [Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/RedundantParentheses]
 
+- pr: 16587
+  status: open
+  note: "RedundantParentheses drops both pairs around a statement group. Semicolon then splits the statements across argument lines (rubocop-fuzz #255, #260, #261, #336 and #340)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting ')'"]
+  cops: [Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/RedundantParentheses, Style/Semicolon]
+
 - pr: 16401
   status: merged
   note: "MethodCallWithArgsParentheses reused the parens of a grouped argument with a semicolon `obj.foo (x;)` / `(; x)` (parser drops the empty statement, begin has one child) -> `obj.foo(x;)`; now wrapped `obj.foo((x;))` (local run 2026111420, 5 files / 11 hits)"
