@@ -719,6 +719,34 @@
 
 - pr: 16513
   status: open
+  note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16513
+  status: open
+  note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/EmptyMethod, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass]
+  exact_cops: true
+
+- pr: 16513
+  status: open
+  note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/EmptyMethod, Style/HashSyntax, Style/TrailingBodyOnClass, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16513
+  status: open
+  note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass]
+  exact_cops: true
+
+- pr: 16513
+  status: open
   note: "ClassMethodsDefinitions expanded a singleton class used as an argument or array element into multiple statements (#163, nightly #254 and snippets #275)"
   signatures:
     - "syntax:syntax error, unexpected `def', expecting ')'"
