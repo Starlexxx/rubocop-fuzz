@@ -38,6 +38,20 @@
 
 - pr: 16753
   status: open
+  note: "Preserve arguments of a Struct.new block containing include Comparable in a call (rubocop-fuzz #340, 327e053e3808dbb3)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "Preserve arguments of a Struct.new block containing include Comparable in a call (rubocop-fuzz #340, dffdcee509e2ca95)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
   note: "StructInheritance leaves command-form arguments on a Struct.new block inside a call (rubocop-fuzz #261, ab0c9eefb4859292)."
   signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
   cops: [Layout/EmptyLineAfterMagicComment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance, Style/TrailingCommaInArguments]
