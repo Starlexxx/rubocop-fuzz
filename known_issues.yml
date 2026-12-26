@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#547
+  status: open
+  note: "RedundantEqualityComparisonBlock called source on the absent receiver of a two-argument match? with AllowRegexpMatch false (xlsxrb, plugin run #360)."
+  signatures: ["Performance/RedundantEqualityComparisonBlock: NoMethodError: :Cop::Performance::RedundantEqualityComparisonBlock#same_block_argument_and_is_a_argument?': undefined method 'source' for nil"]
+  cops: [Performance/RedundantEqualityComparisonBlock]
+  exact_cops: true
+
+- pr: rubocop-rails#1721
+  status: open
+  note: "UniqBeforePluck removed .uniq but left its block pass on pluck after SymbolProc inside a hash value (plugin run #360, Prism)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/TrailingEmptyLines, Rails/UniqBeforePluck, Style/ArrayFirstLast, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/ItBlockParameter, Style/SymbolProc]
+  exact_cops: true
+
 - pr: 16767
   status: open
   note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #319, #340)."
