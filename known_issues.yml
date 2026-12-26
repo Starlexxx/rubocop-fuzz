@@ -4,6 +4,55 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #319, #340)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Style/BlockDelimiters, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #283, #336)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #295)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "Moving a trailing block comment put the new argument comma on a separate line (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16569
   status: open
   note: "RedundantDoubleSplatHashBraces stripped the splat around a parenthesized hash merge in CSV::TSV#initialize (rubocop-fuzz #336)."
