@@ -136,6 +136,20 @@
   signatures: ["syntax:syntax error, unexpected **arg, expecting ')'"]
   cops: [Style/RedundantDoubleSplatHashBraces, Style/HashSyntax]
 
+- pr: 16769
+  status: open
+  note: "RedundantRequireStatement inserted an end after EmptyStringInsideInterpolation replaced the same modifier with a ternary (rubocop-fuzz #255, #275, #340)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting end-of-input or '}'"]
+  cops: [Layout/IndentationConsistency, Lint/RedundantRequireStatement, Style/EmptyStringInsideInterpolation, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantInterpolation]
+  exact_cops: true
+
+- pr: 16769
+  status: open
+  note: "RedundantRequireStatement inserted an end after EmptyStringInsideInterpolation replaced the same modifier with a ternary (rubocop-fuzz #308, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting end-of-input or '}'"]
+  cops: [Lint/RedundantRequireStatement, Style/EmptyStringInsideInterpolation, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantInterpolation]
+  exact_cops: true
+
 - pr: 16754
   status: open
   note: "Adding nil to a guarded return while removing its parentheses produces invalid Ruby (rubocop-fuzz #295, #308, #310, #319, #336, #340)."
