@@ -4,6 +4,69 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #254)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #255, #261, #264, #295)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #260)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/ItBlockParameter, Style/MapIntoArray]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #264)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/Semicolon, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #275)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/MapIntoArray, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #283)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceAroundBlockParameters, Style/BlockDelimiters, Style/MapIntoArray, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting '}'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/For, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: rubocop-performance#547
   status: open
   note: "RedundantEqualityComparisonBlock called source on the absent receiver of a two-argument match? with AllowRegexpMatch false (xlsxrb, plugin run #360)."
