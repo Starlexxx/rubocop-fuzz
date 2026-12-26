@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#555
+  status: open
+  note: "MapCompact left a dangling dot in a hash value after SingleLineBlockChain and symbol proc conversion (plugin run #360; also fixed on #549)."
+  signatures: ["syntax:syntax error, unexpected '}'"]
+  cops: [Layout/DotPosition, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementLineBreak, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Performance/MapCompact, Style/CollectionMethods, Style/FrozenStringLiteralComment, Style/SymbolProc]
+  exact_cops: true
+
+- pr: rubocop-performance#555
+  status: open
+  note: "MapCompact left a detached hash comma after SingleLineBlockChain and DotPosition moved compact; still fails on #549 (plugin run #360)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementLineBreak, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/TrailingWhitespace, Lint/UnusedBlockArgument, Performance/MapCompact, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
 - pr: rubocop-rails#1731
   status: open
   note: "EagerEvaluationLogMessage and NestedParenthesizedCalls produced an invalid parenthesized block for a nested debug call (plugin run #360)."
