@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16682
+  status: open
+  note: "Moving an array bracket ahead of a comment copied the closing parenthesis removed by RedundantParentheses (rubocop-fuzz #254)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16682
+  status: open
+  note: "Moving an array bracket ahead of a comment copied the closing parenthesis removed by RedundantParentheses (rubocop-fuzz #283, #310)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/CommentIndentation, Layout/EmptyLineAfterMagicComment, Layout/MultilineArrayBraceLayout, Layout/MultilineArrayLineBreaks, Layout/SpaceInsideParens, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16682
+  status: open
+  note: "Moving an array bracket ahead of a comment copied the closing parenthesis removed by RedundantParentheses (rubocop-fuzz #288)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Layout/MultilineArrayLineBreaks, Layout/SpaceInsideArrayLiteralBrackets, Lint/UselessAssignment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16682
+  status: open
+  note: "Moving an array bracket ahead of a comment copied the closing parenthesis removed by RedundantParentheses (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/CommentIndentation, Layout/EmptyLineAfterMagicComment, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
 - pr: rubocop-performance#563
   status: open
   note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
