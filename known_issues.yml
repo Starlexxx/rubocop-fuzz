@@ -4,6 +4,41 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/AccessModifierIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/IndentationWidth, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NilComparison, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AccessModifierDeclarations, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/StringLiteralsInInterpolation]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/EmptyClassDefinition, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/ItBlockParameter, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/CaseIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideParens, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/EndlessMethod, Style/GlobalStdStream, Style/GuardClause, Style/HashLookupMethod, Style/HashSyntax, Style/IfUnlessModifier, Style/LambdaCall, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArrayFirstLast, Style/ClassAndModuleChildren, Style/ClassCheck, Style/For, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/Next, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray, Style/WordArray, Style/YodaCondition]
+  exact_cops: true
+
 - pr: 16569
   status: open
   note: "Removing a parenthesized keyword splat in CSV::TSV#initialize left grouped keywords in super (rubocop-fuzz #360)."
