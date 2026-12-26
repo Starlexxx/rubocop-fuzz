@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-rails#1731
+  status: open
+  note: "EagerEvaluationLogMessage and NestedParenthesizedCalls produced an invalid parenthesized block for a nested debug call (plugin run #360)."
+  signatures: ["syntax:syntax error, unexpected '}', expecting =>"]
+  cops: [Rails/EagerEvaluationLogMessage, Rails/TimeZone, Style/FrozenStringLiteralComment, Style/NestedParenthesizedCalls]
+  exact_cops: true
+
 - pr: 16768
   status: open
   note: "Moving the closing parenthesis while MapIntoArray unwraps a multiline push leaves a stray delimiter (rubocop-fuzz #254)."
