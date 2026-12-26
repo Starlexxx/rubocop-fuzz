@@ -6,6 +6,76 @@
 
 - pr: rubocop-performance#563
   status: open
+  note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/TrailingEmptyLines, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/FrozenStringLiteralComment, Style/GuardClause, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ConditionalAssignment, Style/GuardClause, Style/HashLookupMethod, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison in fog-aws create_hosted_zone.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact and SingleLineBlockChain detached the intersection operator in Sequel query.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected &"]
+  cops: [Layout/AccessModifierIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/AssignmentInCondition, Lint/NumberConversion, Lint/SymbolConversion, Lint/UselessAssignment, Naming/BlockForwarding, Performance/MapCompact, Performance/RedundantEqualityComparisonBlock, Style/Alias, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayIntersect, Style/BlockDelimiters, Style/GuardClause, Style/HashConversion, Style/HashEachMethods, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MultipleComparison, Style/MutableConstant, Style/NilComparison, Style/NumericPredicate, Style/PredicateWithKind, Style/QuotedSymbols, Style/RaiseArgs, Style/RedundantFreeze, Style/RedundantParentheses, Style/Semicolon, Style/SoleNestedConditional, Style/StringLiterals, Style/SymbolArray, Style/TernaryParentheses]
+  exact_cops: true
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact and SingleLineBlockChain detached the intersection operator in Sequel query.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected &"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Lint/AssignmentInCondition, Lint/NumberConversion, Lint/SymbolConversion, Lint/UselessAssignment, Naming/BlockForwarding, Performance/MapCompact, Performance/RedundantEqualityComparisonBlock, Style/AccessModifierDeclarations, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayIntersect, Style/ConditionalAssignment, Style/GuardClause, Style/HashConversion, Style/HashEachMethods, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MultipleComparison, Style/MutableConstant, Style/NilComparison, Style/NumericPredicate, Style/PredicateWithKind, Style/QuotedSymbols, Style/RedundantFreeze, Style/RedundantParentheses, Style/ReturnNil, Style/Semicolon, Style/SoleNestedConditional, Style/StringLiterals, Style/StringLiteralsInInterpolation, Style/TernaryParentheses]
+  exact_cops: true
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact and SingleLineBlockChain detached the intersection operator in Sequel query.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected &"]
+  cops: [Layout/ElseAlignment, Layout/EmptyComment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Layout/TrailingWhitespace, Lint/NumberConversion, Lint/SymbolConversion, Lint/UselessAssignment, Naming/BlockForwarding, Naming/HeredocDelimiterCase, Performance/MapCompact, Performance/RedundantEqualityComparisonBlock, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayIntersect, Style/EndlessMethod, Style/GuardClause, Style/HashConversion, Style/HashEachMethods, Style/HashSyntax, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/ItBlockParameter, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MultipleComparison, Style/MutableConstant, Style/NilComparison, Style/NonNilCheck, Style/PredicateWithKind, Style/QuotedSymbols, Style/RedundantFreeze, Style/RedundantParentheses, Style/SignalException, Style/SoleNestedConditional, Style/StringLiterals, Style/SymbolArray, Style/TernaryParentheses, Style/YodaCondition]
+  exact_cops: true
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact and SingleLineBlockChain detached the intersection operator in Sequel query.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected &"]
+  cops: [Layout/CaseIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/AssignmentInCondition, Lint/NumberConversion, Lint/SymbolConversion, Lint/UselessAssignment, Naming/BlockForwarding, Performance/MapCompact, Performance/RedundantEqualityComparisonBlock, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayIntersect, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashConversion, Style/HashEachMethods, Style/HashLookupMethod, Style/HashSyntax, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/LambdaCall, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MultipleComparison, Style/MutableConstant, Style/NilComparison, Style/NumericPredicate, Style/PredicateWithKind, Style/RedundantFreeze, Style/RedundantParentheses, Style/Semicolon, Style/SignalException, Style/SoleNestedConditional, Style/StringLiterals, Style/SymbolArray, Style/TernaryParentheses]
+  exact_cops: true
+
+- pr: rubocop-performance#549
+  status: open
+  note: "MapCompact and SingleLineBlockChain detached the intersection operator in Sequel query.rb (rubocop-fuzz #360); not an endless method with a heredoc."
+  signatures: ["syntax:syntax error, unexpected &"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/AssignmentInCondition, Lint/NumberConversion, Lint/SymbolConversion, Lint/UselessAssignment, Performance/MapCompact, Performance/RedundantEqualityComparisonBlock, Style/AndOr, Style/ArrayIntersect, Style/BlockDelimiters, Style/ClassAndModuleChildren, Style/ClassCheck, Style/For, Style/GuardClause, Style/HashConversion, Style/HashEachMethods, Style/HashSyntax, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/MethodCallWithArgsParentheses, Style/MultipleComparison, Style/MutableConstant, Style/Next, Style/NilComparison, Style/NumericPredicate, Style/PredicateWithKind, Style/QuotedSymbols, Style/RedundantFreeze, Style/RedundantParentheses, Style/Semicolon, Style/SendWithLiteralMethodName, Style/StringLiterals, Style/SymbolArray, Style/TernaryParentheses, Style/YodaCondition]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
   note: "Count and SingleLineBlockChain detached the comparison in clockwork manager.rb (rubocop-fuzz #360); not an endless method with a heredoc."
   signatures: ["syntax:syntax error, unexpected '<'"]
   cops: [Layout/AccessModifierIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/IndentationWidth, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NilComparison, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray]
