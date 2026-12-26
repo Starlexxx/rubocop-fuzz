@@ -142,6 +142,48 @@
   signatures: ["syntax:syntax error, unexpected 'nil', expecting ')'", "syntax:syntax error, unexpected 'nil', expecting 'end' or dummy end", "syntax:syntax error, unexpected 'nil', expecting end-of-input"]
   cops: [Style/RedundantParentheses, Style/ReturnNil]
 
+- pr: 16766
+  status: open
+  note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #254, #255, #283, #295, #308, #319)."
+  signatures: ["loop:Layout/EndAlignment+Style/DataInheritance"]
+  cops: [Layout/EndAlignment, Style/DataInheritance]
+  exact_cops: true
+
+- pr: 16766
+  status: open
+  note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #260, #319, #336)."
+  signatures: ["loop:Layout/EndAlignment+Style/DataInheritance+Style/MethodCallWithArgsParentheses"]
+  cops: [Layout/EndAlignment, Style/DataInheritance, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: rubocop-performance#568
+  status: open
+  note: "StringReplacement restored a closing parenthesis removed by MethodCallWithArgsParentheses in the same pass (rubocop-fuzz #294)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Performance/StringReplacement, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/Semicolon]
+  exact_cops: true
+
+- pr: rubocop-performance#568
+  status: open
+  note: "StringReplacement restored a closing parenthesis removed by MethodCallWithArgsParentheses in the same pass (rubocop-fuzz #294)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Performance/StringReplacement, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16766
+  status: open
+  note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #295, #319, #340)."
+  signatures: ["loop:Layout/EndAlignment+Lint/UselessAssignment+Style/DataInheritance+Style/MethodCallWithArgsParentheses"]
+  cops: [Layout/EndAlignment, Lint/UselessAssignment, Style/DataInheritance, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: rubocop-performance#568
+  status: open
+  note: "StringReplacement restored a closing parenthesis removed by MethodCallWithArgsParentheses in the same pass (rubocop-fuzz #360)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/BlockAlignment, Layout/ElseAlignment, Layout/EmptyLines, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NumberConversion, Performance/StringReplacement, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassAndModuleChildren, Style/ClassCheck, Style/For, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/ReturnNil, Style/StringLiterals, Style/TrailingCommaInArguments, Style/TrailingCommaInArrayLiteral, Style/TrailingCommaInHashLiteral, Style/WordArray, Style/YodaCondition]
+  exact_cops: true
+
 - pr: 16752
   status: open
   note: "RaiseArgs removed the closing parenthesis after a heredoc, leaving the modifier on its own line (rubocop-fuzz #310, #319, #336, #340)."
