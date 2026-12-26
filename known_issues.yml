@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16770
+  status: open
+  note: "Style/Next read the ternary body as the outer modifier condition and crashed in cond_range (rubocop-fuzz #336, lesath)."
+  signatures: ["Style/Next: NoMethodError: :Cop::Style::Next#cond_range': undefined method 'begin' for an instance of Parser::Source::Map::Ternary"]
+  cops: [Style/Next]
+  exact_cops: true
+
 - pr: rubocop-performance#555
   status: open
   note: "MapCompact left a dangling dot in a hash value after SingleLineBlockChain and symbol proc conversion (plugin run #360; also fixed on #549)."
