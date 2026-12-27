@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16785
+  status: open
+  note: "AmbiguousOperator and AndOr both wrap the same keyword splat, producing foo((**options)) (rubocop-fuzz #308, metanorma-gb front.rb)."
+  signatures: ["syntax:syntax error, unexpected **arg"]
+  cops: [Layout/BlockAlignment, Layout/ClassStructure, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Lint/AmbiguousOperator, Lint/AssignmentInCondition, Lint/ParenthesesAsGroupedExpression, Style/AndOr, Style/ArrayFirstLast, Style/ClassAndModuleChildren, Style/ColonMethodCall, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/IfUnlessModifier, Style/InvertibleUnlessCondition, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MultilineTernaryOperator, Style/NestedTernaryOperator, Style/NilComparison, Style/PercentLiteralDelimiters, Style/QuotedSymbols, Style/RedundantDoubleSplatHashBraces, Style/SafeNavigation, Style/StringLiterals, Style/WhileUntilDo, Style/WordArray]
+  exact_cops: true
+
 - pr: 16724
   status: open
   note: "An explicit safe-navigation minus call in an endless method broke the ternary branch (rubocop-fuzz #373, 8c6bbc979f67d3c6)."
