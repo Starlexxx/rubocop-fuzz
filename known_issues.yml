@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16439
+  status: open
+  note: "SafeNavigationChain changed + to a nested &.+ command. A trailing comma then made the call invalid (rubocop-fuzz #373, 2aa6886f7b25f507)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundMethodCallOperator, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/SafeNavigationChain, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16439
+  status: open
+  note: "Omitting parentheses exposed a nested foo command with a continued argument. A trailing comma then made the call invalid (rubocop-fuzz #373, 22475d3cfcbd6f02)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16786
   status: open
   note: "Joining the Struct.new block overwrote the end removed by StructInheritance (rubocop-fuzz #255, dffdcee509e2ca95)."
