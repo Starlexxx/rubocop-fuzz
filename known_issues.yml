@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16724
+  status: open
+  note: "An explicit safe-navigation minus call in an endless method broke the ternary branch (rubocop-fuzz #373, 8c6bbc979f67d3c6)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ':'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Layout/TrailingEmptyLines, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "An explicit safe-navigation minus call in an endless method broke the ternary branch (rubocop-fuzz #373, 8c6bbc979f67d3c6)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ':'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/MultilineTernaryOperator]
+  exact_cops: true
+
 - pr: 16783
   status: open
   note: "RedundantParentheses and TrailingCommaInArguments put a comma on a heredoc terminator (rubocop-fuzz #260, #308, #336)."
