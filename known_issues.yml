@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16404
+  status: open
+  note: "A short alignment prefix in the last hash pair inside an array is removed and restored under tab indentation (rubocop-fuzz #255, #373)."
+  signatures: ["loop:Layout/FirstArrayElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"]
+  cops: [Layout/FirstArrayElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
+  exact_cops: true
+
+- pr: 16716
+  status: open
+  note: "A spaced closing parenthesis after the final File.write heredoc moves before the comma and back (rubocop-fuzz #373, ab920d5f784cb34b)."
+  signatures: ["loop:Layout/FirstArgumentIndentation+Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens+Style/TrailingCommaInArguments"]
+  cops: [Layout/FirstArgumentIndentation, Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16439
   status: open
   note: "SafeNavigationChain changed + to a nested &.+ command. A trailing comma then made the call invalid (rubocop-fuzz #373, 2aa6886f7b25f507)."
