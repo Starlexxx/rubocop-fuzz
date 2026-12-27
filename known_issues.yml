@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16783
+  status: open
+  note: "RedundantParentheses and TrailingCommaInArguments put a comma on a heredoc terminator (rubocop-fuzz #260, #308, #336)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/RedundantParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16783
+  status: open
+  note: "RedundantParentheses and TrailingCommaInArguments put a comma on a heredoc terminator (rubocop-fuzz #260, #308, #336)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/ClosingParenthesisIndentation, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/RedundantParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16608
+  status: open
+  note: "YodaCondition drops the heredoc body when reversing a lookup comparison in a ternary (rubocop-fuzz #373)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/SpaceInsideParens, Naming/HeredocDelimiterCase, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator, Style/TernaryParentheses, Style/YodaCondition]
+  exact_cops: true
+
 - pr: 16782
   status: open
   note: "EndlessMethod allowed a command body through a setter inside a call argument (rubocop-fuzz #308, 76b8fe7d4b6f06ea)."
