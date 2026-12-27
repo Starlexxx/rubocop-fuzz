@@ -4,6 +4,48 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through a setter inside a call argument (rubocop-fuzz #308, 76b8fe7d4b6f06ea)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/IndentationWidth, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through an assignment inside a list of values (rubocop-fuzz #310, f36ed04a62fbb6e8)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ArrayAlignment, Layout/AssignmentIndentation, Layout/DefEndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayLineBreaks, Layout/TrailingWhitespace, Style/EndlessMethod]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through a setter inside a hash value (rubocop-fuzz #336, 6caafdc5450f4cad)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through a setter inside a hash value (rubocop-fuzz #336, 6caafdc5450f4cad)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through an assignment inside a list of values (rubocop-fuzz #336, f36ed04a62fbb6e8)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/AssignmentIndentation, Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayLineBreaks, Layout/TrailingWhitespace, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod allowed a command body through a setter inside a call argument (rubocop-fuzz #373, 76b8fe7d4b6f06ea)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/IndentationWidth, Layout/TrailingEmptyLines, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16682
   status: open
   note: "Moving an array bracket ahead of a comment copied the closing parenthesis removed by RedundantParentheses (rubocop-fuzz #254)."
