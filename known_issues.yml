@@ -1616,6 +1616,125 @@
   signature_regex: "^syntax:syntax error, unexpected ',', expecting '\\)'"
   cops: [Style/OperatorMethodCall]
 
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #288)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #308)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementLineBreak, Layout/HeredocIndentation, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [Layout/EndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideParens, Lint/NonAtomicFileOperation, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #319)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MagicCommentFormat, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #319)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #319)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MagicCommentFormat, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #336)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #336)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a separate line after a comment when NonAtomicFileOperation removed end (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ']'"]
+  cops: [Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Lint/NonAtomicFileOperation, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "Trailing comma added after a file check landed on a heredoc terminator when NonAtomicFileOperation removed end (rubocop-fuzz #340)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/HashSyntax, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
 - pr: 16424
   status: merged
   note: "(koic #16424/#16425, my #16420 closed; no correction when code follows end, then removed in #16425) NonAtomicFileOperation kept the newline before removed `end`, so `, bar)` / `if c` started a line; single-line `then` kept (run 2026111610)"
