@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16786
+  status: open
+  note: "Joining the Struct.new block overwrote the end removed by StructInheritance (rubocop-fuzz #255, dffdcee509e2ca95)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16786
+  status: open
+  note: "Joining the Struct.new block overwrote the end removed by StructInheritance (rubocop-fuzz #261, 327e053e3808dbb3). The command argument also needs rubocop/rubocop#16753."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16786
+  status: open
+  note: "Joining the Struct.new block overwrote the end removed by StructInheritance (rubocop-fuzz #336, c15c38f7d6f2bc6c)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16786
+  status: open
+  note: "Joining the Struct.new block overwrote the end removed by StructInheritance (rubocop-fuzz #340, dffdcee509e2ca95)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/StructInheritance]
+  exact_cops: true
+
 - pr: 16785
   status: open
   note: "AmbiguousOperator and AndOr both wrap the same keyword splat, producing foo((**options)) (rubocop-fuzz #308, metanorma-gb front.rb)."
