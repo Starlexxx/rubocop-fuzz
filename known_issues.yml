@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16682
+  status: open
+  note: "Moving an array closer past a comment while removing parentheses left an unmatched closing parenthesis before .to_s (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/CommentIndentation, Layout/EmptyLineAfterMagicComment, Layout/MultilineArrayBraceLayout, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16682
+  status: open
+  note: "Moving an array closer past a comment while removing parentheses left an unmatched closing parenthesis before .to_s (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/CommentIndentation, Layout/EmptyLineAfterMagicComment, Layout/MultilineArrayBraceLayout, Layout/MultilineArrayLineBreaks, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
 - pr: 16275
   status: open
   note: "Moving the array closing bracket left a second bracket, interpolation suffix or if modifier on the TEXT terminator (rubocop-fuzz #373)."
