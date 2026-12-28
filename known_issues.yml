@@ -3385,6 +3385,20 @@
   signatures:
     - "syntax:'it' is not allowed when an ordinary parameter is defined"
 
+- pr: 16792
+  status: open
+  note: "Separator alignment adds a space before a shorter hash key at column zero and tab indentation removes it (rubocop-fuzz #308, gamba)."
+  signatures: ["loop:Layout/AccessModifierIndentation+Layout/ArgumentAlignment+Layout/ArrayAlignment+Layout/AssignmentIndentation+Layout/BlockAlignment+Layout/ClosingParenthesisIndentation+Layout/ElseAlignment+Layout/FirstArgumentIndentation+Layout/HashAlignment+Layout/IndentationConsistency+Layout/IndentationStyle+Layout/LineLength+Layout/MultilineMethodCallIndentation+Lint/AssignmentInCondition"]
+  cops: [Layout/AccessModifierIndentation, Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/ClosingParenthesisIndentation, Layout/ElseAlignment, Layout/FirstArgumentIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationStyle, Layout/LineLength, Layout/MultilineMethodCallIndentation, Lint/AssignmentInCondition]
+  exact_cops: true
+
+- pr: 16792
+  status: open
+  note: "Separator alignment adds a space before a shorter hash key at column zero and tab indentation removes it (rubocop-fuzz #308, sequel)."
+  signatures: ["loop:Layout/AccessModifierIndentation+Layout/ArgumentAlignment+Layout/ArrayAlignment+Layout/AssignmentIndentation+Layout/BlockAlignment+Layout/ElseAlignment+Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationConsistency+Layout/IndentationStyle+Layout/IndentationWidth+Layout/LineLength+Layout/MultilineMethodCallIndentation+Lint/AssignmentInCondition"]
+  cops: [Layout/AccessModifierIndentation, Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/ElseAlignment, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineMethodCallIndentation, Lint/AssignmentInCondition]
+  exact_cops: true
+
 - pr: 15845
   status: merged
   note: (viralpraxis) BlockAlignment loop; covers tab-cluster loops w/o IndentationStyle in signature
