@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16753
+  status: open
+  note: "StructInheritance placed ungrouped Struct.new arguments before a block inside an expression (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ')'"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance placed ungrouped Struct.new arguments before a block inside an expression (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance placed ungrouped Struct.new arguments before a block inside an expression (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ':'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MultilineTernaryOperator, Style/StructInheritance, Style/TernaryParentheses]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance placed ungrouped Struct.new arguments before a block inside an expression (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ']'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
 - pr: 16682
   status: open
   note: "Moving an array closer past a comment while removing parentheses left an unmatched closing parenthesis before .to_s (rubocop-fuzz #373)."
