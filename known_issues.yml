@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16275
+  status: open
+  note: "Moving the array closing bracket left a second bracket, interpolation suffix or if modifier on the TEXT terminator (rubocop-fuzz #373)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "Moving the array closing bracket left a second bracket, interpolation suffix or if modifier on the TEXT terminator (rubocop-fuzz #373)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "Moving the array closing bracket left a second bracket, interpolation suffix or if modifier on the TEXT terminator (rubocop-fuzz #373)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/MultilineIfModifier]
+  exact_cops: true
+
 - pr: 16795
   status: open
   note: "ConditionalAssignment removed the space before modifier rescue in tab-indented branches (rubocop-fuzz #308, #336)."
