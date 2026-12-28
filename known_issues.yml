@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16793
+  status: open
+  note: "OneLineConditional left negated command calls ungrouped in the branches of a ternary (rubocop-fuzz #255, #340)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/FrozenStringLiteralComment, Style/OneLineConditional]
+  exact_cops: true
+
 - pr: 16791
   status: open
   note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
