@@ -1471,6 +1471,13 @@
 
 - pr: 16670
   status: open
+  note: "ClassAndModuleChildren removed the separator before the inline end while compacting A::FooError from an assigned module (rubocop-fuzz #373, b7a9c8e6a99a1b3e)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"]
+  cops: [Layout/AssignmentIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Lint/UselessAssignment, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MagicCommentFormat]
+  exact_cops: true
+
+- pr: 16670
+  status: open
   note: "ClassAndModuleChildren removed the separator before the inline end after RedundantLineBreak joined the closing keywords (plugin run #256)"
   signatures:
     - "syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"
