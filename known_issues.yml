@@ -251,6 +251,13 @@
 
 - pr: 16716
   status: open
+  note: "ExtraSpacing and SpaceInsideParens repeatedly moved closing parentheses next to a trailing comma after the final File.write heredoc (rubocop-fuzz #255, #260, #319)."
+  signatures: ["loop:Layout/ExtraSpacing+Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens+Style/TrailingCommaInArguments"]
+  cops: [Layout/ExtraSpacing, Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16716
+  status: open
   note: "ExtraSpacing and SpaceInsideParens moved the spaced closing parentheses after the second File.write heredoc back and forth with HeredocArgumentClosingParenthesis (rubocop-fuzz #264, #295, #308, #373)."
   signatures: ["loop:Layout/ExtraSpacing+Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens"]
   cops: [Layout/ExtraSpacing, Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens]
