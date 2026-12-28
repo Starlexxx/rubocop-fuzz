@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16795
+  status: open
+  note: "ConditionalAssignment removed the space before modifier rescue in tab-indented branches (rubocop-fuzz #308, #336)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Lint/UselessAssignment, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/RescueModifier]
+  exact_cops: true
+
+- pr: 16795
+  status: open
+  note: "ConditionalAssignment removed the space before modifier rescue in tab-indented branches (rubocop-fuzz #308, #336)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Lint/UselessAssignment, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/RescueModifier]
+  exact_cops: true
+
 - pr: 16793
   status: open
   note: "OneLineConditional left negated command calls ungrouped in the branches of a ternary (rubocop-fuzz #255, #340)."
