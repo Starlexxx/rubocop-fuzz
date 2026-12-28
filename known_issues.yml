@@ -2410,6 +2410,13 @@
   signature_regex: "^loop:.*Layout/IndentationStyle"
   cops: [Layout/ArgumentAlignment, Layout/ClosingHeredocIndentation]
 
+- pr: rubocop-rspec#2316
+  status: open
+  note: "MetadataStyle moved the comma to the start of the closing line for a final metadata symbol in disjunctive_assignment_in_constructor_spec.rb (rubocop-fuzz #360)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Naming/HeredocDelimiterCase, RSpec/MetadataStyle]
+  exact_cops: true
+
 - pr: rubocop-rspec#2260
   status: merged
   note: "MetadataStyle after `, ` + newline leaves `:key,  do` (rspec-core rspec_matchers_spec.rb, after LineLength)"
@@ -4002,6 +4009,20 @@
   note: "ExcessiveDocstringSpacing removed the opening delimiter of a percent-literal description (empty_interpolation_spec.rb, plugin run #256)"
   signatures: ['syntax:unknown type of %string']
   cops: [RSpec/ExcessiveDocstringSpacing, Style/PercentLiteralDelimiters]
+
+- pr: rubocop-rails#1717
+  status: open
+  note: "AssertNot repeatedly rewrote a multiline assertion without changing it in rake test_rake_application.rb; ClassStructure was not corrected (rubocop-fuzz #294 and #360)."
+  signatures: ["loop:Layout/ClassStructure+Rails/AssertNot"]
+  cops: [Layout/ClassStructure, Rails/AssertNot]
+  exact_cops: true
+
+- pr: rubocop-rails#1717
+  status: open
+  note: "The unchanged AssertNot replacement swallowed the indentation edit inside a multiline assertion in rake test_rake_application.rb (rubocop-fuzz #360)."
+  signatures: ["loop:Layout/IndentationWidth+Rails/AssertNot+Style/BlockDelimiters"]
+  cops: [Layout/IndentationWidth, Rails/AssertNot, Style/BlockDelimiters]
+  exact_cops: true
 
 - pr: rubocop-rails#1717
   status: open
