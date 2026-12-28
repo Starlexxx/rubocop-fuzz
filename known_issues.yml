@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16791
+  status: open
+  note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
+  signatures: ["loop:Lint/AmbiguousOperatorPrecedence+Style/RedundantParentheses"]
+  cops: [Lint/AmbiguousOperatorPrecedence, Style/RedundantParentheses]
+  exact_cops: true
+
+- pr: 16791
+  status: open
+  note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
+  signatures: ["loop:Layout/SpaceInsideParens+Lint/AmbiguousOperatorPrecedence+Style/RedundantParentheses+Style/YodaExpression"]
+  cops: [Layout/SpaceInsideParens, Lint/AmbiguousOperatorPrecedence, Style/RedundantParentheses, Style/YodaExpression]
+  exact_cops: true
+
 - pr: 16717
   status: open
   note: "FileWrite restored a heredoc at the offset where TrailingCommaInArrayLiteral added the array comma, leaving the comma on EOS (rubocop-fuzz #373, ce8ddbc6216aba77)."
