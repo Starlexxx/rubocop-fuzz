@@ -11,6 +11,132 @@
   cops: [Style/FrozenStringLiteralComment, Style/OneLineConditional]
   exact_cops: true
 
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #255, #260, #264, #275, #308, #310, #340)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationWidth, Style/FrozenStringLiteralComment, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/RedundantCondition, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #255)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EndAlignment, Layout/IndentationWidth, Layout/TrailingEmptyLines, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #260)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/ExtraSpacing, Layout/IndentationWidth, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #260)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/RedundantCondition, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #264)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EndAlignment, Layout/FirstHashElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/HashSyntax, Style/RedundantCondition, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #264)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EndAlignment, Layout/FirstHashElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #264)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #275)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/RedundantCondition, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #275)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #283)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #295)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationWidth, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #308)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #308)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #310)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/TrailingWhitespace, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #336)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition emitted a command call without grouping it inside a collection (rubocop-fuzz #340)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationWidth, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/RedundantCondition]
+  exact_cops: true
+
 - pr: 16791
   status: open
   note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
