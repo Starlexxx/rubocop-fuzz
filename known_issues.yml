@@ -4,6 +4,62 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundBlockBody, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/IndentationStyle]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/IndentationStyle, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceAroundBlockParameters, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/ItBlockParameter]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceAroundBlockParameters, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Style/ItBlockParameter]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: open
+  note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
+  signatures: ["syntax:syntax error, unexpected '}'"]
+  cops: [Layout/EmptyLineBetweenDefs, Style/BlockDelimiters, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
 - pr: 16530
   status: open
   note: "InverseMethods dropped grouping around a command call with a block pass in a hash value under Prism (rubocop-fuzz #373)."
