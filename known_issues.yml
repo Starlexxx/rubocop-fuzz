@@ -4,6 +4,90 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16802
+  status: open
+  note: "RedundantDirGlobSort and For left a detached do across a comment in a glob call (rubocop-fuzz #308, #336, #340)."
+  signatures: ["syntax:syntax error, unexpected 'do'"]
+  cops: [Layout/DotPosition, Layout/EmptyLineAfterMagicComment, Layout/SpaceInsideParens, Lint/RedundantDirGlobSort, Style/BlockDelimiters, Style/For, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16802
+  status: open
+  note: "RedundantDirGlobSort and For left a detached do across a comment in a glob call (rubocop-fuzz #308, #336, #340)."
+  signatures: ["syntax:syntax error, unexpected 'do'"]
+  cops: [Layout/DotPosition, Layout/EmptyLineAfterMagicComment, Layout/TrailingEmptyLines, Lint/RedundantDirGlobSort, Style/For, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16802
+  status: open
+  note: "RedundantDirGlobSort and For left a detached do across a comment in a glob call (rubocop-fuzz #308, #336, #340)."
+  signatures: ["syntax:syntax error, unexpected 'do'"]
+  cops: [Layout/DotPosition, Layout/EmptyLineAfterMagicComment, Lint/RedundantDirGlobSort, Style/For, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16803
+  status: open
+  note: "EmptyLineAfterMultilineCondition and EmptyLinesAroundBeginBody cycled on a multiline rescue without a body (rubocop-fuzz #360)."
+  signatures: ["loop:Layout/EmptyLineAfterMultilineCondition+Layout/EmptyLinesAroundBeginBody"]
+  cops: [Layout/EmptyLineAfterMultilineCondition, Layout/EmptyLinesAroundBeginBody]
+  exact_cops: true
+
+- pr: 16804
+  status: open
+  note: "SpaceBeforeSemicolon and SpaceInsideStringInterpolation cycled on a leading semicolon in interpolation (rubocop-fuzz #360)."
+  signatures: ["loop:Layout/SpaceBeforeSemicolon+Layout/SpaceInsideStringInterpolation"]
+  cops: [Layout/SpaceBeforeSemicolon, Layout/SpaceInsideStringInterpolation]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "MethodCallWithArgsParentheses inserted a continuation in empty arguments that SpaceInsideParens compacted (rubocop-fuzz #260, #310, #319, #340)."
+  signatures: ["syntax:syntax error, unexpected escaped space"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/EmptyLineAfterMagicComment, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/CommentedKeyword, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "MethodCallWithArgsParentheses inserted a continuation in empty arguments that SpaceInsideParens compacted (rubocop-fuzz #260, #310, #319, #340)."
+  signatures: ["syntax:syntax error, unexpected escaped space"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/IndentationWidth, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "MethodCallWithArgsParentheses inserted a continuation in empty arguments that SpaceInsideParens compacted (rubocop-fuzz #260, #310, #319, #340)."
+  signatures: ["syntax:syntax error, unexpected escaped space"]
+  cops: [Layout/IndentationWidth, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "MethodCallWithArgsParentheses inserted a continuation in empty arguments that SpaceInsideParens compacted (rubocop-fuzz #260, #310, #319, #340)."
+  signatures: ["syntax:syntax error, unexpected escaped space"]
+  cops: [Layout/IndentationWidth, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "MethodCallWithArgsParentheses inserted a continuation in empty arguments that SpaceInsideParens compacted (rubocop-fuzz #260, #310, #319, #340)."
+  signatures: ["syntax:syntax error, unexpected escaped space"]
+  cops: [Layout/IndentationWidth, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16806
+  status: open
+  note: "MultilineMethodCallBraceLayout copied a closing parenthesis removed by RedundantParentheses (rubocop-fuzz #254, #340)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16806
+  status: open
+  note: "MultilineMethodCallBraceLayout copied a closing parenthesis removed by RedundantParentheses (rubocop-fuzz #254, #340)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16506
   status: open
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
