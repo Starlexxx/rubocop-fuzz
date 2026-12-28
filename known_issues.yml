@@ -2604,6 +2604,13 @@
   signatures: ["syntax:dynamic constant assignment"]
   cops: [Style/EndlessMethod, Style/HashSyntax]
 
+- pr: 16619
+  status: open
+  note: "BlockDelimiters changed braces to do/end on a chained call in a while condition (jabbah, rubocop-fuzz #395)."
+  signatures: ["syntax:syntax error, unexpected '|'"]
+  cops: [Layout/ArrayAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/IndentationWidth, Layout/LineLength, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/IfUnlessModifier, Style/ParenthesesAroundCondition, Style/StringLiterals, Style/StringLiteralsInInterpolation]
+  exact_cops: true
+
 - pr: 16322
   status: merged
   note: "LineLength rewrote an over-limit endless method with a heredoc body into multiline with `end` before the heredoc body (same EndlessMethodRewriter bug as #16321; found by hand)"
