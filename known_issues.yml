@@ -4,6 +4,48 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16717
+  status: open
+  note: "FileWrite restored a heredoc at the offset where TrailingCommaInArrayLiteral added the array comma, leaving the comma on EOS (rubocop-fuzz #373, ce8ddbc6216aba77)."
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/HeredocIndentation, Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideParens, Style/FileWrite, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16716
+  status: open
+  note: "ExtraSpacing and SpaceInsideParens moved the spaced closing parentheses after the second File.write heredoc back and forth with HeredocArgumentClosingParenthesis (rubocop-fuzz #264, #295, #308, #373)."
+  signatures: ["loop:Layout/ExtraSpacing+Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens"]
+  cops: [Layout/ExtraSpacing, Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "MapIntoArray unwrapped a multiline push while layout corrections moved its closing parenthesis, leaving a stray delimiter (rubocop-fuzz #373, db8bc1e69e245403)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MapIntoArray]
+  exact_cops: true
+
+- pr: 16769
+  status: open
+  note: "Removing a redundant conditional require during interpolation expansion left a stray end (rubocop-fuzz #373, 9f89b320d413ade8)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/IndentationConsistency, Lint/RedundantRequireStatement, Style/EmptyStringInsideInterpolation, Style/FrozenStringLiteralComment, Style/RedundantInterpolation]
+  exact_cops: true
+
+- pr: 16586
+  status: open
+  note: "HashSyntax left an unparenthesized shorthand call in an endless method, so the next statement became its value (rubocop-fuzz #308, #319, #373)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/FrozenStringLiteralComment, Style/HashSyntax]
+  exact_cops: true
+
+- pr: 16586
+  status: open
+  note: "HashSyntax left an unparenthesized shorthand call in an endless method, so the next statement became its value (rubocop-fuzz #254, #275, #308, #319, #373)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16404
   status: open
   note: "A short alignment prefix in the last hash pair inside an array is removed and restored under tab indentation (rubocop-fuzz #255, #373)."
