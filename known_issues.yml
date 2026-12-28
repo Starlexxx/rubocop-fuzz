@@ -1026,6 +1026,13 @@
 
 - pr: 16766
   status: open
+  note: "EndAlignment repeatedly aligned end to the assignment instead of the class or module receiving .freeze, blocking RedundantLineBreak (rubocop-fuzz #261, #319)."
+  signatures: ["loop:Layout/EndAlignment+Layout/RedundantLineBreak"]
+  cops: [Layout/EndAlignment, Layout/RedundantLineBreak]
+  exact_cops: true
+
+- pr: 16766
+  status: open
   note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #254, #255, #283, #295, #308, #319)."
   signatures: ["loop:Layout/EndAlignment+Style/DataInheritance"]
   cops: [Layout/EndAlignment, Style/DataInheritance]
