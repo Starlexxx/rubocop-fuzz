@@ -356,6 +356,20 @@
 
 - pr: 16724
   status: open
+  note: "EndlessMethod treated an explicit safe-navigation operator call as infix in a method definition passed as an argument (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceAroundMethodCallOperator, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "EndlessMethod treated an explicit safe-navigation operator call as infix in a method definition passed as an argument (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceAroundMethodCallOperator, Layout/SpaceInsideParens, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16724
+  status: open
   note: "An explicit safe-navigation minus call in an endless method broke the ternary branch (rubocop-fuzz #373, 8c6bbc979f67d3c6)."
   signatures: ["syntax:syntax error, unexpected integer literal, expecting ':'"]
   cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Layout/TrailingEmptyLines, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator]
