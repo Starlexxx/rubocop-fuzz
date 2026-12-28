@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16530
+  status: open
+  note: "InverseMethods dropped grouping around a command call with a block pass in a hash value under Prism (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected &, expecting '}'"]
+  cops: [Style/FrozenStringLiteralComment, Style/InverseMethods]
+  exact_cops: true
+
+- pr: 16530
+  status: open
+  note: "InverseMethods dropped grouping around a command call with a block pass in a hash value under Prism (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected &, expecting '}'"]
+  cops: [Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/InverseMethods]
+  exact_cops: true
+
 - pr: 16753
   status: open
   note: "StructInheritance placed ungrouped Struct.new arguments before a block inside an expression (rubocop-fuzz #373)."
