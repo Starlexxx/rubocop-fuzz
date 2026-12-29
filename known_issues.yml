@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16794
+  status: open
+  note: "RedundantCondition exposed an ungrouped command call in a hash value (rubocop-fuzz #395, 6c02ff348cdfe965)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
 - pr: 16781
   status: open
   note: "NonAtomicFileOperation left a hash comma after the comment instead of before it (rubocop-fuzz #395, 0f1aafbbe82fc7fa)."
