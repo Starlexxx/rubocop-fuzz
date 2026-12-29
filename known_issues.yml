@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left a hash comma after the comment instead of before it (rubocop-fuzz #395, 0f1aafbbe82fc7fa)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16739
+  status: open
+  note: "Semicolon removed the separator between a continued string and the next statement (rubocop-fuzz #395, 4bc2083dbe151908)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting end-of-input"]
+  cops: [Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/Semicolon]
+  exact_cops: true
+
 - pr: 16802
   status: open
   note: "RedundantDirGlobSort and For left a detached do across a comment in a glob call (rubocop-fuzz #308, #336, #340)."
