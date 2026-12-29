@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16275
+  status: open
+  note: "Moving a call parenthesis left a bracket on the heredoc terminator (rubocop-fuzz #260, #264, #275, #310, #395, 50538cc12c246f07)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "Moving an inner array bracket left the outer bracket on the heredoc terminator (rubocop-fuzz #255, #310, 3c77aa05bfa55036)."
+  signatures: ["syntax:can't find string \"text\" anywhere before EOF"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Naming/HeredocDelimiterCase, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod exposed a command body inside an array assignment (rubocop-fuzz #310, 2d9ea46e3335fdbb)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/EndlessMethod, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16439
+  status: open
+  note: "TrailingCommaInArguments added a comma after a nested command call (rubocop-fuzz #310, 22475d3cfcbd6f02)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16794
   status: open
   note: "RedundantCondition exposed an ungrouped command call in a hash value (rubocop-fuzz #395, 6c02ff348cdfe965)."
