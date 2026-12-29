@@ -33,7 +33,7 @@
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments added a comma after a nested command call (rubocop-fuzz #310, 22475d3cfcbd6f02)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
@@ -89,7 +89,7 @@
   exact_cops: true
 
 - pr: 16804
-  status: open
+  status: merged
   note: "SpaceBeforeSemicolon and SpaceInsideStringInterpolation cycled on a leading semicolon in interpolation (rubocop-fuzz #360)."
   signatures: ["loop:Layout/SpaceBeforeSemicolon+Layout/SpaceInsideStringInterpolation"]
   cops: [Layout/SpaceBeforeSemicolon, Layout/SpaceInsideStringInterpolation]
@@ -145,56 +145,56 @@
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundBlockBody, Style/FrozenStringLiteralComment]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/IndentationStyle]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/IndentationStyle, Style/FrozenStringLiteralComment]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceAroundBlockParameters, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/ItBlockParameter]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceAroundBlockParameters, Style/FrozenStringLiteralComment]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Style/ItBlockParameter]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected 'end'"]
   cops: [Layout/EmptyLineBetweenDefs, Style/FrozenStringLiteralComment]
   exact_cops: true
 
 - pr: 16506
-  status: open
+  status: merged
   note: "EmptyLineBetweenDefs moved the second definition into a pending heredoc body (rubocop-fuzz #288, #319)."
   signatures: ["syntax:syntax error, unexpected '}'"]
   cops: [Layout/EmptyLineBetweenDefs, Style/BlockDelimiters, Style/FrozenStringLiteralComment]
@@ -425,14 +425,14 @@
   exact_cops: true
 
 - pr: 16791
-  status: open
+  status: merged
   note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
   signatures: ["loop:Lint/AmbiguousOperatorPrecedence+Style/RedundantParentheses"]
   cops: [Lint/AmbiguousOperatorPrecedence, Style/RedundantParentheses]
   exact_cops: true
 
 - pr: 16791
-  status: open
+  status: merged
   note: "Explicit operator calls made precedence and redundant-parentheses corrections alternate on a method argument (rubocop-fuzz #340, #373)."
   signatures: ["loop:Layout/SpaceInsideParens+Lint/AmbiguousOperatorPrecedence+Style/RedundantParentheses+Style/YodaExpression"]
   cops: [Layout/SpaceInsideParens, Lint/AmbiguousOperatorPrecedence, Style/RedundantParentheses, Style/YodaExpression]
@@ -502,14 +502,14 @@
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "SafeNavigationChain changed + to a nested &.+ command. A trailing comma then made the call invalid (rubocop-fuzz #373, 2aa6886f7b25f507)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundMethodCallOperator, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/SafeNavigationChain, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/TrailingCommaInArguments]
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "Omitting parentheses exposed a nested foo command with a continued argument. A trailing comma then made the call invalid (rubocop-fuzz #373, 22475d3cfcbd6f02)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
@@ -1221,21 +1221,21 @@
   cops: [Style/RedundantParentheses, Style/ReturnNil]
 
 - pr: 16766
-  status: open
+  status: merged
   note: "EndAlignment repeatedly aligned end to the assignment instead of the class or module receiving .freeze, blocking RedundantLineBreak (rubocop-fuzz #261, #319)."
   signatures: ["loop:Layout/EndAlignment+Layout/RedundantLineBreak"]
   cops: [Layout/EndAlignment, Layout/RedundantLineBreak]
   exact_cops: true
 
 - pr: 16766
-  status: open
+  status: merged
   note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #254, #255, #283, #295, #308, #319)."
   signatures: ["loop:Layout/EndAlignment+Style/DataInheritance"]
   cops: [Layout/EndAlignment, Style/DataInheritance]
   exact_cops: true
 
 - pr: 16766
-  status: open
+  status: merged
   note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #260, #319, #336)."
   signatures: ["loop:Layout/EndAlignment+Style/DataInheritance+Style/MethodCallWithArgsParentheses"]
   cops: [Layout/EndAlignment, Style/DataInheritance, Style/MethodCallWithArgsParentheses]
@@ -1256,7 +1256,7 @@
   exact_cops: true
 
 - pr: 16766
-  status: open
+  status: merged
   note: "EndAlignment aligned a class expression with the enclosing call instead of the class keyword, causing a correction loop (rubocop-fuzz #295, #319, #340)."
   signatures: ["loop:Layout/EndAlignment+Lint/UselessAssignment+Style/DataInheritance+Style/MethodCallWithArgsParentheses"]
   cops: [Layout/EndAlignment, Lint/UselessAssignment, Style/DataInheritance, Style/MethodCallWithArgsParentheses]
@@ -1276,14 +1276,14 @@
   cops: [Style/MultilineIfModifier, Style/RaiseArgs]
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments added a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #340)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments added a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #261)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
@@ -2013,35 +2013,35 @@
   cops: [Style/RedundantSelf]
 
 - pr: 16513
-  status: open
+  status: merged
   note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
   signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
   cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass, Style/TrailingCommaInHashLiteral]
   exact_cops: true
 
 - pr: 16513
-  status: open
+  status: merged
   note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
   signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
   cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/EmptyMethod, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass]
   exact_cops: true
 
 - pr: 16513
-  status: open
+  status: merged
   note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
   signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
   cops: [Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/EmptyMethod, Style/HashSyntax, Style/TrailingBodyOnClass, Style/TrailingCommaInHashLiteral]
   exact_cops: true
 
 - pr: 16513
-  status: open
+  status: merged
   note: "Moving method definitions out of a singleton class used as a hash value breaks the hash (rubocop-fuzz #340)."
   signatures: ["syntax:syntax error, unexpected 'def', expecting '}'"]
   cops: [Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/FrozenStringLiteralComment, Style/TrailingBodyOnClass]
   exact_cops: true
 
 - pr: 16513
-  status: open
+  status: merged
   note: "ClassMethodsDefinitions expanded a singleton class used as an argument or array element into multiple statements (#163, nightly #254 and snippets #275)"
   signatures:
     - "syntax:syntax error, unexpected `def', expecting ')'"
@@ -2243,13 +2243,13 @@
   cops: [Style/EmptyElse]
 
 - pr: 16472
-  status: open
+  status: merged
   note: "EmptyLiteral and HashConversion both parenthesize a command call starting with Hash[] (snippets #224, tracked in #229; verified on #16472)"
   signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
   cops: [Style/EmptyLiteral, Style/HashConversion]
 
 - pr: 16472
-  status: open
+  status: merged
   note: "HashConversion discarded the heredoc body between pairs when rebuilding Hash[] arguments (targeted #110 replay on 5c1bba59d; verified on the PR branch)"
   signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
   cops: [Style/HashConversion]
@@ -2385,14 +2385,14 @@
   cops: [Style/RedundantInterpolationUnfreeze, Style/TrailingCommaInArguments]
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments put a comma after a nested command with a line continuation, not a forwarding regression (rubocop-fuzz #319)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "SafeNavigationChain left a multiline operator argument ungrouped; after MethodCallWithArgsParentheses added parentheses, a trailing comma made the outer call invalid (seed 2026111800, 2 hits on one snippet; verified on PR branch)"
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Lint/SafeNavigationChain, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
@@ -4118,14 +4118,14 @@
     - "syntax:syntax error, unexpected local variable or method, expecting '}'"
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments adds a comma after a continued nested command with a trailing comment (rubocop-fuzz #255, #310 and #340)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/CommentIndentation, Layout/FirstArgumentIndentation, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
   exact_cops: true
 
 - pr: 16439
-  status: open
+  status: merged
   note: "TrailingCommaInArguments adds a comma after a continued nested command with a trailing comment (rubocop-fuzz #255, #310 and #340)."
   signatures: ["syntax:syntax error, unexpected ')'"]
   cops: [Layout/CommentIndentation, Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
@@ -4294,13 +4294,13 @@
     - 'loop:Layout/EmptyLinesAfterModuleInclusion+Layout/EmptyLinesAroundExceptionHandlingKeywords'
 
 - pr: 16516
-  status: open
+  status: merged
   note: "MapToHash joined a comma and the rest of the call to a comment when removing .to_h (#164, single-cop replay on 8f36b0dd1; the corrected sample parses on the fix)"
   signatures: ["syntax:syntax error, unexpected end-of-input, expecting ')'"]
   cops: [Style/MapToHash]
 
 - pr: 16516
-  status: open
+  status: merged
   note: "MapToSet joined a comma and the rest of the call to a comment when removing .to_set (#164, single-cop replay on 8f36b0dd1; the corrected sample parses on the fix)"
   signatures: ["syntax:syntax error, unexpected end-of-input, expecting ')'"]
   cops: [Style/MapToSet]
