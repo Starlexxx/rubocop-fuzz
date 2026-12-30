@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16404
+  status: open
+  note: "IndentationStyle with tabs removed the one space aligning a later key with a tab-indented first pair (rubocop-fuzz #360, omml-0.2.18/scripts/export_portable_models.rb)."
+  signatures: ["loop:Layout/ArgumentAlignment+Layout/ArrayAlignment+Layout/AssignmentIndentation+Layout/FirstArgumentIndentation+Layout/FirstArrayElementIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"]
+  cops: [Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/AssignmentIndentation, Layout/FirstArgumentIndentation, Layout/FirstArrayElementIndentation, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
+  exact_cops: true
+
 - pr: 16716
   status: open
   note: "Layout/HeredocArgumentClosingParenthesis stranded a comma after a spaced nested call in an array (rubocop-fuzz #336, b5b52fb6843dce56)."
