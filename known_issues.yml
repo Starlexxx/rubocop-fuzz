@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16724
+  status: open
+  note: "EndlessMethod treated an explicit safe-navigation operator call as infix in a method definition passed as an argument (rubocop-fuzz #295, 1ca5417b55b0f9cf)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/DefEndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/TrailingWhitespace, Style/EndlessMethod]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "EndlessMethod treated an explicit safe-navigation operator call as infix in a method definition passed as an argument (rubocop-fuzz #295, 1ca5417b55b0f9cf)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceAroundMethodCallOperator, Layout/TrailingEmptyLines, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
 - pr: 16404
   status: open
   note: "IndentationStyle with tabs removed the one space aligning a later key with a tab-indented first pair (rubocop-fuzz #360, omml-0.2.18/scripts/export_portable_models.rb)."
