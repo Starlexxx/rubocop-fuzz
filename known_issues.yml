@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16825
+  status: open
+  note: "MultilineMethodCallBraceLayout moved a closing parenthesis removed by OperatorMethodCall in a second argument (rubocop-fuzz #373, 49cc955bf74267b1)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/FirstArgumentIndentation, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/OperatorMethodCall, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16821
   status: open
   note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #255, 4989a5d24b7793f0)."
