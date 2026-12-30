@@ -2987,6 +2987,13 @@
 
 - pr: 16404
   status: open
+  note: "The same loop in nightly #308 has two causes: tab-indented first keys in wrangle need rubocop#16404; separator padding against a flush-left key in fog-aws needs rubocop#16792. A leading keyword splat needs rubocop#16661."
+  signatures: ["loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"]
+  cops: [Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
+  exact_cops: true
+
+- pr: 16404
+  status: open
   note: "Tab indentation loop in hashes (snippets #255, #260, #264, #275, #288, #295 and nightly #283): rubocop#16404 protects later elements; a leading keyword splat needs rubocop#16661"
   signatures:
     - "loop:Layout/ArgumentAlignment+Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
@@ -2994,7 +3001,6 @@
     - "loop:Layout/ArrayAlignment+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
     - "loop:Layout/FirstArrayElementIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
     - "loop:Layout/FirstArrayElementIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
-    - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle"
     - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineEndStringConcatenationIndentation"
     - "loop:Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationStyle+Lint/UselessAssignment"
   cops: [Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationStyle]
