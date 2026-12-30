@@ -4,6 +4,41 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16275
+  status: open
+  note: "Moving the call parenthesis left a ternary suffix on the heredoc terminator (rubocop-fuzz #254, 20bf9fbbf505ef49)."
+  signatures: ["syntax:can't find string \"eot\" anywhere before EOF"]
+  cops: [Layout/EmptyLinesAroundArguments, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideStringInterpolation, Naming/HeredocDelimiterCase, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineArrayBraceLayout left the outer bracket on the heredoc terminator (rubocop-fuzz #255, e3e41f1e3db447e0)."
+  signatures: ["syntax:can't find string \"text\" anywhere before EOF"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Naming/HeredocDelimiterCase, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "Moving the call parenthesis left a ternary suffix on the heredoc terminator (rubocop-fuzz #275, cb094c57391899a8 and 20bf9fbbf505ef49)."
+  signatures: ["syntax:can't find string \"eot\" anywhere before EOF"]
+  cops: [Layout/EmptyLinesAroundArguments, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Naming/HeredocDelimiterCase, Style/MultilineTernaryOperator, Style/TernaryParentheses]
+  exact_cops: true
+
+- pr: 16608
+  status: open
+  note: "YodaCondition dropped the heredoc body when reversing a lookup comparison in a ternary (rubocop-fuzz #275, f95b2c4c98d5f379)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Naming/HeredocDelimiterCase, Style/MultilineTernaryOperator, Style/TernaryParentheses, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren removed the separator before the inline class end (rubocop-fuzz #283, b7a9c8e6a99a1b3e)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MagicCommentFormat]
+  exact_cops: true
+
 - pr: 16724
   status: open
   note: "EndlessMethod treated an explicit safe-navigation operator call as infix in a method definition passed as an argument (rubocop-fuzz #295, 1ca5417b55b0f9cf)."
