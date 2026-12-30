@@ -4,6 +4,48 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed the separator before super.merge in Sequel model_spec.rb (rubocop-fuzz #256, #294, #360)."
+  signatures: ["syntax:syntax error, unexpected 'super', expecting '\\n' or ';'"]
+  cops: [Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLines, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineBlockLayout, Layout/ParameterAlignment, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeComma, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Lint/UselessAssignment, Style/BlockDelimiters, Style/DefWithParentheses, Style/HashSyntax, Style/IfUnlessModifier, Style/MultilineIfModifier, Style/RedundantConstantBase, Style/Semicolon, Style/SingleLineMethods, Style/StringLiterals, Style/SymbolArray, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed the separator before super.merge in Sequel model_spec.rb (rubocop-fuzz #360)."
+  signatures: ["syntax:syntax error, unexpected 'super', expecting '\\n' or ';'"]
+  cops: [Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/DotPosition, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLines, Layout/FirstArrayElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/FirstMethodParameterLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineArrayBraceLayout, Layout/MultilineArrayLineBreaks, Layout/MultilineAssignmentLayout, Layout/MultilineBlockLayout, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodDefinitionBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeComma, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Lint/UselessAssignment, Rails/SaveBang, Style/BlockDelimiters, Style/DefWithParentheses, Style/HashLookupMethod, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MultilineIfModifier, Style/MultilineMethodSignature, Style/Semicolon, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingCommaInArrayLiteral, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed the separator before super.merge in Sequel model_spec.rb (rubocop-fuzz #360)."
+  signatures: ["syntax:syntax error, unexpected 'super', expecting '\\n' or ';'"]
+  cops: [Layout/ArrayAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLines, Layout/EmptyLinesAroundBlockBody, Layout/ExtraSpacing, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineArrayBraceLayout, Layout/MultilineArrayLineBreaks, Layout/MultilineBlockLayout, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallIndentation, Layout/MultilineMethodDefinitionBraceLayout, Layout/ParameterAlignment, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeComma, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Lint/UselessAssignment, Rails/SaveBang, Style/BlockDelimiters, Style/DefWithParentheses, Style/HashAsLastArrayItem, Style/HashLookupMethod, Style/HashSyntax, Style/IfUnlessModifier, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MultilineIfModifier, Style/MultilineMethodSignature, Style/Semicolon, Style/SendWithLiteralMethodName, Style/SingleLineMethods, Style/StringLiterals, Style/SymbolArray, Style/TrailingBodyOnMethodDefinition, Style/TrailingCommaInArrayLiteral, Style/TrailingMethodEndStatement, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed the separator before super.merge in Sequel model_spec.rb (rubocop-fuzz #256, #294, #360)."
+  signatures: ["syntax:syntax error, unexpected 'super', expecting '\\n' or ';'"]
+  cops: [Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLines, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineBlockLayout, Layout/ParameterAlignment, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeComma, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Lint/UselessAssignment, RSpec/DescribedClass, RSpec/EmptyLineAfterHook, RSpec/ExampleWording, RSpec/ExcessiveDocstringSpacing, Style/BlockDelimiters, Style/DefWithParentheses, Style/HashSyntax, Style/IfUnlessModifier, Style/MultilineIfModifier, Style/RedundantConstantBase, Style/Semicolon, Style/SingleLineMethods, Style/StringLiterals, Style/SymbolArray, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed the separator before super.merge in Sequel model_spec.rb (rubocop-fuzz #294, #360)."
+  signatures: ["syntax:syntax error, unexpected 'super', expecting '\\n' or ';'"]
+  cops: [Layout/ArrayAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLines, Layout/ExtraSpacing, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineBlockLayout, Layout/ParameterAlignment, Layout/SpaceAfterComma, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceBeforeComma, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Lint/UselessAssignment, Minitest/GlobalExpectations, Minitest/ImplicitExpectationHash, Style/BlockDelimiters, Style/DefWithParentheses, Style/HashSyntax, Style/IfUnlessModifier, Style/MultilineIfModifier, Style/RedundantConstantBase, Style/RedundantParentheses, Style/Semicolon, Style/SingleLineMethods, Style/StringLiterals, Style/SymbolArray, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16823
+  status: open
+  note: "MultilineHashBraceLayout stranded the following comma after an indented blank line (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineHashBraceLayout, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/DirectiveScope, Style/DisableCopsWithinSourceCodeDirective, Style/HashSyntax, Style/TrailingCommaInArguments, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
 - pr: 16817
   status: open
   note: "MethodCallWithArgsParentheses left an unmatched opening parenthesis after a line continuation (rubocop-fuzz #373)."
