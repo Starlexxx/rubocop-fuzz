@@ -4,6 +4,83 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #255, 4989a5d24b7793f0)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #260, 4989a5d24b7793f0)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed a low-precedence hash value without its grouping (rubocop-fuzz #261, bd796563df48882f)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting '}'"]
+  cops: [Layout/AssignmentIndentation, Layout/BeginEndAlignment, Layout/HashAlignment, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Lint/UselessAssignment, Style/RedundantBegin, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #275, 4989a5d24b7793f0)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceInsideParens, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #310, 4989a5d24b7793f0)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/TrailingEmptyLines, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #310, 25586f5d59a30979)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/TrailingEmptyLines, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/Semicolon, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed a low-precedence hash value without its grouping (rubocop-fuzz #340, bd796563df48882f)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting '}'"]
+  cops: [Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/SpaceInsideHashLiteralBraces, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantBegin, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed a low-precedence hash value without its grouping (rubocop-fuzz #340, 09c749fb804f9058)."
+  signatures: ["syntax:syntax error, unexpected 'and', expecting '}'"]
+  cops: [Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/SpaceInsideHashLiteralBraces, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantBegin]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #373, 2a5feb6efaf09842)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceInsideParens, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #395, 25586f5d59a30979)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/Semicolon, Style/WhileUntilModifier]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around a loop argument when another cop reused its parentheses (rubocop-fuzz #395, 4989a5d24b7793f0)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/WhileUntilModifier]
+  exact_cops: true
+
 - pr: 16817
   status: open
   note: "MethodCallWithArgsParentheses left an unmatched opening parenthesis after a line continuation (rubocop-fuzz #373)."
