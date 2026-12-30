@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16817
+  status: open
+  note: "MethodCallWithArgsParentheses left an unmatched opening parenthesis after a line continuation (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting ')'"]
+  cops: [Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Lint/ParenthesesAsGroupedExpression, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16817
+  status: open
+  note: "MethodCallWithArgsParentheses left an unmatched opening parenthesis after a line continuation (rubocop-fuzz #373)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineContinuationSpacing, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16817
+  status: open
+  note: "MethodCallWithArgsParentheses left an unmatched opening parenthesis after a line continuation (rubocop-fuzz #319)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/RedundantLineBreak, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16781
   status: open
   note: "NonAtomicFileOperation left a trailing argument comma on its own line after a comment (rubocop-fuzz #407, 1075966aefe2211f)."
