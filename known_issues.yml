@@ -4,6 +4,118 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left a trailing argument comma on its own line after a comment (rubocop-fuzz #407, 1075966aefe2211f)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Lint/NonAtomicFileOperation, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16586
+  status: open
+  note: "HashSyntax omitted a keyword value in a bare call at the end of an endless method before another statement (rubocop-fuzz #407, 9a0fc66d8be36fc3)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left a trailing argument comma on its own line after a comment (rubocop-fuzz #407, 1075966aefe2211f)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16786
+  status: open
+  note: "StructInheritance kept an extra end after converting a Struct superclass with a block (rubocop-fuzz #407, 327e053e3808dbb3)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/BlockDelimiters, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "BlockDelimiters moved a comment and stranded the trailing argument comma after the closing array bracket (rubocop-fuzz #407, 5137f0dfa7bd9006)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16767
+  status: open
+  note: "BlockDelimiters moved a comment and stranded the trailing argument comma after the closing array bracket (rubocop-fuzz #407, 5137f0dfa7bd9006)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16650
+  status: open
+  note: "RedundantRegexpCharacterClass edited a heredoc body instead of the character class that followed it, causing a correction loop (rubocop-fuzz #407, 9460ea7e0cb5894a, 95fc8c918d4c88a2)."
+  signatures: ["loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"]
+  cops: [Layout/HeredocIndentation, Layout/SpaceInsideStringInterpolation, Layout/TrailingWhitespace, Style/RedundantRegexpCharacterClass, Style/StringLiteralsInInterpolation]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment into a continued call before a class definition (rubocop-fuzz #407, a85f00552d3257c6)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineArrayBraceLayout left the outer array bracket on the heredoc terminator (rubocop-fuzz #407, e3e41f1e3db447e0)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideArrayLiteralBrackets, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left a trailing argument comma on the heredoc terminator (rubocop-fuzz #407, 4abfeb0a362611d2)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Lint/NonAtomicFileOperation, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16650
+  status: open
+  note: "RedundantRegexpCharacterClass edited a heredoc body instead of the character class that followed it, causing a correction loop (rubocop-fuzz #407, 9e8b73965b4df9ab)."
+  signatures: ["loop:Layout/HeredocIndentation+Layout/SpaceInsideStringInterpolation+Layout/TrailingWhitespace+Lint/UselessAssignment+Style/RedundantRegexpCharacterClass+Style/StringLiteralsInInterpolation"]
+  cops: [Layout/HeredocIndentation, Layout/SpaceInsideStringInterpolation, Layout/TrailingWhitespace, Lint/UselessAssignment, Style/RedundantRegexpCharacterClass, Style/StringLiteralsInInterpolation]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition exposed an unparenthesized command call in a hash value (rubocop-fuzz #407, 6c02ff348cdfe965, d189ba2cbeccf366)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/RedundantCondition, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren dropped the separator before the inline class end (rubocop-fuzz #407, b7a9c8e6a99a1b3e)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"]
+  cops: [Layout/AssignmentIndentation, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Lint/UselessAssignment, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MutableConstant]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition exposed an unparenthesized command call in an array (rubocop-fuzz #407, 297c1ba09ad574d0)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationWidth, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16817
+  status: open
+  note: "MethodCallWithArgsParentheses introduced an unmatched parenthesis before a continued argument (rubocop-fuzz #407, 3e3e4e236f2f1550)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting ')'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/IndentationWidth, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Lint/ParenthesesAsGroupedExpression, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineArrayBraceLayout left an if modifier on the heredoc terminator (rubocop-fuzz #407, a66f46ff8856346e)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/IndentationStyle, Layout/MultilineArrayBraceLayout, Style/FrozenStringLiteralComment, Style/MultilineIfModifier]
+  exact_cops: true
+
 - pr: 16750
   status: open
   note: "Moving a class comment broke a line continuation when omitting call parentheses (rubocop-fuzz #406, 619d4f3e21aeee17, a85f00552d3257c6)."
