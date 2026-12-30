@@ -4,6 +4,55 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16608
+  status: open
+  note: "YodaCondition moved the comparison across the heredoc body in a multiline ternary (rubocop-fuzz #406, f95b2c4c98d5f379)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/SpaceInsideParens, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator, Style/TernaryParentheses, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16805
+  status: open
+  note: "Omitting empty call parentheses left a line continuation before a trailing comment (rubocop-fuzz #406, aa7fe47534f56576)."
+  signatures: ["syntax:syntax error, unexpected escaped horizontal tab"]
+  cops: [Layout/IndentationWidth, Layout/SpaceInsideParens, Style/MethodCallWithArgsParentheses, Style/MethodCallWithoutArgsParentheses]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition exposed an unparenthesized call in a hash value (rubocop-fuzz #406, d433d7795b5c699e)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceInsideParens, Style/HashSyntax, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16439
+  status: merged
+  note: "TrailingCommaInArguments added a comma after a nested command call (rubocop-fuzz #406, 1bc3a0555ab071ed)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16506
+  status: merged
+  note: "EmptyLineBetweenDefs split adjacent endless methods before a heredoc body (rubocop-fuzz #406, 44b5d09aff2952ad)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceInsideParens, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: merged
+  note: "EmptyLineBetweenDefs split adjacent endless methods before a heredoc body (rubocop-fuzz #406, 44b5d09aff2952ad)."
+  signatures: ["syntax:syntax error, unexpected 'end'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/SpaceAroundBlockParameters, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16506
+  status: merged
+  note: "EmptyLineBetweenDefs split adjacent endless methods before a heredoc body (rubocop-fuzz #406, 44b5d09aff2952ad)."
+  signatures: ["syntax:syntax error, unexpected '}'"]
+  cops: [Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundBlockBody, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/ItBlockParameter]
+  exact_cops: true
+
 - pr: 16275
   status: open
   note: "Moving the inner array bracket with a trailing comma exposed the outer bracket on the heredoc terminator (rubocop-fuzz #395, 3c77aa05bfa55036)."
