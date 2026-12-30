@@ -4,6 +4,55 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16750
+  status: open
+  note: "Moving a class comment broke a line continuation when omitting call parentheses (rubocop-fuzz #406, 619d4f3e21aeee17, a85f00552d3257c6)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "A class comment interrupted a continued call before a conditional modifier (rubocop-fuzz #406, 70643a860b2a5363)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/MethodCallWithArgsParentheses, Style/MultilineIfModifier, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance copied command-form constructor arguments into a hash value (rubocop-fuzz #406, 56937f9a86b1d005)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting '}'"]
+  cops: [Layout/EmptyLinesAroundBlockBody, Layout/ExtraSpacing, Layout/IndentationStyle, Layout/SpaceBeforeFirstArg, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/SingleLineDoEndBlock, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "Moving a closing parenthesis while MapIntoArray removed the push call left a stray delimiter (rubocop-fuzz #406, db8bc1e69e245403)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/IndentationStyle, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideArrayLiteralBrackets, Style/MapIntoArray, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "A trailing argument comma was left on a heredoc terminator when NonAtomicFileOperation removed the conditional (rubocop-fuzz #406, 4abfeb0a362611d2)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "A trailing hash comma was left on a heredoc terminator when NonAtomicFileOperation removed the conditional (rubocop-fuzz #406, 44014d454a5a975b)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16766
+  status: merged
+  note: "EndAlignment targeted an outer call instead of the class keyword inside an argument (rubocop-fuzz #264 and #406, 5ea4ae836cb81f37)."
+  signatures: ["loop:Layout/EndAlignment+Lint/UselessAssignment+Style/DataInheritance+Style/EmptyClassDefinition+Style/MethodCallWithArgsParentheses"]
+  cops: [Layout/EndAlignment, Lint/UselessAssignment, Style/DataInheritance, Style/EmptyClassDefinition, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16608
   status: open
   note: "YodaCondition moved the comparison across the heredoc body in a multiline ternary (rubocop-fuzz #406, f95b2c4c98d5f379)."
