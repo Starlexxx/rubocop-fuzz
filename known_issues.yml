@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16724
+  status: open
+  note: "EndlessMethod left an explicit safe-navigation operator command in a ternary arm (rubocop-fuzz #275, 8c6bbc979f67d3c6)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ':'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "EndlessMethod left an explicit safe-navigation operator command in a ternary arm (rubocop-fuzz #275, 8c6bbc979f67d3c6)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ':'"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MultilineTernaryOperator]
+  exact_cops: true
+
+- pr: 16753
+  status: open
+  note: "StructInheritance left a bare Struct.new command with a block inside an array (rubocop-fuzz #283, 3f090d9ce3e184b4)."
+  signatures: ["syntax:syntax error, unexpected symbol literal, expecting ']'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/MultilineArrayBraceLayout, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16716
+  status: open
+  note: "HeredocArgumentClosingParenthesis and SpaceInsideParens alternated the spacing of nested closing parentheses after a comma (rubocop-fuzz #295, ab920d5f784cb34b)."
+  signatures: ["loop:Layout/HeredocArgumentClosingParenthesis+Layout/SpaceInsideParens+Style/TrailingCommaInArguments"]
+  cops: [Layout/HeredocArgumentClosingParenthesis, Layout/SpaceInsideParens, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16824
   status: open
   note: "RedundantBegin exposed an ungrouped and expression in an array after UselessAssignment removed the assignment (rubocop-fuzz #254, 3933d9ed055ac3ec)."
