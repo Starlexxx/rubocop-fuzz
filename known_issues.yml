@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed an ungrouped and expression in an array after removal of an unused assignment (rubocop-fuzz #260, 3933d9ed055ac3ec)."
+  signatures: ["syntax:syntax error, unexpected 'and', expecting ']'"]
+  cops: [Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/MultilineAssignmentLayout, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantBegin, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed an ungrouped and expression in an array after removal of an unused assignment (rubocop-fuzz #260, 3933d9ed055ac3ec)."
+  signatures: ["syntax:syntax error, unexpected 'and', expecting ']'"]
+  cops: [Layout/AssignmentIndentation, Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/ExtraSpacing, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/SpaceInsideArrayLiteralBrackets, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantBegin]
+  exact_cops: true
+
 - pr: rubocop-performance#549
   status: open
   note: "DotPosition moves the dot MapCompact removes after SingleLineBlockChain, leaving two dots before sort in Thor required_options (rubocop-fuzz #294:113)."
