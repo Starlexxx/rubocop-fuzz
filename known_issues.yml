@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#549
+  status: open
+  note: "DotPosition moves the dot MapCompact removes after SingleLineBlockChain, leaving two dots before sort in Thor required_options (rubocop-fuzz #294:113)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/ArgumentAlignment, Layout/BeginEndAlignment, Layout/BlockEndNewline, Layout/DotPosition, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundClassBody, Layout/FirstMethodArgumentLineBreak, Layout/FirstMethodParameterLineBreak, Layout/IndentationWidth, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallIndentation, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Performance/MapCompact, Performance/StartWith, Performance/StringInclude, Style/ArrayIntersect, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MultilineTernaryOperator, Style/RedundantInterpolationUnfreeze, Style/RedundantSelf, Style/RegexpLiteral, Style/StringLiterals, Style/SuperArguments]
+  exact_cops: true
+
 - pr: 16724
   status: open
   note: "EndlessMethod left an explicit safe-navigation operator command in a ternary arm (rubocop-fuzz #275, 8c6bbc979f67d3c6)."
