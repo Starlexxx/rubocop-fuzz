@@ -4,6 +4,104 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, csv.rb)."
+  signatures: ["syntax:syntax error, unexpected label"]
+  cops: [Layout/ClassStructure, Layout/DotPosition, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundAttributeAccessor, Layout/EmptyLinesAroundClassBody, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/FirstMethodParameterLineBreak, Layout/HashAlignment, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallIndentation, Layout/MultilineMethodDefinitionBraceLayout, Layout/ParameterAlignment, Layout/RedundantLineBreak, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/AssignmentInCondition, Lint/NumberConversion, Naming/BlockForwarding, Style/AccessModifierDeclarations, Style/Alias, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayCoercion, Style/BlockDelimiters, Style/CollectionMethods, Style/ConditionalAssignment, Style/DateTime, Style/EmptyElse, Style/EmptyLiteral, Style/For, Style/HashSyntax, Style/IfInsideElse, Style/IfUnlessModifier, Style/ItBlockParameter, Style/Lambda, Style/MethodCallWithArgsParentheses, Style/MultilineMethodSignature, Style/MutableConstant, Style/Not, Style/ParallelAssignment, Style/PerlBackrefs, Style/RaiseArgs, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/RedundantSelf, Style/RegexpLiteral, Style/RequireOrder, Style/RescueModifier, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/TrailingCommaInHashLiteral, Style/WordArray]
+  exact_cops: true
+
+- pr: 16404
+  status: open
+  note: "HashAlignment added a single alignment space that IndentationStyle removed in tabs mode (rubocop-fuzz #422, endpoint_provider.rb)."
+  signatures: ["loop:Layout/ArgumentAlignment+Layout/ArrayAlignment+Layout/ClosingParenthesisIndentation+Layout/FirstArgumentIndentation+Layout/FirstArrayElementIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationConsistency+Layout/IndentationStyle+Layout/LineLength+Lint/AssignmentInCondition"]
+  cops: [Layout/ArgumentAlignment, Layout/ArrayAlignment, Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstArrayElementIndentation, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationStyle, Layout/LineLength, Lint/AssignmentInCondition]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/AccessModifierIndentation, Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/AccessModifierIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/ExtraSpacing, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingEmptyLines, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
+- pr: 16569
+  status: open
+  note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, external_runtime.rb)."
+  signatures: ["syntax:syntax error, unexpected label, expecting '='"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/CommentIndentation, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundAccessModifier, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/SpaceAfterComma, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Security/IoMethods, Style/BarePercentLiterals, Style/BlockDelimiters, Style/ConditionalAssignment, Style/DoubleNegation, Style/FrozenStringLiteralComment, Style/GuardClause, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/NumericLiteralPrefix, Style/RedundantArgument, Style/RedundantDoubleSplatHashBraces, Style/RedundantParentheses, Style/RegexpLiteral, Style/SpecialGlobalVars, Style/StringConcatenation, Style/StringLiterals, Style/SymbolArray, Style/SymbolProc, Style/WordArray]
+  exact_cops: true
+
 - pr: 16439
   status: merged
   note: "TrailingCommaInArguments put a comma after a nested command with a continued argument (rubocop-fuzz #260, 22475d3cfcbd6f02)."
