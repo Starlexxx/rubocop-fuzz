@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16782
+  status: open
+  note: "EndlessMethod left a bare command in a definition assigned through a setter inside an array (rubocop-fuzz #264, 2d9ea46e3335fdbb)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
 - pr: 16569
   status: open
   note: "RedundantDoubleSplatHashBraces removed the argument braces of a nested merge under a grouped double splat (rubocop-fuzz #422, csv.rb)."
