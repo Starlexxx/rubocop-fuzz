@@ -4,6 +4,167 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:12, #294:294, #360:119)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:13, #294:295, #360:120)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:14)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:15)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:21)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:22)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/LineLength, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:63, #294:320, #360:148)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/IndentationStyle, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:64, #294:321, #360:149)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/IndentationStyle, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:76, #294:333)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/LineLength, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:82)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/ExtraSpacing, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:83)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/ExtraSpacing, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:98, #294:356, #360:208)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #256:99, #294:357, #360:209)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #294:374)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ExplicitBlockArgument, Style/MethodCallWithArgsParentheses, Style/RedundantReturn, Style/RedundantSelf, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #294:375)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/RedundantSelf, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #360:201)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/MissingElse, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #360:202)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/MissingElse, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #360:214)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #360:215)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/SpaceAroundEqualsInParameterDefault, Layout/TrailingEmptyLines, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #360:217)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #360:218)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/Loop, Performance/BindCall, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/IfUnlessModifier, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #360:222)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Lint/Loop, Performance/BindCall, Performance/Casecmp, Style/ClassAndModuleChildren, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantReturn, Style/RedundantSelf]
+  exact_cops: true
+
+- pr: rubocop-performance#553
+  status: open
+  note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws snapshots.rb (rubocop-fuzz #360:223)."
+  signatures: ["syntax:syntax error, unexpected '(', expecting 'end' or dummy end"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideReferenceBrackets, Lint/Loop, Performance/BindCall, Style/ClassAndModuleChildren, Style/ExplicitBlockArgument, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/RedundantSelf]
+  exact_cops: true
+
 - pr: 16750
   status: open
   note: "CommentedKeyword moved a comment onto a continued argument line (rubocop-fuzz #422, 16cb59676cc0c324)."
@@ -4017,12 +4178,6 @@
   signature_regex: "^syntax:syntax error, unexpected backslash"
   cops:
     - Style/MethodDefParentheses
-
-- pr: rubocop-performance#553
-  status: open
-  note: "BindCall + Style/ExplicitBlockArgument same pass: bind_call(page)(&block) (fog-aws rds snapshots.rb, log_files.rb, plugin #61)"
-  signature_regex: "^syntax:syntax error, unexpected .\\(., expecting .end."
-  cops: [Performance/BindCall]
 
 - pr: rubocop-performance#549
   status: open
