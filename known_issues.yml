@@ -4,6 +4,90 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment onto a continued argument line (rubocop-fuzz #422, 16cb59676cc0c324)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment onto a continued argument line (rubocop-fuzz #422, a85f00552d3257c6)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodArgumentLineBreaks, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineMethodCallBraceLayout moved a call suffix onto the heredoc terminator (rubocop-fuzz #422, 462e99967fa8c5ae)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/MultilineIfModifier]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineMethodCallBraceLayout moved a call suffix onto the heredoc terminator (rubocop-fuzz #422, 3c77aa05bfa55036)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "EndlessMethod treated an explicit operator call as infix (rubocop-fuzz #422, 1ca5417b55b0f9cf)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/TrailingEmptyLines, Style/EndlessMethod, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16824
+  status: open
+  note: "RedundantBegin ungrouped a low-precedence hash value (rubocop-fuzz #422, 09c749fb804f9058)."
+  signatures: ["syntax:syntax error, unexpected 'and', expecting '}'"]
+  cops: [Layout/BeginEndAlignment, Layout/FirstHashElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/UselessAssignment, Style/RedundantBegin, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16724
+  status: open
+  note: "EndlessMethod treated an explicit operator call as infix (rubocop-fuzz #422, 1ca5417b55b0f9cf)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/SpaceAroundMethodCallOperator, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/EndlessMethod, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16750
+  status: open
+  note: "CommentedKeyword moved a comment onto a continued argument line (rubocop-fuzz #422, bde7595d814951b2)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting 'end' or dummy end"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/IndentationWidth, Layout/MultilineMethodArgumentLineBreaks, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/StructInheritance]
+  exact_cops: true
+
+- pr: 16275
+  status: open
+  note: "MultilineMethodCallBraceLayout moved a call suffix onto the heredoc terminator (rubocop-fuzz #422, e3e41f1e3db447e0)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/MultilineArrayBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment]
+  exact_cops: true
+
+- pr: 16768
+  status: open
+  note: "MapIntoArray left a closing parenthesis from a multiline push in the block body (rubocop-fuzz #422, db8bc1e69e245403)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting 'end' or dummy end"]
+  cops: [Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MapIntoArray, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation removed a file check while a trailing argument comma was inserted (rubocop-fuzz #422, 1075966aefe2211f)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation removed a file check while a trailing argument comma was inserted (rubocop-fuzz #422, 1075966aefe2211f)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting ')'"]
+  cops: [Layout/EndAlignment, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineMethodCallBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16825
   status: open
   note: "MultilineMethodCallBraceLayout moved a parenthesis removed by OperatorMethodCall in a second argument (rubocop-fuzz #288, 49cc955bf74267b1)."
