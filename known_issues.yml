@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16439
+  status: merged
+  note: "TrailingCommaInArguments put a comma after a nested command with a continued argument (rubocop-fuzz #260, 22475d3cfcbd6f02)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/LineContinuationSpacing, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16439
+  status: merged
+  note: "TrailingCommaInArguments put a comma after a nested command with a continued argument (rubocop-fuzz #260, 22475d3cfcbd6f02)."
+  signatures: ["syntax:syntax error, unexpected ')'"]
+  cops: [Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/NestedParenthesizedCalls, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod left a bare command in a definition assigned through a setter inside an array (rubocop-fuzz #260, 2d9ea46e3335fdbb)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16821
+  status: open
+  note: "WhileUntilModifier lost the grouping around an until modifier as the call parentheses changed (rubocop-fuzz #260, 2a5feb6efaf09842)."
+  signatures: ["syntax:syntax error, unexpected 'until' modifier, expecting ')'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Lint/ParenthesesAsGroupedExpression, Lint/UselessAssignment, Style/BlockDelimiters, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/WhileUntilModifier]
+  exact_cops: true
+
 - pr: rubocop-performance#553
   status: open
   note: "BindCall and ExplicitBlockArgument left bind_call(page)(&block) in fog-aws log_files.rb (rubocop-fuzz #256:12, #294:294, #360:119)."
