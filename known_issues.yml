@@ -4,6 +4,146 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:103); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/ItBlockParameter, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:105); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/CaseIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/ClassCheck, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/LambdaCall, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NilComparison, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:107); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/ExtraSpacing, Layout/IndentationWidth, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideParens, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassAndModuleChildren, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/Next, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/StringLiteralsInInterpolation]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:109); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideStringInterpolation, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AccessModifierDeclarations, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/EndlessMethod, Style/GlobalStdStream, Style/GuardClause, Style/HashLookupMethod, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray, Style/YodaCondition]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:114); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideHashLiteralBraces, Layout/TrailingEmptyLines, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/EndlessMethod, Style/For, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray, Style/WordArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #256:131); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/HashAlignment, Layout/IndentationStyle, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #256:133); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #256:134); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #256:135); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideStringInterpolation, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/GuardClause, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #256:137); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/TrailingEmptyLines, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #294:227); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/CaseIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/IndentationStyle, Layout/IndentationWidth, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideHashLiteralBraces, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/EndlessMethod, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/YodaCondition]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #294:251); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/TrailingEmptyLines, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/GlobalStdStream, Style/GuardClause, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #294:253); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundOperators, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideStringInterpolation, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AccessModifierDeclarations, Style/AndOr, Style/ArrayFirstLast, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/NilComparison, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/StringLiterals, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #294:255); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideParens, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/BlockDelimiters, Style/EndlessMethod, Style/For, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashLookupMethod, Style/HashSyntax, Style/IfUnlessModifier, Style/ItBlockParameter, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/Next, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/StringLiteralsInInterpolation, Style/SymbolArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #294:257); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/AccessModifierIndentation, Layout/EmptyLineAfterGuardClause, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceAroundOperators, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/AssignmentInCondition, Lint/UnusedMethodArgument, Performance/BlockGivenWithExplicitBlock, Performance/Count, Performance/StringIdentifierArgument, Style/AndOr, Style/ArgumentsForwarding, Style/ArrayFirstLast, Style/ClassCheck, Style/FrozenStringLiteralComment, Style/GlobalStdStream, Style/GuardClause, Style/HashSyntax, Style/IfUnlessModifier, Style/LambdaCall, Style/MapJoin, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericPredicate, Style/ParenthesesAroundCondition, Style/RedundantBegin, Style/RedundantParentheses, Style/RescueStandardError, Style/SafeNavigation, Style/SignalException, Style/StringLiterals, Style/SymbolArray, Style/WordArray]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #294:147); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/HashAlignment, Layout/IndentationStyle, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #294:151); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideReferenceBrackets, Layout/TrailingEmptyLines, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/GuardClause, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #294:152); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceAroundBlockParameters, Layout/SpaceAroundEqualsInParameterDefault, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideStringInterpolation, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ClassAndModuleChildren, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RedundantSelf, Style/SelfAssignment, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #294:153); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashLookupMethod, Style/HashSyntax, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: rubocop-performance#563
+  status: open
+  note: "Count and SingleLineBlockChain detached the comparison with the limit in create_hosted_zone.rb (rubocop-fuzz #294:154); no endless method or heredoc."
+  signatures: ["syntax:syntax error, unexpected '<'"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/LeadingCommentSpace, Layout/LineLength, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Lint/RedundantStringCoercion, Performance/Count, Style/AndOr, Style/BarePercentLiterals, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/GuardClause, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/NumericLiterals, Style/PercentLiteralDelimiters, Style/RaiseArgs, Style/RedundantSelf, Style/SelfAssignment, Style/SignalException, Style/StringConcatenation, Style/StringLiterals]
+  exact_cops: true
+
 - pr: 16825
   status: open
   note: "OperatorMethodCall removed a multiline operator call parenthesis while MultilineMethodCallBraceLayout moved it (rubocop-fuzz #264, 49cc955bf74267b1)."
