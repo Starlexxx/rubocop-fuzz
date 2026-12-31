@@ -4,6 +4,55 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16833
+  status: open
+  note: "IndentationWidth indented public after private as an internal member, conflicting with AccessModifierIndentation (rubocop-fuzz #373, #406, f8395abb5c77bcb5)."
+  signatures: ["loop:Layout/AccessModifierIndentation+Layout/IndentationWidth+Lint/UselessAccessModifier"]
+  cops: [Layout/AccessModifierIndentation, Layout/IndentationWidth, Lint/UselessAccessModifier]
+  exact_cops: true
+
+- pr: 16837
+  status: open
+  note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #261, 3ef130eec58eeb19)."
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Layout/CaseIndentation, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/IdenticalConditionalBranches]
+  exact_cops: true
+
+- pr: 16837
+  status: open
+  note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #373, 3ef130eec58eeb19)."
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Lint/UselessAssignment, Style/ConditionalAssignment, Style/IdenticalConditionalBranches]
+  exact_cops: true
+
+- pr: 16837
+  status: open
+  note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #395, 3ef130eec58eeb19)."
+  signatures: ["syntax:syntax error, unexpected 'else'"]
+  cops: [Layout/CaseIndentation, Layout/EndAlignment, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/ConditionalAssignment, Style/IdenticalConditionalBranches]
+  exact_cops: true
+
+- pr: 16835
+  status: open
+  note: "HeredocMethodCallPosition moved the chained call as TrailingCommaInArguments inserted a comma on the terminator (rubocop-fuzz #295, 4c1298e88cd49b13)."
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
+  cops: [Layout/BlockEndNewline, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineBlockLayout, Layout/TrailingWhitespace, Lint/HeredocMethodCallPosition, Style/Lambda, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16835
+  status: open
+  note: "HeredocMethodCallPosition moved the chained call as TrailingCommaInArguments inserted a comma on the terminator (rubocop-fuzz #395, 4c1298e88cd49b13)."
+  signatures: ["syntax:can't find string \"EOS\" anywhere before EOF"]
+  cops: [Layout/BlockEndNewline, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundBlockBody, Layout/FirstMethodArgumentLineBreak, Layout/IndentationStyle, Layout/MultilineBlockLayout, Layout/TrailingWhitespace, Lint/HeredocMethodCallPosition, Style/FrozenStringLiteralComment, Style/Lambda, Style/MethodCallWithArgsParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
+- pr: 16836
+  status: open
+  note: "ClassAndModuleChildren moved a child comment ahead of a module argument, detaching it from the call (rubocop-fuzz #319, 18272076d126dddf)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/EmptyLines, Layout/EmptyLinesAroundArguments, Layout/EmptyLinesAroundModuleBody, Layout/FirstArgumentIndentation, Layout/MultilineMethodArgumentLineBreaks, Layout/SpaceBeforeComment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/DuplicateMagicComment, Lint/MisplacedMagicComment, Style/ClassAndModuleChildren, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16782
   status: open
   note: "EndlessMethod left a bare command in a definition assigned through a setter inside an array (rubocop-fuzz #264, 2d9ea46e3335fdbb)."
