@@ -4,6 +4,69 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:532)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:542)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:544)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:547)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:548)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:550)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/ElseAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/ExtraSpacing, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:555)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:595)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundAccessModifier, Layout/EmptyLinesAroundClassBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/LeadingEmptyLines, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/RescueEnsureAlignment, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/CommentedKeyword, Style/DefWithParentheses, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/ReturnNil, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingMethodEndStatement, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16822
+  status: open
+  note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:597)."
+  signatures: ["syntax:formal argument cannot be an instance variable"]
+  cops: [Layout/AccessModifierIndentation, Layout/BeginEndAlignment, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/CommentIndentation, Layout/DefEndAlignment, Layout/EmptyLineAfterGuardClause, Layout/EmptyLineAfterMagicComment, Layout/EmptyLineBetweenDefs, Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/IndentationConsistency, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/TrailingWhitespace, Style/BlockDelimiters, Style/ClassAndModuleChildren, Style/CommentedKeyword, Style/ConditionalAssignment, Style/DefWithParentheses, Style/HashLookupMethod, Style/IfUnlessModifier, Style/RedundantBegin, Style/RescueStandardError, Style/ReturnNil, Style/SingleLineDoEndBlock, Style/SingleLineMethods, Style/StringLiterals, Style/TrailingBodyOnMethodDefinition, Style/TrailingCommaInHashLiteral, Style/TrailingMethodEndStatement, Style/YodaCondition]
+  exact_cops: true
+
 - pr: 16824
   status: open
   note: "RedundantBegin exposed an ungrouped and expression in an array after removal of an unused assignment (rubocop-fuzz #260, 3933d9ed055ac3ec)."
