@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16825
+  status: open
+  note: "OperatorMethodCall removed a multiline operator call parenthesis while MultilineMethodCallBraceLayout moved it (rubocop-fuzz #264, 49cc955bf74267b1)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/RedundantLineBreak, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/OperatorMethodCall]
+  exact_cops: true
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren dropped the separator before the inline class end (rubocop-fuzz #264, b7a9c8e6a99a1b3e)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"]
+  cops: [Layout/AssignmentIndentation, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Lint/UselessAssignment, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MutableConstant]
+  exact_cops: true
+
+- pr: 16670
+  status: open
+  note: "ClassAndModuleChildren dropped the separator before the inline class end (rubocop-fuzz #264, b7a9c8e6a99a1b3e)."
+  signatures: ["syntax:syntax error, unexpected 'end', expecting '\\n' or ';'"]
+  cops: [Layout/AssignmentIndentation, Layout/EmptyLineAfterMagicComment, Layout/EmptyLinesAroundModuleBody, Layout/EndAlignment, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SpaceInsideParens, Lint/UselessAssignment, Style/ClassAndModuleChildren, Style/EmptyClassDefinition, Style/FrozenStringLiteralComment, Style/MagicCommentFormat]
+  exact_cops: true
+
 - pr: rubocop-performance#549
   status: open
   note: "MapCompact and SingleLineBlockChain detached & opts in Sequel query.rb (rubocop-fuzz #294:252); no endless method or heredoc."
