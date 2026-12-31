@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16824
+  status: open
+  note: "RedundantBegin exposed an ungrouped and expression in an array after UselessAssignment removed the assignment (rubocop-fuzz #254, 3933d9ed055ac3ec)."
+  signatures: ["syntax:syntax error, unexpected 'and', expecting ']'"]
+  cops: [Layout/BeginEndAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArrayElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingWhitespace, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/RedundantBegin]
+  exact_cops: true
+
 - pr: rubocop-performance#563
   status: open
   note: "Count and SingleLineBlockChain detached the comparison with the limit in manager.rb (rubocop-fuzz #256:103); no endless method or heredoc."
