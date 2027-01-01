@@ -740,21 +740,21 @@
   exact_cops: true
 
 - pr: 16837
-  status: open
+  status: merged
   note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #261, 3ef130eec58eeb19)."
   signatures: ["syntax:syntax error, unexpected 'else'"]
   cops: [Layout/CaseIndentation, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/IdenticalConditionalBranches]
   exact_cops: true
 
 - pr: 16837
-  status: open
+  status: merged
   note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #373, 3ef130eec58eeb19)."
   signatures: ["syntax:syntax error, unexpected 'else'"]
   cops: [Lint/UselessAssignment, Style/ConditionalAssignment, Style/IdenticalConditionalBranches]
   exact_cops: true
 
 - pr: 16837
-  status: open
+  status: merged
   note: "ConditionalAssignment and IdenticalConditionalBranches moved the same branches, leaving incomplete assignments. See also rubocop/rubocop#16834 for the local binding in the case predicate (rubocop-fuzz #395, 3ef130eec58eeb19)."
   signatures: ["syntax:syntax error, unexpected 'else'"]
   cops: [Layout/CaseIndentation, Layout/EndAlignment, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/ConditionalAssignment, Style/IdenticalConditionalBranches]
