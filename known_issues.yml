@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16840
+  status: open
+  note: "Lint/SymbolConversion changed symbol keys to strings or produced invalid syntax when quoting hash rocket keys (rubocop-fuzz #360:277)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Lint/SymbolConversion, Rails/NegateInclude, Style/ClassAndModuleChildren, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/InvertibleUnlessCondition, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MutableConstant, Style/ParenthesesAroundCondition, Style/SignalException, Style/TrailingCommaInHashLiteral, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16840
+  status: open
+  note: "Lint/SymbolConversion changed symbol keys to strings or produced invalid syntax when quoting hash rocket keys (rubocop-fuzz #360:448,509)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyComment, Layout/EmptyLinesAroundClassBody, Layout/FirstHashElementIndentation, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Lint/SymbolConversion, Style/ClassAndModuleChildren, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MutableConstant, Style/ParenthesesAroundCondition, Style/SignalException, Style/TrailingCommaInHashLiteral, Style/YodaCondition]
+  exact_cops: true
+
 - pr: 16792
   status: open
   note: "HashAlignment adds a leading space before flush-left keys and IndentationStyle removes it in tabs mode (rubocop-fuzz #254:578,579,580,582,583,584,585,587,588,592,594; #294:283)."
