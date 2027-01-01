@@ -4,6 +4,174 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:503)."
+  signatures: ["loop:Layout/ClassStructure+Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/UnusedMethodArgument+Style/ClassAndModuleChildren+Style/MultilineMethodSignature"]
+  cops: [Layout/ClassStructure, Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Style/ClassAndModuleChildren, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:504)."
+  signatures: ["loop:Layout/ClassStructure+Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClassStructure, Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:111)."
+  signatures: ["loop:Layout/ClassStructure+Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClassStructure, Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:458)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ElseAlignment+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ElseAlignment, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #360:264)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineArrayBraceLayout+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineArrayBraceLayout, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #360:224)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/AssignmentInCondition+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/AssignmentInCondition, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:109)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/NumberConversion+Naming/InclusiveLanguage+Style/ClassMethodsDefinitions+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NumberConversion, Naming/InclusiveLanguage, Style/ClassMethodsDefinitions, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #395:452)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/NumberConversion+Naming/InclusiveLanguage+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NumberConversion, Naming/InclusiveLanguage, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:151)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/NumberConversion+Style/ItBlockParameter+Style/MethodDefParentheses+Style/MultilineMethodSignature+Style/TrivialAccessors"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NumberConversion, Style/ItBlockParameter, Style/MethodDefParentheses, Style/MultilineMethodSignature, Style/TrivialAccessors]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #422:301)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/NumberConversion+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/NumberConversion, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:633)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Lint/UnusedMethodArgument+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Lint/UnusedMethodArgument, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:2)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Naming/InclusiveLanguage+Style/ClassMethodsDefinitions+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Naming/InclusiveLanguage, Style/ClassMethodsDefinitions, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #360:8)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/FormatString+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/FormatString, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #360:107)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/FormatString+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/FormatString, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #360:10)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/IdenticalConditionalBranches+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/IdenticalConditionalBranches, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:150, #360:7)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassAndModuleChildren+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassAndModuleChildren, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:324)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassMethodsDefinitions+Style/FormatString+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/FormatString, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:6)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassMethodsDefinitions+Style/MethodDefParentheses+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/MethodDefParentheses, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:462, #422:299)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/ClassMethodsDefinitions+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/ClassMethodsDefinitions, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:331, #360:70)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/HashConversion+Style/MethodDefParentheses+Style/ModuleFunction+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/HashConversion, Style/MethodDefParentheses, Style/ModuleFunction, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #422:5)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/HashConversion+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/HashConversion, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #261:327)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/MethodDefParentheses+Style/ModuleFunction+Style/MultilineMethodSignature"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/MethodDefParentheses, Style/ModuleFunction, Style/MultilineMethodSignature]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #256:164)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/MultilineMethodParameterLineBreaks+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/MethodDefParentheses+Style/MultilineMethodSignature+Style/StringLiterals"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/MultilineMethodParameterLineBreaks, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/MethodDefParentheses, Style/MultilineMethodSignature, Style/StringLiterals]
+  exact_cops: true
+
+- pr: 16844
+  status: open
+  note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #256:115)."
+  signatures: ["loop:Layout/ClosingParenthesisIndentation+Layout/ExtraSpacing+Layout/FirstMethodParameterLineBreak+Layout/FirstParameterIndentation+Layout/LineLength+Layout/MultilineMethodDefinitionBraceLayout+Layout/ParameterAlignment+Layout/SpaceInsideParens+Layout/TrailingWhitespace+Style/MethodDefParentheses+Style/MultilineMethodSignature+Style/StringLiterals"]
+  cops: [Layout/ClosingParenthesisIndentation, Layout/ExtraSpacing, Layout/FirstMethodParameterLineBreak, Layout/FirstParameterIndentation, Layout/LineLength, Layout/MultilineMethodDefinitionBraceLayout, Layout/ParameterAlignment, Layout/SpaceInsideParens, Layout/TrailingWhitespace, Style/MethodDefParentheses, Style/MultilineMethodSignature, Style/StringLiterals]
+  exact_cops: true
+
 - pr: 16843
   status: open
   note: "IfUnlessModifier alternates between expanding and collapsing two conditionals in a dynamic symbol (flexr, rubocop-fuzz #395:194)."
