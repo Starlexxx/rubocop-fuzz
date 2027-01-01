@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16841
+  status: open
+  note: "MultilineBlockChain treats the inner map in an interpolated heredoc as part of the outer receiver chain (rubocop-fuzz #395:5, flexr)."
+  signatures: ["Style/MultilineBlockChain: ArgumentError: :Source::Range#initialize': Parser::Source::Range: end_pos must not be less than begin_pos"]
+  cops: [Style/MultilineBlockChain]
+  exact_cops: true
+
 - pr: 16781
   status: open
   note: "NonAtomicFileOperation left a hash comma after a comment (rubocop-fuzz #438:19)."
