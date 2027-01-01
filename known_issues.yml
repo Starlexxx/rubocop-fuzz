@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16782
+  status: open
+  note: "EndlessMethod converted a command body before the enclosing setter in a call argument was safe (rubocop-fuzz #422:281)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Style/EndlessMethod, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
+- pr: 16782
+  status: open
+  note: "EndlessMethod converted a command body before the enclosing setter in a call argument was safe (rubocop-fuzz #438:329)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/DefEndAlignment, Layout/FirstArgumentIndentation, Layout/IndentationWidth, Style/EndlessMethod, Style/MethodCallWithArgsParentheses]
+  exact_cops: true
+
 - pr: 16840
   status: open
   note: "Lint/SymbolConversion changed symbol keys to strings or produced invalid syntax when quoting hash rocket keys (rubocop-fuzz #360:277)."
