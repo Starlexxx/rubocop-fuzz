@@ -4,6 +4,13 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16724
+  status: open
+  note: "EndlessMethod treats an explicit safe-navigation operator with a command argument as infix in a hash value (rubocop-fuzz #438:340)."
+  signatures: ["syntax:syntax error, unexpected integer literal, expecting '}'"]
+  cops: [Layout/DefEndAlignment, Layout/IndentationWidth, Layout/SpaceAroundMethodCallOperator, Layout/SpaceInsideHashLiteralBraces, Style/EndlessMethod]
+  exact_cops: true
+
 - pr: 16822
   status: open
   note: "DefWithParentheses removed () before @connection_mutex.synchronize after a one-line block expanded (faraday-happy-eyeballs, rubocop-fuzz #254:532)."
