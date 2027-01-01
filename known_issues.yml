@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16688
+  status: open
+  note: "Lint/Void joined the following statement to a continued call when removing a literal before a semicolon (rubocop-fuzz #254:215, #438:372)."
+  signatures: ["syntax:syntax error, unexpected backslash, expecting end-of-input"]
+  cops: [Layout/LineContinuationSpacing, Lint/Void, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantLineContinuation, Style/Semicolon]
+  exact_cops: true
+
+- pr: 16688
+  status: open
+  note: "Lint/Void joined the following statement to a continued call when removing a literal before a semicolon (rubocop-fuzz #255:101, #310:117)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting end-of-input"]
+  cops: [Layout/LineContinuationSpacing, Lint/Void, Style/FrozenStringLiteralComment, Style/RedundantLineContinuation, Style/Semicolon]
+  exact_cops: true
+
 - pr: 16840
   status: open
   note: "SymbolConversion produced invalid hash rocket keys when a symbol name contained a quote or backslash (rubocop-fuzz #256:696,787)."
