@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16843
+  status: open
+  note: "IfUnlessModifier alternates between expanding and collapsing two conditionals in a dynamic symbol (flexr, rubocop-fuzz #395:194)."
+  signatures: ["loop:Layout/EndAlignment+Layout/IndentationWidth+Layout/LineLength+Style/IfUnlessModifier"]
+  cops: [Layout/EndAlignment, Layout/IndentationWidth, Layout/LineLength, Style/IfUnlessModifier]
+  exact_cops: true
+
+- pr: 16843
+  status: open
+  note: "IfUnlessModifier alternates between expanding and collapsing two conditionals in a dynamic symbol (flexr, rubocop-fuzz #395:221)."
+  signatures: ["loop:Layout/ElseAlignment+Layout/EndAlignment+Layout/IndentationWidth+Layout/LineLength+Layout/TrailingWhitespace+Lint/ElseLayout+Style/EmptyStringInsideInterpolation+Style/IfUnlessModifier+Style/MissingElse+Style/Semicolon"]
+  cops: [Layout/ElseAlignment, Layout/EndAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/TrailingWhitespace, Lint/ElseLayout, Style/EmptyStringInsideInterpolation, Style/IfUnlessModifier, Style/MissingElse, Style/Semicolon]
+  exact_cops: true
+
 - pr: 16842
   status: open
   note: "EndlessMethod let a self-assignment modifier escape a method passed as a call argument (rubocop-fuzz #319:411)."
