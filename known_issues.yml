@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16792
+  status: open
+  note: "HashAlignment adds a leading space before flush-left keys and IndentationStyle removes it in tabs mode (rubocop-fuzz #254:578,579,580,582,583,584,585,587,588,592,594; #294:283)."
+  signatures: ["loop:Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/FirstParameterIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineLength"]
+  cops: [Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstParameterIndentation, Layout/HashAlignment, Layout/IndentationStyle, Layout/LineLength]
+  exact_cops: true
+
+- pr: 16792
+  status: open
+  note: "HashAlignment adds a leading space before flush-left keys and IndentationStyle removes it in tabs mode (rubocop-fuzz #254:581,586,590,591; #294:183,189,190,195,197)."
+  signatures: ["loop:Layout/AssignmentIndentation+Layout/ClosingParenthesisIndentation+Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/FirstParameterIndentation+Layout/HashAlignment+Layout/IndentationConsistency+Layout/IndentationStyle+Layout/LineLength"]
+  cops: [Layout/AssignmentIndentation, Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstParameterIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationStyle, Layout/LineLength]
+  exact_cops: true
+
+- pr: 16792
+  status: open
+  note: "HashAlignment adds a leading space before flush-left keys and IndentationStyle removes it in tabs mode (rubocop-fuzz #254:589)."
+  signatures: ["loop:Layout/ArrayAlignment+Layout/AssignmentIndentation+Layout/ClosingParenthesisIndentation+Layout/ElseAlignment+Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/FirstParameterIndentation+Layout/HashAlignment+Layout/IndentationStyle+Layout/LineLength+Layout/MultilineMethodCallIndentation"]
+  cops: [Layout/ArrayAlignment, Layout/AssignmentIndentation, Layout/ClosingParenthesisIndentation, Layout/ElseAlignment, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstParameterIndentation, Layout/HashAlignment, Layout/IndentationStyle, Layout/LineLength, Layout/MultilineMethodCallIndentation]
+  exact_cops: true
+
+- pr: 16792
+  status: open
+  note: "HashAlignment adds a leading space before flush-left keys and IndentationStyle removes it in tabs mode (rubocop-fuzz #254:593)."
+  signatures: ["loop:Layout/AssignmentIndentation+Layout/ClosingParenthesisIndentation+Layout/FirstArgumentIndentation+Layout/FirstHashElementIndentation+Layout/HashAlignment+Layout/IndentationConsistency+Layout/IndentationStyle+Layout/LineLength"]
+  cops: [Layout/AssignmentIndentation, Layout/ClosingParenthesisIndentation, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/HashAlignment, Layout/IndentationConsistency, Layout/IndentationStyle, Layout/LineLength]
+  exact_cops: true
+
 - pr: 16724
   status: open
   note: "EndlessMethod treats an explicit safe-navigation operator with a command argument as infix in a hash value (rubocop-fuzz #438:340)."
