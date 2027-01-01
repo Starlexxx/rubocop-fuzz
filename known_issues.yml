@@ -4,6 +4,83 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16840
+  status: open
+  note: "SymbolConversion produced invalid hash rocket keys when a symbol name contained a quote or backslash (rubocop-fuzz #256:696,787)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/FirstMethodArgumentLineBreak, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Lint/SymbolConversion, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/FormatString, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MixinGrouping, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16840
+  status: open
+  note: "SymbolConversion produced invalid hash rocket keys when a symbol name contained a quote or backslash (rubocop-fuzz #256:364)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/EmptyLinesAroundModuleBody, Layout/FirstMethodArgumentLineBreak, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/TrailingEmptyLines, Lint/SymbolConversion, Rails/NegateInclude, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/FormatString, Style/InvertibleUnlessCondition, Style/MagicCommentFormat, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/MixinGrouping, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16840
+  status: open
+  note: "SymbolConversion produced invalid hash rocket keys when a symbol name contained a quote or backslash (rubocop-fuzz #294:753)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Lint/SymbolConversion, Rails/NegateInclude, Style/ClassAndModuleChildren, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/InvertibleUnlessCondition, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/SymbolArray, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16840
+  status: open
+  note: "SymbolConversion produced invalid hash rocket keys when a symbol name contained a quote or backslash (rubocop-fuzz #294:1384,1849)."
+  signatures: ["syntax:syntax error, unexpected global variable, expecting =>"]
+  cops: [Layout/EmptyLinesAroundClassBody, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Lint/SymbolConversion, Style/ClassAndModuleChildren, Style/DisableCopsWithinSourceCodeDirective, Style/EndlessMethod, Style/MethodCallWithArgsParentheses, Style/MethodDefParentheses, Style/SymbolArray, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #360:400,500)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundClassBody, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Style/ArrayFirstLast, Style/HashLookupMethod, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/RegexpLiteral, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInHashLiteral, Style/WordArray, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #360:537)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundClassBody, Layout/ExtraSpacing, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/SpaceInsideStringInterpolation, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Minitest/AssertEqual, Minitest/AssertIncludes, Minitest/AssertOperator, Minitest/EmptyLineBeforeAssertionMethods, Minitest/RefuteEqual, Style/ArrayFirstLast, Style/HashLookupMethod, Style/ItBlockParameter, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/RegexpLiteral, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInHashLiteral, Style/WordArray, Style/YodaCondition]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #256:604,762)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/ClosingParenthesisIndentation, Layout/DotPosition, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassCheck, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInArguments, Style/TrailingCommaInHashLiteral, Style/WordArray]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #256:827)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/ClosingParenthesisIndentation, Layout/DotPosition, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundBlockBody, Layout/EmptyLinesAroundClassBody, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceBeforeBlockBraces, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Minitest/AssertEqual, Minitest/AssertIncludes, Minitest/AssertOperator, Minitest/EmptyLineBeforeAssertionMethods, Minitest/RefuteEqual, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassCheck, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInArguments, Style/TrailingCommaInHashLiteral, Style/WordArray]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #294:596)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/ArgumentAlignment, Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/ClosingParenthesisIndentation, Layout/DotPosition, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundClassBody, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Rails/RefuteMethods, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassCheck, Style/HashAsLastArrayItem, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/RegexpLiteral, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #294:1266)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/ArgumentAlignment, Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/ClosingParenthesisIndentation, Layout/DotPosition, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundClassBody, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassCheck, Style/HashAsLastArrayItem, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/RegexpLiteral, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16845
+  status: open
+  note: "EmptyLinesAfterModuleInclusion separated a chained .new from an inline block containing include (rubocop-fuzz #294:1741)."
+  signatures: ["syntax:syntax error, unexpected '.'"]
+  cops: [Layout/ArgumentAlignment, Layout/AssignmentIndentation, Layout/BlockAlignment, Layout/BlockEndNewline, Layout/ClosingParenthesisIndentation, Layout/DotPosition, Layout/EmptyLinesAfterModuleInclusion, Layout/EmptyLinesAroundClassBody, Layout/FirstArgumentIndentation, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/FirstMethodArgumentLineBreak, Layout/HashAlignment, Layout/IndentationWidth, Layout/LineLength, Layout/MultilineAssignmentLayout, Layout/MultilineHashBraceLayout, Layout/MultilineHashKeyLineBreaks, Layout/MultilineMethodArgumentLineBreaks, Layout/MultilineMethodCallBraceLayout, Layout/MultilineMethodCallIndentation, Layout/RedundantLineBreak, Layout/SingleLineBlockChain, Layout/SpaceInsideArrayLiteralBrackets, Layout/SpaceInsideBlockBraces, Layout/SpaceInsideHashLiteralBraces, Layout/SpaceInsideParens, Layout/SpaceInsideReferenceBrackets, Layout/TrailingWhitespace, Lint/AmbiguousBlockAssociation, Lint/UnusedBlockArgument, Minitest/AssertEqual, Minitest/AssertIncludes, Minitest/AssertOperator, Minitest/EmptyLineBeforeAssertionMethods, Minitest/RefuteEqual, Style/ArrayFirstLast, Style/BlockDelimiters, Style/ClassCheck, Style/HashAsLastArrayItem, Style/HashLookupMethod, Style/MethodCallWithArgsParentheses, Style/PreferredHashMethods, Style/RegexpLiteral, Style/SingleArgumentDig, Style/StringLiterals, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
 - pr: 16844
   status: open
   note: "ClosingParenthesisIndentation left extra spaces before ) when MultilineMethodSignature collapsed the parameters, triggering another split (rubocop-fuzz #308:503)."
