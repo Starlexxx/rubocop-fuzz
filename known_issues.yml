@@ -4,6 +4,34 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left a hash comma after a comment (rubocop-fuzz #438:19)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementLineBreak, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineHashBraceLayout, Layout/TrailingWhitespace, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16781
+  status: open
+  note: "NonAtomicFileOperation left an array comma on the heredoc terminator (rubocop-fuzz #438:357)."
+  signatures: ["syntax:can't find string \"TEXT\" anywhere before EOF"]
+  cops: [Layout/ClosingHeredocIndentation, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstArrayElementIndentation, Layout/FirstArrayElementLineBreak, Layout/HeredocIndentation, Layout/IndentationWidth, Layout/MultilineArrayBraceLayout, Layout/SpaceInsideParens, Lint/NonAtomicFileOperation, Style/FrozenStringLiteralComment, Style/MagicCommentFormat, Style/TrailingCommaInArrayLiteral]
+  exact_cops: true
+
+- pr: 16794
+  status: open
+  note: "RedundantCondition exposed an ungrouped command in a hash value (rubocop-fuzz #438:313)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/ElseAlignment, Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/FirstHashElementIndentation, Layout/FirstHashElementLineBreak, Layout/IndentationWidth, Layout/TrailingEmptyLines, Layout/TrailingWhitespace, Style/FrozenStringLiteralComment, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16806
+  status: open
+  note: "MultilineMethodCallBraceLayout copied a removed outer parenthesis when moving a closing parenthesis before a comment (rubocop-fuzz #438:307)."
+  signatures: ["syntax:syntax error, unexpected ')', expecting end-of-input"]
+  cops: [Layout/ArgumentAlignment, Layout/EmptyLineAfterMagicComment, Layout/FirstArgumentIndentation, Layout/FirstMethodArgumentLineBreak, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Style/FrozenStringLiteralComment, Style/RedundantInterpolation, Style/RedundantParentheses, Style/TrailingCommaInArguments]
+  exact_cops: true
+
 - pr: 16782
   status: open
   note: "EndlessMethod converted a command body before the enclosing setter in a call argument was safe (rubocop-fuzz #422:281)."
