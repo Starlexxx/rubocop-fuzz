@@ -4,6 +4,20 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16849
+  status: open
+  note: "Style/RedundantCondition moved a command call from an assignment to the right of || without parenthesizing its arguments (rubocop-fuzz #336:79)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Layout/EmptyLineAfterMagicComment, Layout/EndAlignment, Layout/IndentationStyle, Layout/IndentationWidth, Layout/MultilineAssignmentLayout, Layout/RedundantLineBreak, Lint/UselessAssignment, Style/ConditionalAssignment, Style/FrozenStringLiteralComment, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
+- pr: 16849
+  status: open
+  note: "Style/RedundantCondition moved a command call from an assignment to the right of || without parenthesizing its arguments (rubocop-fuzz #340:348)."
+  signatures: ["syntax:syntax error, unexpected local variable or method, expecting 'do' or '{' or '('"]
+  cops: [Lint/UselessAssignment, Style/ConditionalAssignment, Style/HashSyntax, Style/MethodCallWithArgsParentheses, Style/RedundantCondition]
+  exact_cops: true
+
 - pr: 16688
   status: open
   note: "Lint/Void joined the following statement to a continued call when removing a literal before a semicolon (rubocop-fuzz #254:215, #438:372)."
