@@ -4,6 +4,27 @@
 # Optional `cops` must all be present in the finding. Set `exact_cops: true` to disallow extra cops.
 # `pr` is a rubocop/rubocop PR number, or `repo#number` for a plugin PR.
 
+- pr: 16851
+  status: open
+  note: "Style/TrailingCommaInHashLiteral inserted a comma where Layout/MultilineMethodCallBraceLayout moved a closing parenthesis across an empty comment (rubocop-fuzz #254:117)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyComment, Layout/FirstArrayElementIndentation, Layout/FirstHashElementIndentation, Layout/MultilineMethodCallBraceLayout, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/TrailingCommaInArguments, Style/TrailingCommaInArrayLiteral, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16851
+  status: open
+  note: "Style/TrailingCommaInHashLiteral inserted a comma where Layout/MultilineMethodCallBraceLayout moved a closing parenthesis across an empty comment (rubocop-fuzz #275:76)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyComment, Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Layout/TrailingEmptyLines, Lint/UselessAssignment, Style/TrailingCommaInArguments, Style/TrailingCommaInArrayLiteral, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
+- pr: 16851
+  status: open
+  note: "Style/TrailingCommaInHashLiteral inserted a comma where Layout/MultilineMethodCallBraceLayout moved a closing parenthesis across an empty comment (rubocop-fuzz #310:499)."
+  signatures: ["syntax:syntax error, unexpected ',', expecting '}'"]
+  cops: [Layout/EmptyComment, Layout/FirstArgumentIndentation, Layout/MultilineMethodCallBraceLayout, Lint/UselessAssignment, Style/FrozenStringLiteralComment, Style/HashSyntax, Style/TrailingCommaInArguments, Style/TrailingCommaInArrayLiteral, Style/TrailingCommaInHashLiteral]
+  exact_cops: true
+
 - pr: 16850
   status: open
   note: "A block and a class starting on the same line disagree about the blank line inside the class (rubocop-fuzz #310, 637a782cf6156fe0)."
