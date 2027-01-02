@@ -3718,7 +3718,7 @@
 
 - pr: 16609
   status: open
-  note: "Converting brackets to fetch in HashLookupMethod dropped the body of a heredoc key (nightly #254, #261 and #283; snippets #275)"
+  note: "Converting brackets to fetch in HashLookupMethod dropped the body of a heredoc key (nightly #254, #261 and #283; snippets #275). For #422:236 (8575ab41a9e68873), the next pass also needs rubocop/rubocop#16852 to separate HeredocArgumentClosingParenthesis and RedundantParentheses before .to_s."
   signatures: ["syntax:can't find string \"KEY\" anywhere before EOF"]
   cops: [Style/HashLookupMethod]
 
